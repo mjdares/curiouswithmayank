@@ -73,7 +73,7 @@ export default function HeroPortrait() {
   }, []);
 
   return (
-    <figure className="w-full max-w-[17rem]">
+    <figure className="w-full max-w-[22rem]">
       <div
         ref={ref}
         className="portrait relative aspect-square w-full overflow-hidden"
@@ -85,7 +85,7 @@ export default function HeroPortrait() {
           alt="Mayank Jain"
           fill
           priority
-          sizes="17rem"
+          sizes="(min-width: 1024px) 22rem, 90vw"
           className="portrait__base object-cover object-center"
         />
         <Image
@@ -93,19 +93,18 @@ export default function HeroPortrait() {
           alt=""
           aria-hidden
           fill
-          sizes="17rem"
+          sizes="(min-width: 1024px) 22rem, 90vw"
           className="portrait__warm object-cover object-center"
         />
       </div>
 
+      {/* The name is set large in the hero itself, so the plate carries the
+          roles rather than repeating it. */}
       <figcaption className="mt-6 border-t border-hair pt-5">
-        <p className="font-display text-2xl leading-none text-paper">
-          Mayank Jain
-        </p>
-        <p className="mt-4 font-mono text-[0.65rem] uppercase leading-[1.9] tracking-[0.16em] text-muted">
-          Founder, Distk.in
+        <p className="font-mono text-[0.65rem] uppercase leading-[2] tracking-[0.16em] text-muted">
+          Founder, <span className="text-paper">Distk.in</span>
           <br />
-          Host, Curious with Mayank
+          Host, <span className="text-paper">Curious with Mayank</span>
         </p>
         <p
           aria-hidden

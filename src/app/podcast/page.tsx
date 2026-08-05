@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
@@ -80,6 +81,29 @@ const shows = [
 
 const topics = ['Technology', 'Branding', 'Innovation', 'Leadership'];
 
+/**
+ * Details taken from the episode artwork in /public. Both link to the channel
+ * for now; swap in the individual video URLs when they are to hand.
+ */
+const episodes = [
+  {
+    title: 'The Architect’s Blueprint',
+    guest: 'Kiran Hanumaiah',
+    role: 'Principal Architect, Design Matters',
+    note: 'Episode 1, Part 1',
+    image: '/Podcast_image_2.jpg',
+    href: 'https://youtube.com/@curiouswithmayank',
+  },
+  {
+    title: 'The Art of Control',
+    guest: 'Krishna Singhal',
+    role: 'Designing VRL',
+    note: 'Curious with Mayank',
+    image: '/Podcast_image_1.jpg',
+    href: 'https://youtube.com/@curiouswithmayank',
+  },
+];
+
 const guests = [
   {
     title: 'Founders and operators',
@@ -146,8 +170,51 @@ export default function PodcastPage() {
           </div>
         </section>
 
+        {/* EPISODES */}
+        <section className="py-24 sm:py-28">
+          <div className="shell">
+            <div className="flex items-baseline gap-6">
+              <p className="t-eyebrow shrink-0">Recent conversations</p>
+              <hr className="rule w-full" />
+            </div>
+
+            <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-10">
+              {episodes.map((ep, i) => (
+                <a
+                  key={ep.title}
+                  href={ep.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block"
+                  data-reveal
+                  style={delay(i * 90)}
+                >
+                  <div className="relative aspect-[16/9] w-full overflow-hidden border border-hair bg-black">
+                    <Image
+                      src={ep.image}
+                      alt={`${ep.title} with ${ep.guest}`}
+                      fill
+                      sizes="(min-width: 768px) 34rem, 90vw"
+                      className="object-contain transition-opacity duration-500 group-hover:opacity-90"
+                    />
+                  </div>
+
+                  <p className="t-eyebrow mt-6">{ep.note}</p>
+                  <h2 className="row-title t-h2 mt-4 text-paper">{ep.title}</h2>
+                  <p className="mt-4 text-[0.9375rem] font-light text-muted">
+                    <span className="text-paper">{ep.guest}</span>
+                    <span className="text-dim"> / </span>
+                    {ep.role}
+                  </p>
+                  <span className="link-chev mt-6 inline-flex">Watch the episode</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* SHOWS */}
-        <section className="py-24 sm:py-32">
+        <section className="border-t border-hair py-24 sm:py-32">
           <div className="shell">
             <div className="flex items-baseline gap-6">
               <p className="t-eyebrow shrink-0">The shows</p>

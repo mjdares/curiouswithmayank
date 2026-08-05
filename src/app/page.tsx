@@ -10,7 +10,6 @@ const ledger = [
   { value: '14+', label: 'Years in business' },
   { value: '15+', label: 'Teams coached' },
   { value: '₹100 Cr', label: 'Sales closed, B2B and B2C' },
-  { value: '2', label: 'Podcasts hosted' },
 ];
 
 const work = [
@@ -25,10 +24,10 @@ const work = [
   {
     index: '02',
     title: 'Brand Kickstart',
-    meta: '₹80,000 / $999',
+    meta: 'In seven days',
     href: '/brand-kickstart',
     description:
-      'A complete launch in about a week, delivered by Distk. Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs.',
+      'A complete launch, delivered by Distk. Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs.',
   },
   {
     index: '03',
@@ -77,16 +76,24 @@ export default function Home() {
           <div className="shell">
             <div className="flex items-baseline justify-between gap-6 border-b border-hair pb-5">
               <p className="t-eyebrow">
-                Mayank Jain <span className="text-dim">/</span> Brand, sales &amp;
-                automation <span className="text-dim">/</span> India
+                Brand, sales &amp; automation <span className="text-dim">/</span>{' '}
+                India
               </p>
-              <p className="t-eyebrow hidden sm:block">Est. 2012</p>
+              <p className="t-eyebrow hidden sm:block">
+                Speaker <span className="text-dim">/</span> Podcaster{' '}
+                <span className="text-dim">/</span> Founder
+              </p>
             </div>
 
-            {/* Title card: the word, then a small note set against it. */}
+            {/* Title card: the word, then the name under it like a book jacket. */}
             <div className="mt-12 grid items-end gap-8 xl:grid-cols-[auto_1fr] xl:gap-16">
-              <h1 className="t-hero text-paper" data-reveal>
-                Curious<span className="text-accent">.</span>
+              <h1 data-reveal>
+                <span className="t-hero block text-paper">
+                  Curious<span className="text-accent">.</span>
+                </span>
+                <span className="t-byline mt-7 block border-t border-hair pt-6 text-paper">
+                  Mayank Jain
+                </span>
               </h1>
               <p
                 className="max-w-xs pb-2 text-sm font-light leading-relaxed text-muted xl:justify-self-end xl:text-right"
@@ -144,7 +151,7 @@ export default function Home() {
         {/* ============================= LEDGER ============================= */}
         <section className="mt-24 sm:mt-32">
           <div className="shell">
-            <div className="grid grid-cols-2 lg:grid-cols-4">
+            <div className="grid sm:grid-cols-3">
               {ledger.map((item, i) => (
                 <div
                   key={item.label}
@@ -197,7 +204,11 @@ export default function Home() {
                   would repeat to somebody else.
                 </p>
                 <p>
-                  So I built <strong>Distk</strong>, and these days I do three
+                  So I built{' '}
+                  <a href="https://distk.in" target="_blank" rel="noopener noreferrer">
+                    Distk
+                  </a>
+                  , and these days I do three
                   things. I teach teams what took me years to work out. I build
                   the automation that keeps good work from depending on one person
                   remembering to do it. And I record conversations with founders
