@@ -25,10 +25,10 @@ const work = [
   {
     index: '02',
     title: 'Brand Kickstart',
-    meta: '₹50,000',
+    meta: '₹80,000 / $999',
     href: '/brand-kickstart',
     description:
-      'A professional online presence in about a week, for businesses taking their first serious step online. One page, done properly, that you can grow from.',
+      'A complete launch in about a week, delivered by Distk. Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs.',
   },
   {
     index: '03',

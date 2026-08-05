@@ -68,7 +68,7 @@ const routes = [
   {
     index: '03',
     title: 'Brand Kickstart',
-    body: 'A professional online presence in about a week, for a business taking its first serious step online.',
+    body: 'A complete launch in about a week, delivered by Distk. Landing page, brand identity, social content and SEO groundwork.',
     href: '/brand-kickstart',
     action: 'Details',
   },

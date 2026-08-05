@@ -4,13 +4,19 @@ import type { Metadata } from 'next';
 import SiteFooter from '@/components/SiteFooter';
 import SiteNav from '@/components/SiteNav';
 
+/**
+ * Offer details on this page are the canonical ones from
+ * https://distk.in/brand-kickstart.html (Distk is the delivering brand).
+ * If pricing, inclusions or terms change there, change them here too.
+ */
+
 export const metadata: Metadata = {
-  title: 'Brand Kickstart - Professional Online Presence for ₹50,000 | Curious with Mayank',
-  description: 'A professional landing page, social media integration, and complete online presence in about a week for ₹50,000. Built for businesses taking their first serious step online.',
-  keywords: 'brand kickstart, website design, landing page, small business website, startup online presence, professional website, social media integration, business launch, entrepreneur website, Mayank Jain',
+  title: 'Brand Kickstart - Launch Your Business in 7 Days for ₹80,000 | Curious with Mayank',
+  description: 'A complete launch package in about a week: landing page, brand identity, 15 social posts, a month of social management, ad account setup and 100 SEO optimised blogs. ₹80,000 / $999, delivered by Distk.',
+  keywords: 'brand kickstart, website design, landing page, small business website, startup online presence, professional website, social media integration, business launch, entrepreneur website, Mayank Jain, Distk',
   openGraph: {
-    title: 'Brand Kickstart - Professional Online Presence for ₹50,000',
-    description: 'A professional landing page, social media integration, and complete online presence in about a week.',
+    title: 'Brand Kickstart - Launch Your Business in 7 Days for ₹80,000',
+    description: 'Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs, live in about a week.',
     url: 'https://curiouswithmayank.com/brand-kickstart',
     siteName: 'Curious with Mayank',
     type: 'website',
@@ -19,14 +25,14 @@ export const metadata: Metadata = {
         url: 'https://curiouswithmayank.com/og-brandkickstart.jpg',
         width: 1200,
         height: 630,
-        alt: 'Brand Kickstart, a professional online presence in about a week',
+        alt: 'Brand Kickstart, launch your business with confidence in 7 days',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brand Kickstart - Professional Online Presence for ₹50,000',
-    description: 'A professional landing page and complete online presence in about a week.',
+    title: 'Brand Kickstart - Launch Your Business in 7 Days for ₹80,000',
+    description: 'Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs, live in about a week.',
     images: ['https://curiouswithmayank.com/og-brandkickstart.jpg'],
   },
   alternates: {
@@ -37,45 +43,73 @@ export const metadata: Metadata = {
 const delay = (ms: number) => ({ '--reveal-delay': `${ms}ms` }) as CSSProperties;
 
 const includes = [
-  'Professional landing page',
+  'Custom landing page',
   'Mobile responsive design',
+  'Brand identity setup',
+  'SEO optimisation',
+  'Google Analytics and tracking',
   'Social media integration',
   'Contact forms and calls to action',
-  'SEO groundwork',
-  'Google Analytics setup',
-  'Two rounds of revisions',
+  '15 social media posts',
+  '1 month of social media management',
+  'Ad account setup',
+  '100 SEO and AEO optimised blogs',
+  '2 rounds of revisions',
+  'Full source code ownership',
+];
+
+const excludes = [
+  'Domain registration, ₹500 to ₹2,000 a year',
+  'Hosting, ₹3,000 to ₹5,000 a year',
+  'Content writing beyond 5 sections',
+  'E-commerce features',
+  'Complex third party integrations',
 ];
 
 const customIncludes = [
   'Multi page websites',
   'E-commerce functionality',
-  'Custom integrations',
+  'CRM integrations',
   'Business automation',
-  'CRM and ERP solutions',
-  'Third party API integrations',
+  'Custom third party integrations',
   'Ongoing support and maintenance',
+];
+
+const stalls = [
+  {
+    label: 'Credibility gap',
+    quote: 'I don’t feel professional enough to approach customers.',
+  },
+  {
+    label: 'Perception problem',
+    quote: 'My business looks too small and informal online.',
+  },
+  {
+    label: 'Perfection paralysis',
+    quote: 'I’m waiting to have everything perfect before launching.',
+  },
 ];
 
 const steps = [
   {
     index: 'I',
     title: 'Form and strategy call',
-    body: 'You fill in the form below. We then spend thirty minutes on what your business does, who buys from it, and what the page has to achieve.',
+    body: 'Complete the kickstart form. We schedule a 30 minute strategy call to understand your vision, audience and requirements.',
   },
   {
     index: 'II',
-    title: 'Proposal and advance',
-    body: 'You get a written scope and quote. For Brand Kickstart the advance is ₹30,000. For custom work, terms follow the scope.',
+    title: 'Confirmation and payment',
+    body: 'Receive a detailed proposal. Pay 50% advance to kick off the project. Balance on completion.',
   },
   {
     index: 'III',
-    title: 'Design and build',
-    body: 'Five to seven working days for Brand Kickstart, with updates as it goes. Custom projects run to the agreed timeline.',
+    title: 'Design and development',
+    body: 'Professional creation with regular progress updates. Your landing page takes shape in 5 to 7 business days.',
   },
   {
     index: 'IV',
     title: 'Launch and handover',
-    body: 'Final review, revisions, launch. You receive every access detail and the documentation. Nothing stays locked to us.',
+    body: 'Final review, revisions and launch. You get all access details, documentation and complete source code ownership.',
   },
 ];
 
@@ -115,26 +149,26 @@ export default function BrandKickstart() {
           <div className="shell">
             <div className="flex items-baseline justify-between gap-6 border-b border-hair pb-5">
               <p className="t-eyebrow">
-                Brand Kickstart <span className="text-dim">/</span> First step
-                online
+                Brand Kickstart <span className="text-dim">/</span> Delivered by
+                Distk
               </p>
-              <p className="t-eyebrow hidden sm:block">₹50,000</p>
+              <p className="t-eyebrow hidden sm:block">₹80,000 / $999</p>
             </div>
 
             <h1 className="t-display mt-16 max-w-4xl text-paper" data-reveal>
-              A front door your business
-              <span className="text-dim"> is not embarrassed to send people to.</span>
+              Launch your business with confidence.
+              <span className="text-dim"> In seven days.</span>
             </h1>
 
             <p className="t-lead measure-wide mt-9" data-reveal style={delay(90)}>
-              One landing page, built properly, live in about a week. Enough to
-              approach a customer with confidence, and structured so it can grow
-              into something larger when you are ready for that.
+              Stop waiting to get ready. Businesses are built on momentum, not
+              perfection. Get your professional online presence, start
+              approaching customers, and evolve as you grow.
             </p>
 
             <div className="mt-11 flex flex-wrap items-center gap-4" data-reveal style={delay(150)}>
               <a href="#start" className="btn btn-solid">
-                Start the brief
+                Start your journey
               </a>
               <a href="#packages" className="btn btn-ghost">
                 See what is included
@@ -142,48 +176,39 @@ export default function BrandKickstart() {
             </div>
 
             <p className="t-eyebrow mt-8" data-reveal style={delay(200)}>
-              ₹30,000 advance <span className="text-dim">/</span> 5 to 7 working
+              ₹40,000 advance <span className="text-dim">/</span> 5 to 7 business
               days <span className="text-dim">/</span> 2 revisions included
             </p>
           </div>
         </section>
 
-        {/* POSITION */}
+        {/* WHY PEOPLE STALL */}
         <section className="py-24 sm:py-32">
           <div className="shell">
-            <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
-              <div data-reveal>
-                <p className="t-eyebrow">The honest version</p>
-                <h2 className="t-h2 mt-6 text-paper">
-                  A first page is not a brand. It is a beginning.
-                </h2>
-                <p className="t-body measure mt-6">
-                  Most businesses do not need a fifteen page website on day one.
-                  They need one page that explains the offer clearly, works on a
-                  phone, and gives a stranger a reason to reply. That is what
-                  this is, and I would rather say so plainly than dress it up.
-                </p>
-              </div>
-
-              <div data-reveal style={delay(90)}>
-                <p className="t-eyebrow">What it changes</p>
-                <ul className="mt-6">
-                  {[
-                    'You can send a link instead of explaining yourself twice',
-                    'Your business stops looking provisional to people who have not met you',
-                    'You have somewhere to point every ad, post and introduction',
-                    'You have a foundation to build automation and integrations onto later',
-                  ].map((item) => (
-                    <li
-                      key={item}
-                      className="border-t border-hair py-5 text-[0.9375rem] font-light leading-relaxed text-muted last:border-b"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            <div className="flex items-baseline gap-6">
+              <p className="t-eyebrow shrink-0">Why the first step stalls</p>
+              <hr className="rule w-full" />
             </div>
+
+            <div className="mt-14 grid gap-12 md:grid-cols-3 md:gap-10">
+              {stalls.map((item, i) => (
+                <div key={item.label} data-reveal style={delay(i * 80)}>
+                  <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-accent">
+                    {item.label}
+                  </p>
+                  <hr className="rule mt-5" />
+                  <blockquote className="t-h3 mt-6 text-paper">
+                    &ldquo;{item.quote}&rdquo;
+                  </blockquote>
+                </div>
+              ))}
+            </div>
+
+            <p className="t-lead measure-wide mt-16" data-reveal>
+              None of that gets solved by waiting. It gets solved by having
+              something real to point people at, and then improving it while it
+              is already working for you.
+            </p>
           </div>
         </section>
 
@@ -198,10 +223,13 @@ export default function BrandKickstart() {
             <div className="mt-14 grid md:grid-cols-2">
               <div className="border-t border-hair py-10 md:border-t-0 md:py-0 md:pr-12" data-reveal>
                 <p className="t-eyebrow">Brand Kickstart</p>
-                <p className="t-numeral mt-5 text-paper">₹50,000</p>
-                <p className="t-body mt-4">
-                  Everything needed to launch a credible online presence, done in
-                  one pass.
+                <p className="t-numeral mt-5 text-paper">₹80,000</p>
+                <p className="mt-2 font-mono text-[0.75rem] uppercase tracking-[0.18em] text-muted">
+                  or $999
+                </p>
+                <p className="t-body mt-5">
+                  A complete launch, not just a page. Everything needed to go
+                  from nothing online to approaching customers with confidence.
                 </p>
                 <ul className="mt-8">
                   {includes.map((item) => (
@@ -215,12 +243,12 @@ export default function BrandKickstart() {
                   ))}
                 </ul>
                 <p className="mt-8 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.16em] text-dim">
-                  Delivery 5 to 7 working days
+                  Delivery 5 to 7 business days
                   <br />
-                  Advance ₹30,000
+                  50% advance, ₹40,000 or $499
                 </p>
                 <a href="#start" className="btn btn-solid mt-8 w-full">
-                  Start the brief
+                  Start Brand Kickstart
                 </a>
               </div>
 
@@ -231,9 +259,12 @@ export default function BrandKickstart() {
               >
                 <p className="t-eyebrow">Custom development</p>
                 <p className="t-numeral mt-5 text-paper">By scope</p>
-                <p className="t-body mt-4">
-                  For anything with more moving parts than a single page can
-                  hold.
+                <p className="mt-2 font-mono text-[0.75rem] uppercase tracking-[0.18em] text-muted">
+                  Multi page and advanced
+                </p>
+                <p className="t-body mt-5">
+                  For businesses that need more moving parts than a single page
+                  can hold, quoted against a written scope of work.
                 </p>
                 <ul className="mt-8">
                   {customIncludes.map((item) => (
@@ -252,9 +283,25 @@ export default function BrandKickstart() {
                   Written proposal after the call
                 </p>
                 <a href="#start" className="btn btn-ghost mt-8 w-full">
-                  Discuss the project
+                  Discuss your project
                 </a>
               </div>
+            </div>
+
+            {/* NOT INCLUDED */}
+            <div className="mt-16 border-t border-hair pt-10" data-reveal>
+              <p className="t-eyebrow">Not included, so there are no surprises</p>
+              <ul className="mt-6 grid gap-x-12 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+                {excludes.map((item) => (
+                  <li
+                    key={item}
+                    className="flex gap-3 text-[0.8125rem] font-light text-muted"
+                  >
+                    <span className="mt-[0.55rem] h-px w-3 shrink-0 bg-hair-strong" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>
@@ -272,7 +319,7 @@ export default function BrandKickstart() {
                 <div key={step.index} data-reveal style={delay(i * 80)}>
                   <p className="font-display text-3xl text-accent">{step.index}</p>
                   <hr className="rule mt-6" />
-                  <h3 className="t-h3 mt-6 text-paper">{step.title}</h3>
+                  <h2 className="t-h3 mt-6 text-paper">{step.title}</h2>
                   <p className="t-body mt-4">{step.body}</p>
                 </div>
               ))}
@@ -287,11 +334,11 @@ export default function BrandKickstart() {
               <div className="mb-14">
                 <p className="t-eyebrow">The brief</p>
                 <h2 className="t-h2 mt-5 text-paper" data-reveal>
-                  Fifteen questions, one strategy call
+                  Fill the form, then we talk
                 </h2>
                 <p className="t-lead mt-6" data-reveal style={delay(80)}>
-                  The more you put in here, the less time the call spends on
-                  basics. Everything you send stays between us.
+                  The more you put in here, the less time the strategy call
+                  spends on basics. Everything you send stays between us.
                 </p>
               </div>
 
@@ -327,10 +374,11 @@ export default function BrandKickstart() {
                       />
                       <span>
                         <span className="block text-[0.9375rem] text-paper">
-                          Brand Kickstart, ₹50,000
+                          Brand Kickstart, ₹80,000 or $999
                         </span>
                         <span className="mt-1 block text-[0.8125rem] font-light text-muted">
-                          Professional landing page with social integration
+                          Landing page, brand identity, social content, ad setup
+                          and 100 SEO blogs
                         </span>
                       </span>
                     </label>
@@ -346,7 +394,7 @@ export default function BrandKickstart() {
                           Custom development, quote based
                         </span>
                         <span className="mt-1 block text-[0.8125rem] font-light text-muted">
-                          Tailored to your specific requirements
+                          Multi page, e-commerce, CRM and automation work
                         </span>
                       </span>
                     </label>
@@ -374,7 +422,7 @@ export default function BrandKickstart() {
                     </div>
                     <div>
                       <label htmlFor="mobile" className="field-label">
-                        Mobile number *
+                        Mobile or WhatsApp *
                       </label>
                       <input
                         type="tel"
@@ -612,30 +660,31 @@ export default function BrandKickstart() {
                   <div className="mt-9 space-y-8 text-[0.8125rem] font-light leading-relaxed text-muted">
                     <div>
                       <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-paper">
-                        Brand Kickstart, ₹50,000
+                        Brand Kickstart, ₹80,000 or $999
                       </p>
                       <ul className="mt-4 space-y-2">
                         <li>
-                          Payment: ₹30,000 advance to start, balance of ₹20,000
-                          on completion.
+                          Payment: 50% advance of ₹40,000 or $499 to start,
+                          balance of ₹40,000 or $500 on completion.
                         </li>
                         <li>
-                          Delivery: 5 to 7 working days from advance payment and
-                          confirmed requirements.
+                          Delivery: 5 to 7 business days from completion of the
+                          strategy call.
                         </li>
                         <li>
-                          Included: single landing page, social media
-                          integration, mobile responsive design, basic SEO setup.
+                          Included: custom landing page, brand identity setup,
+                          mobile responsive design, SEO optimisation, analytics
+                          and tracking, social media integration, contact forms,
+                          15 social media posts, 1 month of social media
+                          management, ad account setup, 100 SEO and AEO optimised
+                          blogs, 2 rounds of revisions and full source code
+                          ownership.
                         </li>
                         <li>
                           Not included: domain registration (₹500 to ₹2,000 a
                           year), hosting (₹3,000 to ₹5,000 a year), content
-                          writing beyond 5 sections, e-commerce features, complex
-                          integrations.
-                        </li>
-                        <li>
-                          Revisions: 2 rounds included. Further rounds are ₹2,000
-                          each.
+                          writing beyond 5 sections, e-commerce features and
+                          complex third party integrations.
                         </li>
                       </ul>
                     </div>
@@ -657,12 +706,13 @@ export default function BrandKickstart() {
                       </p>
                       <ul className="mt-4 space-y-2">
                         <li>
-                          Refunds: 50% refund if cancelled within 24 hours of the
-                          advance payment. No refund once work has begun.
+                          Refunds: 50% refund if you cancel within 24 hours of
+                          the advance payment. No refund after work begins.
                         </li>
                         <li>
-                          Ownership: you own all content and design. Source code
-                          transfers on full payment.
+                          Ownership: all content, design and source code
+                          ownership transfers to you after full payment. No lock
+                          in.
                         </li>
                         <li>
                           Afterwards: ongoing development, automation and process
@@ -689,10 +739,10 @@ export default function BrandKickstart() {
 
                 <div className="flex flex-wrap items-center gap-6 border-t border-hair pt-10">
                   <button type="submit" className="btn btn-accent">
-                    Send the brief
+                    Schedule strategy call and get started
                   </button>
                   <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-dim">
-                    I reply to schedule the strategy call
+                    I reply to schedule the call
                   </p>
                 </div>
               </form>
