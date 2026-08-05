@@ -1,21 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Mono, Instrument_Serif, Manrope } from "next/font/google";
 import Script from "next/script";
+import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const instrumentSerif = Instrument_Serif({
+  variable: "--font-instrument",
   subsets: ["latin"],
+  weight: ["400"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Curious with Mayank - Speaker, Podcaster & Brand Strategist",
-  description: "Sharing experiences in branding, automation, and business growth through speaking, podcasting, and conversations with fellow entrepreneurs.",
+  title: "Mayank Jain - Brand, Sales & Automation | Curious with Mayank",
+  description:
+    "Fourteen years between sales floors, marketing rooms and server logs. I train teams, build automation, and record conversations with founders on the Curious with Mayank podcast.",
   keywords: "Mayank Jain, speaker, podcaster, brand strategist, SME, startup, automation, branding, marketing, curious with mayank, machine with mayank",
   authors: [{ name: "Mayank Jain" }],
   creator: "Mayank Jain",
@@ -28,8 +41,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Curious with Mayank - Speaker, Podcaster & Brand Strategist",
-    description: "Sharing experiences in branding, automation, and business growth through speaking, podcasting, and conversations with fellow entrepreneurs.",
+    title: "Mayank Jain - Brand, Sales & Automation | Curious with Mayank",
+    description:
+      "Fourteen years between sales floors, marketing rooms and server logs. I train teams, build automation, and record conversations with founders.",
     url: "https://curiouswithmayank.com",
     siteName: "Curious with Mayank",
     type: "website",
@@ -45,8 +59,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Curious with Mayank - Speaker, Podcaster & Brand Strategist",
-    description: "Sharing experiences in branding, automation, and business growth through speaking, podcasting, and conversations with fellow entrepreneurs.",
+    title: "Mayank Jain - Brand, Sales & Automation | Curious with Mayank",
+    description:
+      "Fourteen years between sales floors, marketing rooms and server logs. I train teams, build automation, and record conversations with founders.",
     images: ["/og-image.jpg"],
   },
   icons: {
@@ -66,7 +81,7 @@ const jsonLd = {
   name: "Mayank Jain",
   alternateName: "Curious with Mayank",
   url: "https://curiouswithmayank.com",
-  image: "https://curiouswithmayank.com/og-image.jpg",
+  image: "https://curiouswithmayank.com/mayank.jpg",
   description: "Speaker, Podcaster & Brand Strategist helping SMEs and startups with branding, automation, and business growth.",
   jobTitle: "Brand Strategist & Speaker",
   knowsAbout: [
@@ -94,16 +109,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={`${instrumentSerif.variable} ${manrope.variable} ${plexMono.variable}`}
+    >
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className="antialiased">
         {/* Google tag (gtag.js) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-Z13KGXNHNN"
@@ -118,6 +134,8 @@ export default function RootLayout({
           `}
         </Script>
         {children}
+        <div className="grain" aria-hidden />
+        <ScrollReveal />
       </body>
     </html>
   );

@@ -1,622 +1,698 @@
 import Link from 'next/link';
+import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
+import SiteFooter from '@/components/SiteFooter';
+import SiteNav from '@/components/SiteNav';
 
 export const metadata: Metadata = {
   title: 'Brand Kickstart - Professional Online Presence for ₹50,000 | Curious with Mayank',
-  description: 'Launch your business with confidence! Get a professional landing page, social media integration, and complete online presence in 7 days for ₹50,000. Perfect for new entrepreneurs.',
+  description: 'A professional landing page, social media integration, and complete online presence in about a week for ₹50,000. Built for businesses taking their first serious step online.',
   keywords: 'brand kickstart, website design, landing page, small business website, startup online presence, professional website, social media integration, business launch, entrepreneur website, Mayank Jain',
   openGraph: {
     title: 'Brand Kickstart - Professional Online Presence for ₹50,000',
-    description: 'Launch your business with confidence! Get a professional landing page, social media integration, and complete online presence in 7 days.',
+    description: 'A professional landing page, social media integration, and complete online presence in about a week.',
     url: 'https://curiouswithmayank.com/brand-kickstart',
+    siteName: 'Curious with Mayank',
     type: 'website',
+    images: [
+      {
+        url: 'https://curiouswithmayank.com/og-brandkickstart.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Brand Kickstart, a professional online presence in about a week',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Brand Kickstart - Professional Online Presence for ₹50,000',
-    description: 'Launch your business with confidence! Get a professional landing page and complete online presence in 7 days.',
+    description: 'A professional landing page and complete online presence in about a week.',
+    images: ['https://curiouswithmayank.com/og-brandkickstart.jpg'],
   },
   alternates: {
     canonical: 'https://curiouswithmayank.com/brand-kickstart',
   },
 };
 
-const CheckIcon = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-    <path d="M16.707 5.293a1 1 0 00-1.414 0L8 12.586l-3.293-3.293a1 1 0 00-1.414 1.414l4 4a1 1 0 001.414 0l8-8a1 1 0 000-1.414z" />
-  </svg>
-);
+const delay = (ms: number) => ({ '--reveal-delay': `${ms}ms` }) as CSSProperties;
 
-const CrossIcon = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-    <path d="M6.707 5.293a1 1 0 00-1.414 1.414L8.586 10l-3.293 3.293a1 1 0 001.414 1.414L10 11.414l3.293 3.293a1 1 0 001.414-1.414L11.414 10l3.293-3.293a1 1 0 00-1.414-1.414L10 8.586 6.707 5.293z" />
-  </svg>
-);
+const includes = [
+  'Professional landing page',
+  'Mobile responsive design',
+  'Social media integration',
+  'Contact forms and calls to action',
+  'SEO groundwork',
+  'Google Analytics setup',
+  'Two rounds of revisions',
+];
 
-const SparkIcon = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M12 2l1.4 5.1L18 6l-3.3 3.6L16.8 13l-4.8-1.2L8 16l1.3-4.5L6 8l4.6-.8L12 2z" />
-  </svg>
-);
+const customIncludes = [
+  'Multi page websites',
+  'E-commerce functionality',
+  'Custom integrations',
+  'Business automation',
+  'CRM and ERP solutions',
+  'Third party API integrations',
+  'Ongoing support and maintenance',
+];
 
-const LockIcon = ({ className }: { className?: string }) => (
-  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-    <path d="M17 10V7a5 5 0 10-10 0v3" strokeLinecap="round" />
-    <rect x="5" y="10" width="14" height="10" rx="2" />
-    <path d="M12 14v2" strokeLinecap="round" />
-  </svg>
-);
+const steps = [
+  {
+    index: 'I',
+    title: 'Form and strategy call',
+    body: 'You fill in the form below. We then spend thirty minutes on what your business does, who buys from it, and what the page has to achieve.',
+  },
+  {
+    index: 'II',
+    title: 'Proposal and advance',
+    body: 'You get a written scope and quote. For Brand Kickstart the advance is ₹30,000. For custom work, terms follow the scope.',
+  },
+  {
+    index: 'III',
+    title: 'Design and build',
+    body: 'Five to seven working days for Brand Kickstart, with updates as it goes. Custom projects run to the agreed timeline.',
+  },
+  {
+    index: 'IV',
+    title: 'Launch and handover',
+    body: 'Final review, revisions, launch. You receive every access detail and the documentation. Nothing stays locked to us.',
+  },
+];
+
+const industries = [
+  ['technology', 'Technology / Software'],
+  ['ecommerce', 'E-commerce / Retail'],
+  ['healthcare', 'Healthcare'],
+  ['education', 'Education / Training'],
+  ['finance', 'Finance / Consulting'],
+  ['food', 'Food & Beverage'],
+  ['beauty', 'Beauty / Wellness'],
+  ['real-estate', 'Real Estate'],
+  ['manufacturing', 'Manufacturing'],
+  ['services', 'Professional Services'],
+  ['other', 'Other'],
+];
+
+const socials = [
+  ['linkedin', 'LinkedIn'],
+  ['facebook', 'Facebook'],
+  ['instagram', 'Instagram'],
+  ['whatsapp', 'WhatsApp'],
+  ['twitter', 'Twitter'],
+  ['youtube', 'YouTube'],
+  ['google-my-business', 'Google My Business'],
+  ['other', 'Other'],
+];
 
 export default function BrandKickstart() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 via-white to-slate-100 text-slate-900 dark:from-slate-950 dark:via-slate-950 dark:to-slate-900">
-      <div
-        className="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_20%_20%,rgba(59,130,246,0.08),transparent_35%),radial-gradient(circle_at_80%_0%,rgba(167,139,250,0.08),transparent_30%),radial-gradient(circle_at_50%_80%,rgba(16,185,129,0.06),transparent_35%)]"
-        aria-hidden
-      />
+    <div className="relative min-h-screen bg-ink">
+      <SiteNav active="Brand Kickstart" />
 
-      {/* Navigation */}
-      <nav className="sticky top-0 z-50 px-4 sm:px-6 py-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-between rounded-2xl border border-white/50 bg-white/70 px-4 sm:px-6 py-3 shadow-lg shadow-slate-300/30 backdrop-blur-xl dark:border-slate-800/70 dark:bg-slate-900/70 dark:shadow-black/40">
-          <Link href="/" className="text-2xl font-bold text-slate-900 dark:text-white">
-            Curious with Mayank
-          </Link>
-          <div className="hidden md:flex items-center gap-6 text-sm font-medium">
-            <Link href="/#about" className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 transition-colors">About</Link>
-            <Link href="/training" className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 transition-colors">Training</Link>
-            <Link href="/podcast" className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 transition-colors">Podcast</Link>
-            <Link href="/brand-kickstart" className="text-blue-600 dark:text-blue-300 font-semibold">Brand Kickstart</Link>
-            <Link href="/contact" className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 transition-colors">Contact</Link>
-          </div>
-          <Link
-            href="/contact"
-            className="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/60 bg-slate-900 text-white shadow-md shadow-blue-500/30 transition-all hover:-translate-y-0.5 hover:bg-blue-600 dark:border-slate-700 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
-          >
-            <span>Let&apos;s talk</span>
-            <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M7.293 14.707a1 1 0 010-1.414L11.586 9 7.293 4.707a1 1 0 011.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z" />
-            </svg>
-          </Link>
-        </div>
-      </nav>
-
-      <main>
-        {/* Hero Section */}
-        <section className="relative overflow-hidden px-4 sm:px-6 py-20 sm:py-24">
-          <div className="absolute -top-32 -left-24 h-96 w-96 rounded-full bg-gradient-to-br from-blue-200/60 via-sky-200/40 to-transparent blur-3xl dark:from-blue-500/20 dark:via-indigo-500/10" />
-          <div className="absolute bottom-0 right-0 h-[28rem] w-[28rem] bg-gradient-to-br from-emerald-200/50 via-blue-200/40 to-transparent blur-3xl dark:from-emerald-500/10 dark:via-blue-500/10" />
-          <div className="relative max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/80 shadow-lg shadow-emerald-500/10 backdrop-blur dark:bg-slate-900/70 border border-slate-100/70 dark:border-slate-800 mb-8">
-              <SparkIcon className="h-5 w-5 text-emerald-600 dark:text-emerald-300" />
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-300">Your first step online – start building momentum today</span>
+      <main className="relative z-[2]">
+        {/* HERO */}
+        <section className="pt-[7.5rem] sm:pt-36">
+          <div className="shell">
+            <div className="flex items-baseline justify-between gap-6 border-b border-hair pb-5">
+              <p className="t-eyebrow">
+                Brand Kickstart <span className="text-dim">/</span> First step
+                online
+              </p>
+              <p className="t-eyebrow hidden sm:block">₹50,000</p>
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-900 dark:text-white">
-              Launch Your Business with
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600"> Confidence</span>
+
+            <h1 className="t-display mt-16 max-w-4xl text-paper" data-reveal>
+              A front door your business
+              <span className="text-dim"> is not embarrassed to send people to.</span>
             </h1>
-            <p className="mt-6 text-lg leading-relaxed text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-              Stop waiting to get &quot;ready&quot; - businesses are built on momentum! Get your professional online presence
-              in just 7 days and start approaching customers with confidence. You can evolve as you grow.
+
+            <p className="t-lead measure-wide mt-9" data-reveal style={delay(90)}>
+              One landing page, built properly, live in about a week. Enough to
+              approach a customer with confidence, and structured so it can grow
+              into something larger when you are ready for that.
             </p>
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="#schedule-call"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white shadow-lg shadow-blue-500/30 transition-all hover:-translate-y-0.5 hover:shadow-xl font-medium text-lg"
-              >
-                Start Your Journey - ₹50,000
+
+            <div className="mt-11 flex flex-wrap items-center gap-4" data-reveal style={delay(150)}>
+              <a href="#start" className="btn btn-solid">
+                Start the brief
               </a>
-              <a
-                href="#packages"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-slate-200 bg-white/80 text-slate-700 shadow-md backdrop-blur transition-all hover:-translate-y-0.5 hover:shadow-lg font-medium text-lg dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-200"
-              >
-                View All Packages
+              <a href="#packages" className="btn btn-ghost">
+                See what is included
               </a>
             </div>
-            <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
-              ₹30,000 advance · 7-day delivery · 2 revisions included
+
+            <p className="t-eyebrow mt-8" data-reveal style={delay(200)}>
+              ₹30,000 advance <span className="text-dim">/</span> 5 to 7 working
+              days <span className="text-dim">/</span> 2 revisions included
             </p>
           </div>
         </section>
 
-        {/* Momentum Message */}
-        <section className="px-4 sm:px-6 py-16">
-          <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-r from-emerald-600 to-blue-600 p-10 text-center text-white shadow-xl shadow-emerald-500/20">
-            <h2 className="text-3xl font-bold mb-4">
-              Businesses Are Built on Momentum, Not Perfection
-            </h2>
-            <p className="text-lg text-emerald-100 mb-4">
-              Don&apos;t wait to get &quot;ready&quot; - start with something solid and keep evolving. This is your first step online,
-              and with time, our team can help you build end-to-end business processes, automation, and integrations.
-            </p>
-            <p className="text-emerald-200 font-medium">
-              We want you to succeed. Let&apos;s get you started today.
-            </p>
-          </div>
-        </section>
-
-        {/* Problem/Solution Section */}
-        <section className="px-4 sm:px-6 py-20">
-          <div className="max-w-6xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div>
-                <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-6">
-                  The First Step is Often the Hardest
+        {/* POSITION */}
+        <section className="py-24 sm:py-32">
+          <div className="shell">
+            <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
+              <div data-reveal>
+                <p className="t-eyebrow">The honest version</p>
+                <h2 className="t-h2 mt-6 text-paper">
+                  A first page is not a brand. It is a beginning.
                 </h2>
-                <div className="space-y-4">
-                  {[
-                    '"I don\'t feel professional enough to approach customers"',
-                    '"My business looks too small/informal online"',
-                    '"I\'m waiting to have everything perfect before launching"',
-                  ].map((pain) => (
-                    <div key={pain} className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-red-100 dark:bg-red-900/30 rounded-full flex items-center justify-center mt-0.5 shrink-0">
-                        <CrossIcon className="w-3.5 h-3.5 text-red-600 dark:text-red-400" />
-                      </div>
-                      <p className="text-slate-600 dark:text-slate-300">{pain}</p>
-                    </div>
-                  ))}
-                </div>
+                <p className="t-body measure mt-6">
+                  Most businesses do not need a fifteen page website on day one.
+                  They need one page that explains the offer clearly, works on a
+                  phone, and gives a stranger a reason to reply. That is what
+                  this is, and I would rather say so plainly than dress it up.
+                </p>
               </div>
-              <div className="rounded-3xl border border-white/60 bg-white/80 p-8 shadow-xl shadow-slate-200/40 backdrop-blur ring-1 ring-slate-100/80 dark:border-slate-800 dark:bg-slate-900/80 dark:ring-white/5 dark:shadow-black/30">
-                <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
-                  What if you could...
-                </h3>
-                <div className="space-y-3">
+
+              <div data-reveal style={delay(90)}>
+                <p className="t-eyebrow">What it changes</p>
+                <ul className="mt-6">
                   {[
-                    'Start with a professional foundation today',
-                    'Approach customers with confidence immediately',
-                    'Build and evolve as your business grows',
-                  ].map((benefit) => (
-                    <div key={benefit} className="flex items-start gap-3">
-                      <div className="w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center mt-0.5 shrink-0">
-                        <CheckIcon className="w-3.5 h-3.5 text-white" />
-                      </div>
-                      <p className="text-slate-700 dark:text-slate-300">{benefit}</p>
-                    </div>
+                    'You can send a link instead of explaining yourself twice',
+                    'Your business stops looking provisional to people who have not met you',
+                    'You have somewhere to point every ad, post and introduction',
+                    'You have a foundation to build automation and integrations onto later',
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="border-t border-hair py-5 text-[0.9375rem] font-light leading-relaxed text-muted last:border-b"
+                    >
+                      {item}
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Packages Section */}
-        <section id="packages" className="px-4 sm:px-6 py-20">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-4">
-                Choose Your Starting Point
-              </h2>
-              <p className="text-lg text-slate-600 dark:text-slate-300">
-                From quick launch to custom solutions - we&apos;ve got you covered
-              </p>
+        {/* PACKAGES */}
+        <section id="packages" className="scroll-mt-24 border-y border-hair bg-ink-raise py-24 sm:py-32">
+          <div className="shell">
+            <div className="flex items-baseline gap-6">
+              <p className="t-eyebrow shrink-0">Two ways in</p>
+              <hr className="rule w-full" />
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8 mb-12">
-              {/* Brand Kickstart Package */}
-              <div className="relative overflow-hidden rounded-3xl border border-white/60 bg-white/80 shadow-xl shadow-slate-200/40 backdrop-blur ring-1 ring-slate-100/80 dark:border-slate-800 dark:bg-slate-900/80 dark:ring-white/5 dark:shadow-black/30">
-                <div className="absolute -top-16 -right-16 h-40 w-40 rounded-full bg-gradient-to-br from-blue-500/20 via-blue-500/10 to-transparent blur-2xl" />
-                <div className="bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-4">
-                  <h3 className="text-xl font-bold text-white">Brand Kickstart</h3>
-                  <p className="text-blue-100 text-sm">Perfect first step online</p>
-                </div>
-                <div className="relative p-7">
-                  <div className="text-3xl font-bold text-slate-900 dark:text-white mb-2">₹50,000</div>
-                  <p className="text-slate-500 dark:text-slate-400 mb-6 text-sm">Everything you need to launch professionally</p>
-
-                  <div className="space-y-3 mb-8">
-                    {['Professional landing page', 'Mobile responsive design', 'Social media integration', 'Contact forms & CTAs', 'SEO optimization', 'Google Analytics setup', '2 rounds of revisions'].map((item) => (
-                      <div key={item} className="flex items-center gap-3">
-                        <span className="w-5 h-5 bg-emerald-500 rounded-full flex items-center justify-center shrink-0">
-                          <CheckIcon className="w-3 h-3 text-white" />
-                        </span>
-                        <span className="text-sm text-slate-700 dark:text-slate-300">{item}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-2xl mb-6">
-                    <p className="text-sm text-blue-800 dark:text-blue-300 font-medium">
-                      Delivery: 5-7 business days<br />
-                      Advance payment: ₹30,000
-                    </p>
-                  </div>
-
-                  <a
-                    href="#schedule-call"
-                    className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-medium shadow-md transition-all hover:-translate-y-0.5 hover:shadow-lg"
-                  >
-                    Get Started Now
-                  </a>
-                </div>
+            <div className="mt-14 grid md:grid-cols-2">
+              <div className="border-t border-hair py-10 md:border-t-0 md:py-0 md:pr-12" data-reveal>
+                <p className="t-eyebrow">Brand Kickstart</p>
+                <p className="t-numeral mt-5 text-paper">₹50,000</p>
+                <p className="t-body mt-4">
+                  Everything needed to launch a credible online presence, done in
+                  one pass.
+                </p>
+                <ul className="mt-8">
+                  {includes.map((item) => (
+                    <li
+                      key={item}
+                      className="flex gap-3 border-t border-hair py-3.5 text-[0.8125rem] font-light text-muted"
+                    >
+                      <span className="mt-[0.55rem] h-px w-3 shrink-0 bg-hair-strong" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-8 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.16em] text-dim">
+                  Delivery 5 to 7 working days
+                  <br />
+                  Advance ₹30,000
+                </p>
+                <a href="#start" className="btn btn-solid mt-8 w-full">
+                  Start the brief
+                </a>
               </div>
 
-              {/* Custom Development Package */}
-              <div className="relative overflow-hidden rounded-3xl border border-white/60 bg-white/80 shadow-xl shadow-slate-200/40 backdrop-blur ring-1 ring-slate-100/80 dark:border-slate-800 dark:bg-slate-900/80 dark:ring-white/5 dark:shadow-black/30">
-                <div className="absolute -top-16 -right-16 h-40 w-40 rounded-full bg-gradient-to-br from-purple-500/20 via-purple-500/10 to-transparent blur-2xl" />
-                <div className="bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-4">
-                  <h3 className="text-xl font-bold text-white">Custom Development</h3>
-                  <p className="text-purple-100 text-sm">Tailored to your specific needs</p>
-                </div>
-                <div className="relative p-7">
-                  <div className="text-3xl font-bold text-slate-900 dark:text-white mb-2">Custom Quote</div>
-                  <p className="text-slate-500 dark:text-slate-400 mb-6 text-sm">Pricing depends on scope and requirements</p>
-
-                  <div className="space-y-3 mb-8">
-                    {['Multi-page websites', 'E-commerce functionality', 'Custom integrations', 'Business automation', 'CRM/ERP solutions', 'Third-party API integrations', 'Ongoing support & maintenance'].map((item) => (
-                      <div key={item} className="flex items-center gap-3">
-                        <span className="w-5 h-5 bg-purple-500 rounded-full flex items-center justify-center shrink-0">
-                          <CheckIcon className="w-3 h-3 text-white" />
-                        </span>
-                        <span className="text-sm text-slate-700 dark:text-slate-300">{item}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-2xl mb-6">
-                    <p className="text-sm text-purple-800 dark:text-purple-300 font-medium">
-                      Delivery: Based on scope<br />
-                      Detailed proposal provided<br />
-                      Free consultation call
-                    </p>
-                  </div>
-
-                  <a
-                    href="#schedule-call"
-                    className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-purple-600 to-pink-600 text-white font-medium shadow-md transition-all hover:-translate-y-0.5 hover:shadow-lg"
-                  >
-                    Discuss Your Project
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            {/* Growth Message */}
-            <div className="rounded-3xl border border-white/60 bg-white/80 p-8 shadow-xl shadow-slate-200/40 backdrop-blur ring-1 ring-slate-100/80 text-center dark:border-slate-800 dark:bg-slate-900/80 dark:ring-white/5 dark:shadow-black/30">
-              <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
-                Start Small, Think Big, Grow Smart
-              </h3>
-              <p className="text-slate-600 dark:text-slate-300 mb-4">
-                Begin with Brand Kickstart to establish your online presence immediately. As your business grows,
-                our team can help you evolve with custom development, automation, integrations, and end-to-end
-                business process optimization. The key is to start today!
-              </p>
-              <div className="flex flex-wrap justify-center gap-3 text-sm">
-                <span className="bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-4 py-1.5 rounded-full font-medium">
-                  Start with momentum
-                </span>
-                <span className="bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 px-4 py-1.5 rounded-full font-medium">
-                  Evolve as you grow
-                </span>
-                <span className="bg-purple-50 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400 px-4 py-1.5 rounded-full font-medium">
-                  Scale with confidence
-                </span>
+              <div
+                className="border-t border-hair py-10 md:border-l md:border-t-0 md:py-0 md:pl-12"
+                data-reveal
+                style={delay(90)}
+              >
+                <p className="t-eyebrow">Custom development</p>
+                <p className="t-numeral mt-5 text-paper">By scope</p>
+                <p className="t-body mt-4">
+                  For anything with more moving parts than a single page can
+                  hold.
+                </p>
+                <ul className="mt-8">
+                  {customIncludes.map((item) => (
+                    <li
+                      key={item}
+                      className="flex gap-3 border-t border-hair py-3.5 text-[0.8125rem] font-light text-muted"
+                    >
+                      <span className="mt-[0.55rem] h-px w-3 shrink-0 bg-hair-strong" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-8 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.16em] text-dim">
+                  Timeline follows the scope
+                  <br />
+                  Written proposal after the call
+                </p>
+                <a href="#start" className="btn btn-ghost mt-8 w-full">
+                  Discuss the project
+                </a>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Schedule Call Form Section */}
-        <section id="schedule-call" className="px-4 sm:px-6 py-20">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-4">
-                Ready to Start Your Journey?
-              </h2>
-              <p className="text-lg text-slate-600 dark:text-slate-300 mb-6">
-                Fill out this form and let&apos;s discuss how we can help you launch your business online
-              </p>
-              <div className="inline-flex items-center gap-2 bg-emerald-50 dark:bg-emerald-900/30 px-4 py-2 rounded-full text-emerald-700 dark:text-emerald-400 text-sm font-medium">
-                <LockIcon className="h-4 w-4" />
-                <span>Your information is completely secure and confidential</span>
-              </div>
+        {/* PROCESS */}
+        <section className="py-24 sm:py-32">
+          <div className="shell">
+            <div className="flex items-baseline gap-6">
+              <p className="t-eyebrow shrink-0">The process</p>
+              <hr className="rule w-full" />
             </div>
 
-            <div className="rounded-3xl border border-white/60 bg-white/80 p-8 shadow-xl shadow-slate-200/40 backdrop-blur ring-1 ring-slate-100/80 dark:border-slate-800 dark:bg-slate-900/80 dark:ring-white/5 dark:shadow-black/30">
+            <div className="mt-14 grid gap-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+              {steps.map((step, i) => (
+                <div key={step.index} data-reveal style={delay(i * 80)}>
+                  <p className="font-display text-3xl text-accent">{step.index}</p>
+                  <hr className="rule mt-6" />
+                  <h3 className="t-h3 mt-6 text-paper">{step.title}</h3>
+                  <p className="t-body mt-4">{step.body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* BRIEF FORM */}
+        <section id="start" className="scroll-mt-24 border-t border-hair py-24 sm:py-32">
+          <div className="shell">
+            <div className="mx-auto max-w-3xl">
+              <div className="mb-14">
+                <p className="t-eyebrow">The brief</p>
+                <h2 className="t-h2 mt-5 text-paper" data-reveal>
+                  Fifteen questions, one strategy call
+                </h2>
+                <p className="t-lead mt-6" data-reveal style={delay(80)}>
+                  The more you put in here, the less time the call spends on
+                  basics. Everything you send stays between us.
+                </p>
+              </div>
+
               <form
                 name="brand-kickstart-inquiry"
                 method="POST"
                 action="/thank-you"
                 data-netlify="true"
                 data-netlify-honeypot="bot-field"
-                className="space-y-6"
+                className="space-y-16"
               >
                 {/* Hidden fields for Netlify */}
                 <input type="hidden" name="form-name" value="brand-kickstart-inquiry" />
-                <p style={{display: 'none'}}>
-                  <label>Don&apos;t fill this out if you&apos;re human: <input name="bot-field" /></label>
+                <p className="hidden">
+                  <label>
+                    Don&apos;t fill this out if you&apos;re human:{' '}
+                    <input name="bot-field" />
+                  </label>
                 </p>
 
-                {/* Package Selection */}
-                <div className="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl">
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
-                    <span className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mr-3 text-blue-600 font-bold text-sm">1</span>
-                    Select Package
-                  </h3>
-                  <div className="space-y-3">
-                    <label className="flex items-center gap-3 p-4 border border-slate-200 dark:border-slate-700 rounded-xl cursor-pointer hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-colors">
-                      <input type="radio" name="package" value="brand-kickstart" className="text-blue-600" />
-                      <div>
-                        <div className="font-medium text-slate-900 dark:text-white">Brand Kickstart - ₹50,000</div>
-                        <div className="text-sm text-slate-500 dark:text-slate-400">Professional landing page with social integration</div>
-                      </div>
+                {/* 1. Package */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    01 &mdash; Select package
+                  </legend>
+                  <div className="mt-7 space-y-4">
+                    <label className="flex cursor-pointer items-start gap-4 border border-hair p-5 transition-colors hover:border-hair-strong">
+                      <input
+                        type="radio"
+                        name="package"
+                        value="brand-kickstart"
+                        className="check mt-1"
+                      />
+                      <span>
+                        <span className="block text-[0.9375rem] text-paper">
+                          Brand Kickstart, ₹50,000
+                        </span>
+                        <span className="mt-1 block text-[0.8125rem] font-light text-muted">
+                          Professional landing page with social integration
+                        </span>
+                      </span>
                     </label>
-                    <label className="flex items-center gap-3 p-4 border border-slate-200 dark:border-slate-700 rounded-xl cursor-pointer hover:bg-purple-50/50 dark:hover:bg-purple-900/20 transition-colors">
-                      <input type="radio" name="package" value="custom-development" className="text-purple-600" />
-                      <div>
-                        <div className="font-medium text-slate-900 dark:text-white">Custom Development - Quote Based</div>
-                        <div className="text-sm text-slate-500 dark:text-slate-400">Tailored solution based on your specific requirements</div>
-                      </div>
+                    <label className="flex cursor-pointer items-start gap-4 border border-hair p-5 transition-colors hover:border-hair-strong">
+                      <input
+                        type="radio"
+                        name="package"
+                        value="custom-development"
+                        className="check mt-1"
+                      />
+                      <span>
+                        <span className="block text-[0.9375rem] text-paper">
+                          Custom development, quote based
+                        </span>
+                        <span className="mt-1 block text-[0.8125rem] font-light text-muted">
+                          Tailored to your specific requirements
+                        </span>
+                      </span>
                     </label>
                   </div>
-                </div>
+                </fieldset>
 
-                {/* Personal Information */}
-                <div className="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl">
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
-                    <span className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mr-3 text-blue-600 font-bold text-sm">2</span>
-                    Personal Information
-                  </h3>
-                  <div className="grid md:grid-cols-2 gap-4">
+                {/* 2. Personal */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    02 &mdash; Who you are
+                  </legend>
+                  <div className="mt-9 grid gap-9 sm:grid-cols-2">
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Full Name *</label>
+                      <label htmlFor="fullName" className="field-label">
+                        Full name *
+                      </label>
                       <input
                         type="text"
+                        id="fullName"
                         name="fullName"
                         required
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="Enter your full name"
+                        className="field"
+                        placeholder="Your full name"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Mobile Number *</label>
+                      <label htmlFor="mobile" className="field-label">
+                        Mobile number *
+                      </label>
                       <input
                         type="tel"
+                        id="mobile"
                         name="mobile"
                         required
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="+91 9876543210"
+                        className="field"
+                        placeholder="+91"
                       />
                     </div>
                   </div>
-                  <div className="mt-4">
-                    <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Email Address *</label>
+                  <div className="mt-9">
+                    <label htmlFor="bk-email" className="field-label">
+                      Email address *
+                    </label>
                     <input
                       type="email"
+                      id="bk-email"
                       name="email"
                       required
-                      className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                      placeholder="your.email@example.com"
+                      className="field"
+                      placeholder="you@company.com"
                     />
                   </div>
-                </div>
+                </fieldset>
 
-                {/* Business Information */}
-                <div className="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl">
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
-                    <span className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mr-3 text-blue-600 font-bold text-sm">3</span>
-                    About Your Business
-                  </h3>
-                  <div className="space-y-4">
+                {/* 3. Business */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    03 &mdash; About your business
+                  </legend>
+                  <div className="mt-9 space-y-9">
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Business Name *</label>
+                      <label htmlFor="businessName" className="field-label">
+                        Business name *
+                      </label>
                       <input
                         type="text"
+                        id="businessName"
                         name="businessName"
                         required
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="Your business/company name"
+                        className="field"
                       />
                     </div>
-                    <div className="grid md:grid-cols-2 gap-4">
+                    <div className="grid gap-9 sm:grid-cols-2">
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Industry/Category *</label>
-                        <select name="industry" required className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white">
+                        <label htmlFor="industry" className="field-label">
+                          Industry *
+                        </label>
+                        <select id="industry" name="industry" required className="field">
                           <option value="">Select your industry</option>
-                          <option value="technology">Technology/Software</option>
-                          <option value="ecommerce">E-commerce/Retail</option>
-                          <option value="healthcare">Healthcare</option>
-                          <option value="education">Education/Training</option>
-                          <option value="finance">Finance/Consulting</option>
-                          <option value="food">Food & Beverage</option>
-                          <option value="beauty">Beauty/Wellness</option>
-                          <option value="real-estate">Real Estate</option>
-                          <option value="manufacturing">Manufacturing</option>
-                          <option value="services">Professional Services</option>
-                          <option value="other">Other</option>
+                          {industries.map(([value, label]) => (
+                            <option key={value} value={value}>
+                              {label}
+                            </option>
+                          ))}
                         </select>
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Business Stage *</label>
-                        <select name="businessStage" required className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white">
+                        <label htmlFor="businessStage" className="field-label">
+                          Business stage *
+                        </label>
+                        <select
+                          id="businessStage"
+                          name="businessStage"
+                          required
+                          className="field"
+                        >
                           <option value="">Select stage</option>
-                          <option value="idea">Idea Stage</option>
-                          <option value="startup">Just Started (0-6 months)</option>
-                          <option value="early">Early Stage (6m-2 years)</option>
-                          <option value="growth">Growth Stage (2+ years)</option>
+                          <option value="idea">Idea stage</option>
+                          <option value="startup">Just started, 0 to 6 months</option>
+                          <option value="early">Early stage, 6 months to 2 years</option>
+                          <option value="growth">Growth stage, 2 years plus</option>
                         </select>
                       </div>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">What does your business do? *</label>
+                      <label htmlFor="businessDescription" className="field-label">
+                        What does your business do? *
+                      </label>
                       <textarea
+                        id="businessDescription"
                         name="businessDescription"
                         required
                         rows={4}
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="Describe your products/services, what problem you solve, and what makes you unique..."
+                        className="field"
+                        placeholder="What you sell, the problem it solves, and why someone picks you over the alternative."
                       />
                     </div>
                   </div>
-                </div>
+                </fieldset>
 
-                {/* Target Audience */}
-                <div className="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl">
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
-                    <span className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mr-3 text-blue-600 font-bold text-sm">4</span>
-                    Your Target Customers
-                  </h3>
-                  <div className="space-y-4">
+                {/* 4. Customers */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    04 &mdash; Your customers
+                  </legend>
+                  <div className="mt-9 space-y-9">
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Who are your ideal customers? *</label>
+                      <label htmlFor="targetCustomers" className="field-label">
+                        Who are your ideal customers? *
+                      </label>
                       <textarea
+                        id="targetCustomers"
                         name="targetCustomers"
                         required
                         rows={3}
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="Describe your target audience: age group, profession, interests, pain points, etc."
+                        className="field"
+                        placeholder="Age, role, what they are trying to do, and what usually stops them."
                       />
                     </div>
-                    <div className="grid md:grid-cols-2 gap-4">
+                    <div className="grid gap-9 sm:grid-cols-2">
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Customer Type *</label>
-                        <select name="customerType" required className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white">
+                        <label htmlFor="customerType" className="field-label">
+                          Customer type *
+                        </label>
+                        <select
+                          id="customerType"
+                          name="customerType"
+                          required
+                          className="field"
+                        >
                           <option value="">Select customer type</option>
-                          <option value="b2b">B2B (Businesses)</option>
-                          <option value="b2c">B2C (Individual consumers)</option>
+                          <option value="b2b">B2B, businesses</option>
+                          <option value="b2c">B2C, individual consumers</option>
                           <option value="both">Both B2B and B2C</option>
                         </select>
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Geographic Focus *</label>
-                        <select name="geographicFocus" required className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white">
+                        <label htmlFor="geographicFocus" className="field-label">
+                          Geographic focus *
+                        </label>
+                        <select
+                          id="geographicFocus"
+                          name="geographicFocus"
+                          required
+                          className="field"
+                        >
                           <option value="">Select area</option>
-                          <option value="local">Local/City</option>
-                          <option value="state">State/Regional</option>
+                          <option value="local">Local or city</option>
+                          <option value="state">State or regional</option>
                           <option value="national">All India</option>
                           <option value="global">International</option>
                         </select>
                       </div>
                     </div>
                   </div>
-                </div>
+                </fieldset>
 
-                {/* Project Requirements */}
-                <div className="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl">
-                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
-                    <span className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mr-3 text-blue-600 font-bold text-sm">5</span>
-                    Project Requirements
-                  </h3>
-                  <div className="space-y-4">
+                {/* 5. Requirements */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    05 &mdash; Project requirements
+                  </legend>
+                  <div className="mt-9 space-y-9">
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Preferred Domain Name Ideas</label>
+                      <label htmlFor="domainName" className="field-label">
+                        Domain name ideas
+                      </label>
                       <input
                         type="text"
+                        id="domainName"
                         name="domainName"
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="yourcompany.com, yourbrand.in (we'll help check availability)"
+                        className="field"
+                        placeholder="yourcompany.com, yourbrand.in"
                       />
                     </div>
-                    <div className="grid md:grid-cols-2 gap-4">
+                    <div className="grid gap-9 sm:grid-cols-2">
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Brand Colors (if any)</label>
+                        <label htmlFor="brandColors" className="field-label">
+                          Brand colours, if any
+                        </label>
                         <input
                           type="text"
+                          id="brandColors"
                           name="brandColors"
-                          className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                          placeholder="Blue, Red, #FF5733 (or say 'Need help choosing')"
+                          className="field"
+                          placeholder="Blue, #FF5733, or need help choosing"
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Preferred Timeline *</label>
-                        <select name="timeline" required className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white">
+                        <label htmlFor="timeline" className="field-label">
+                          Preferred timeline *
+                        </label>
+                        <select id="timeline" name="timeline" required className="field">
                           <option value="">Select timeline</option>
-                          <option value="urgent">ASAP (3-5 days)</option>
-                          <option value="standard">Standard (5-7 days)</option>
-                          <option value="flexible">Flexible (1-2 weeks)</option>
+                          <option value="urgent">Quick, 3 to 5 days</option>
+                          <option value="standard">Standard, 5 to 7 days</option>
+                          <option value="flexible">Flexible, 1 to 2 weeks</option>
                         </select>
                       </div>
                     </div>
+
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-3">Social Media Accounts to Connect</label>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="linkedin" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">LinkedIn</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="facebook" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">Facebook</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="instagram" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">Instagram</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="whatsapp" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">WhatsApp</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="twitter" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">Twitter</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="youtube" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">YouTube</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="google-my-business" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">Google My Business</span>
-                        </label>
-                        <label className="flex items-center gap-2">
-                          <input type="checkbox" name="socialMedia[]" value="other" className="rounded text-blue-600" />
-                          <span className="text-sm text-slate-700 dark:text-slate-300">Other</span>
-                        </label>
+                      <p className="field-label">Social accounts to connect</p>
+                      <div className="grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-4">
+                        {socials.map(([value, label]) => (
+                          <label
+                            key={value}
+                            className="flex cursor-pointer items-center gap-3 text-[0.8125rem] font-light text-muted"
+                          >
+                            <input
+                              type="checkbox"
+                              name="socialMedia[]"
+                              value={value}
+                              className="check"
+                            />
+                            {label}
+                          </label>
+                        ))}
                       </div>
                     </div>
+
                     <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Additional Requirements or Questions</label>
+                      <label htmlFor="additionalRequirements" className="field-label">
+                        Anything else
+                      </label>
                       <textarea
+                        id="additionalRequirements"
                         name="additionalRequirements"
                         rows={3}
-                        className="w-full px-4 py-3 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-slate-800 dark:text-white bg-white"
-                        placeholder="Any specific features, design preferences, or questions you have..."
+                        className="field"
+                        placeholder="Specific features, design preferences, or questions."
                       />
                     </div>
                   </div>
-                </div>
+                </fieldset>
 
-                {/* Terms and Agreement */}
-                <div className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 p-6 rounded-2xl">
-                  <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-4">
-                    Terms & Conditions
-                  </h3>
-                  <div className="text-sm text-slate-700 dark:text-slate-300 space-y-2 mb-4">
-                    <p><strong>Brand Kickstart Package (₹50,000):</strong></p>
-                    <p>• Payment: ₹30,000 advance payment required to start. Balance (₹20,000) due on completion.</p>
-                    <p>• Delivery: 5-7 business days from advance payment and final requirements confirmation.</p>
-                    <p>• Inclusions: Single landing page, social media integration, mobile responsive design, basic SEO setup.</p>
-                    <p>• Exclusions: Domain registration costs (₹500-2000/year), hosting costs (₹3000-5000/year), content writing for more than 5 sections, e-commerce features, complex integrations.</p>
-                    <p>• Revisions: 2 rounds of revisions included. Additional changes: ₹2000 per round.</p>
+                {/* Terms */}
+                <fieldset>
+                  <legend className="t-eyebrow border-b border-hair pb-4 w-full">
+                    06 &mdash; Terms
+                  </legend>
 
-                    <p className="mt-4"><strong>Custom Development:</strong></p>
-                    <p>• Pricing based on detailed project scope and requirements</p>
-                    <p>• Detailed proposal provided after consultation call</p>
-                    <p>• Payment terms discussed based on project complexity</p>
+                  <div className="mt-9 space-y-8 text-[0.8125rem] font-light leading-relaxed text-muted">
+                    <div>
+                      <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-paper">
+                        Brand Kickstart, ₹50,000
+                      </p>
+                      <ul className="mt-4 space-y-2">
+                        <li>
+                          Payment: ₹30,000 advance to start, balance of ₹20,000
+                          on completion.
+                        </li>
+                        <li>
+                          Delivery: 5 to 7 working days from advance payment and
+                          confirmed requirements.
+                        </li>
+                        <li>
+                          Included: single landing page, social media
+                          integration, mobile responsive design, basic SEO setup.
+                        </li>
+                        <li>
+                          Not included: domain registration (₹500 to ₹2,000 a
+                          year), hosting (₹3,000 to ₹5,000 a year), content
+                          writing beyond 5 sections, e-commerce features, complex
+                          integrations.
+                        </li>
+                        <li>
+                          Revisions: 2 rounds included. Further rounds are ₹2,000
+                          each.
+                        </li>
+                      </ul>
+                    </div>
 
-                    <p className="mt-4"><strong>General Terms:</strong></p>
-                    <p>• Refund Policy: 50% refund if project cancelled within 24 hours of advance payment. No refund after work begins.</p>
-                    <p>• Ownership: You own all content and design. Source code ownership transferred after full payment.</p>
-                    <p>• Future Support: We&apos;re here to help you grow! Our team can assist with ongoing development, automation, and business process optimization as your business evolves.</p>
+                    <div>
+                      <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-paper">
+                        Custom development
+                      </p>
+                      <ul className="mt-4 space-y-2">
+                        <li>Priced against a detailed scope of work.</li>
+                        <li>Written proposal follows the consultation call.</li>
+                        <li>Payment terms agreed with the scope.</li>
+                      </ul>
+                    </div>
+
+                    <div>
+                      <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-paper">
+                        General
+                      </p>
+                      <ul className="mt-4 space-y-2">
+                        <li>
+                          Refunds: 50% refund if cancelled within 24 hours of the
+                          advance payment. No refund once work has begun.
+                        </li>
+                        <li>
+                          Ownership: you own all content and design. Source code
+                          transfers on full payment.
+                        </li>
+                        <li>
+                          Afterwards: ongoing development, automation and process
+                          work are available as separate engagements.
+                        </li>
+                      </ul>
+                    </div>
                   </div>
-                  <label className="flex items-start gap-3">
-                    <input type="checkbox" name="acceptTerms" required className="mt-1 rounded text-blue-600" />
-                    <span className="text-sm text-slate-700 dark:text-slate-300">
-                      I have read and agree to the terms and conditions mentioned above. I understand the scope of work, payment terms, and delivery timeline. *
+
+                  <label className="mt-9 flex cursor-pointer items-start gap-4 border border-hair p-5">
+                    <input
+                      type="checkbox"
+                      name="acceptTerms"
+                      required
+                      className="check mt-0.5"
+                    />
+                    <span className="text-[0.8125rem] font-light leading-relaxed text-muted">
+                      I have read and agree to the terms above. I understand the
+                      scope of work, the payment terms and the delivery
+                      timeline. *
                     </span>
                   </label>
-                </div>
+                </fieldset>
 
-                {/* Submit Button */}
-                <div className="text-center">
-                  <button
-                    type="submit"
-                    className="w-full md:w-auto px-12 py-4 rounded-full bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-medium text-lg shadow-lg shadow-blue-500/30 transition-all hover:-translate-y-0.5 hover:shadow-xl"
-                  >
-                    Schedule Strategy Call & Get Started
+                <div className="flex flex-wrap items-center gap-6 border-t border-hair pt-10">
+                  <button type="submit" className="btn btn-accent">
+                    Send the brief
                   </button>
-                  <p className="text-sm text-slate-500 dark:text-slate-400 mt-3">
-                    We&apos;ll contact you within 24 hours to schedule your strategy call
+                  <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-dim">
+                    I reply to schedule the strategy call
                   </p>
                 </div>
               </form>
@@ -624,51 +700,22 @@ export default function BrandKickstart() {
           </div>
         </section>
 
-        {/* How It Works */}
-        <section className="px-4 sm:px-6 py-20">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mb-4">
-                Simple 4-Step Process
-              </h2>
-              <p className="text-lg text-slate-600 dark:text-slate-300">
-                From strategy call to launch - transparent and efficient
+        {/* CLOSE */}
+        <section className="border-t border-hair py-20">
+          <div className="shell">
+            <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <p className="t-h3 max-w-lg text-paper">
+                Not sure this is the right size for you?
               </p>
-            </div>
-
-            <div className="space-y-8">
-              {[
-                { step: '1', title: 'Fill Form & Strategy Call', desc: 'Complete our detailed form above. We\'ll schedule a 30-minute strategy call to understand your vision, discuss package options, and finalize requirements.', color: 'bg-blue-600' },
-                { step: '2', title: 'Confirmation & Payment', desc: 'Receive detailed proposal and quote. For Brand Kickstart: pay ₹30,000 advance. For Custom Development: payment terms based on project scope.', color: 'bg-blue-600' },
-                { step: '3', title: 'Design & Development', desc: 'We create your professional online presence with regular updates. Brand Kickstart: 5-7 days. Custom projects: timeline based on scope.', color: 'bg-blue-600' },
-                { step: '4', title: 'Launch & Ongoing Support', desc: 'Final review, revisions, and launch. We provide all access details and documentation. As you grow, we\'re here to help with automation, integrations, and scaling solutions.', color: 'bg-emerald-600' },
-              ].map((item) => (
-                <div key={item.step} className="flex items-start gap-6">
-                  <div className={`w-12 h-12 ${item.color} text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0`}>
-                    {item.step}
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-2">{item.title}</h3>
-                    <p className="text-slate-600 dark:text-slate-300">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
+              <Link href="/contact" className="link-chev">
+                Write to me instead
+              </Link>
             </div>
           </div>
         </section>
       </main>
 
-      {/* Footer */}
-      <footer className="px-6 py-12 bg-slate-950 text-slate-300">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p>&copy; 2026 Curious with Mayank. All rights reserved.</p>
-            <p className="text-sm text-slate-400">
-              Brand Kickstart - Your first step online. Build momentum, grow smart.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

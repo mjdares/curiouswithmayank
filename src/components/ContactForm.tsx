@@ -6,88 +6,99 @@ interface ContactFormProps {
   type: 'training' | 'podcast' | 'general';
 }
 
+const emptyForm = {
+  name: '',
+  email: '',
+  company: '',
+  message: '',
+  // Training specific
+  eventDate: '',
+  audience: '',
+  budget: '',
+  topic: '',
+  // Podcast specific
+  guestTopic: '',
+  expertise: '',
+  website: '',
+};
+
 export default function ContactForm({ type }: ContactFormProps) {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    company: '',
-    message: '',
-    // Training specific
-    eventDate: '',
-    audience: '',
-    budget: '',
-    topic: '',
-    // Podcast specific
-    guestTopic: '',
-    expertise: '',
-    website: ''
-  });
+  const [formData, setFormData] = useState(emptyForm);
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
+    if (status === 'sending') return;
+    setStatus('sending');
+
     try {
       const response = await fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams({
           'form-name': `contact-${type}`,
-          ...formData
-        }).toString()
+          ...formData,
+        }).toString(),
       });
 
       if (response.ok) {
-        alert('Thank you for your inquiry! Mayank will get back to you soon.');
-        // Reset form
-        setFormData({
-          name: '',
-          email: '',
-          company: '',
-          message: '',
-          eventDate: '',
-          audience: '',
-          budget: '',
-          topic: '',
-          guestTopic: '',
-          expertise: '',
-          website: ''
-        });
+        setStatus('sent');
+        setFormData(emptyForm);
       } else {
         throw new Error('Form submission failed');
       }
     } catch (error) {
-      alert('There was an error submitting the form. Please try again.');
+      setStatus('error');
       console.error('Form submission error:', error);
     }
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value
+      [e.target.name]: e.target.value,
     });
   };
 
-  const getFormTitle = () => {
-    switch (type) {
-      case 'training':
-        return 'Book a Training Session';
-      case 'podcast':
-        return 'Be a Podcast Guest';
-      case 'general':
-        return 'Get In Touch';
-    }
-  };
+  const heading =
+    type === 'training'
+      ? 'Book a training session'
+      : type === 'podcast'
+        ? 'Come on the podcast'
+        : 'Get in touch';
+
+  const submitLabel =
+    type === 'training'
+      ? 'Request a session'
+      : type === 'podcast'
+        ? 'Submit your story'
+        : 'Send message';
+
+  if (status === 'sent') {
+    return (
+      <div className="panel mx-auto max-w-2xl p-10 text-center sm:p-14">
+        <p className="t-eyebrow">Received</p>
+        <h3 className="t-h2 mt-5 text-paper">Thank you. It landed.</h3>
+        <p className="t-lead mx-auto mt-5 max-w-md">
+          I read every one of these myself and usually reply within a day or two.
+          If it is urgent, write to connect@distk.in and say so in the subject.
+        </p>
+      </div>
+    );
+  }
 
   return (
-    <div className="max-w-2xl mx-auto bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
-      <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-        {getFormTitle()}
-      </h3>
-      
-      <form 
-        onSubmit={handleSubmit} 
-        className="space-y-6"
+    <div className="mx-auto max-w-2xl">
+      <div className="flex items-baseline gap-6">
+        <p className="t-eyebrow shrink-0">{heading}</p>
+        <hr className="rule w-full" />
+      </div>
+
+      <form
+        onSubmit={handleSubmit}
+        className="mt-10 space-y-9"
         name={`contact-${type}`}
         method="POST"
         data-netlify="true"
@@ -96,12 +107,11 @@ export default function ContactForm({ type }: ContactFormProps) {
         {/* Hidden Netlify form fields */}
         <input type="hidden" name="form-name" value={`contact-${type}`} />
         <input type="hidden" name="bot-field" />
-        
-        {/* Basic Information */}
-        <div className="grid md:grid-cols-2 gap-6">
+
+        <div className="grid gap-9 sm:grid-cols-2">
           <div>
-            <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-              Full Name *
+            <label htmlFor="name" className="field-label">
+              Full name *
             </label>
             <input
               type="text"
@@ -110,13 +120,13 @@ export default function ContactForm({ type }: ContactFormProps) {
               required
               value={formData.name}
               onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+              className="field"
             />
           </div>
-          
+
           <div>
-            <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-              Email Address *
+            <label htmlFor="email" className="field-label">
+              Email address *
             </label>
             <input
               type="email"
@@ -125,14 +135,14 @@ export default function ContactForm({ type }: ContactFormProps) {
               required
               value={formData.email}
               onChange={handleChange}
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+              className="field"
             />
           </div>
         </div>
 
         <div>
-          <label htmlFor="company" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-            Company/Organization
+          <label htmlFor="company" className="field-label">
+            Company or organisation
           </label>
           <input
             type="text"
@@ -140,17 +150,17 @@ export default function ContactForm({ type }: ContactFormProps) {
             name="company"
             value={formData.company}
             onChange={handleChange}
-            className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+            className="field"
           />
         </div>
 
         {/* Training Specific Fields */}
         {type === 'training' && (
           <>
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid gap-9 sm:grid-cols-2">
               <div>
-                <label htmlFor="eventDate" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                  Event Date
+                <label htmlFor="eventDate" className="field-label">
+                  Event date
                 </label>
                 <input
                   type="date"
@@ -158,20 +168,20 @@ export default function ContactForm({ type }: ContactFormProps) {
                   name="eventDate"
                   value={formData.eventDate}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                  className="field"
                 />
               </div>
-              
+
               <div>
-                <label htmlFor="audience" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                  Expected Audience Size
+                <label htmlFor="audience" className="field-label">
+                  Expected audience size
                 </label>
                 <select
                   id="audience"
                   name="audience"
                   value={formData.audience}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                  className="field"
                 >
                   <option value="">Select audience size</option>
                   <option value="upto-500">Upto 500</option>
@@ -182,18 +192,18 @@ export default function ContactForm({ type }: ContactFormProps) {
             </div>
 
             <div>
-              <label htmlFor="topic" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                Preferred Training Topic
+              <label htmlFor="topic" className="field-label">
+                Preferred training topic
               </label>
               <select
                 id="topic"
                 name="topic"
                 value={formData.topic}
                 onChange={handleChange}
-                className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                className="field"
               >
                 <option value="">Select a topic</option>
-                <option value="branding-marketing">Branding & Marketing</option>
+                <option value="branding-marketing">Branding &amp; Marketing</option>
                 <option value="sales">Sales</option>
                 <option value="ai-integration">AI Integration in Business</option>
                 <option value="business-automation">Business Process Automation</option>
@@ -201,15 +211,15 @@ export default function ContactForm({ type }: ContactFormProps) {
             </div>
 
             <div>
-              <label htmlFor="budget" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                Budget Range
+              <label htmlFor="budget" className="field-label">
+                Budget range
               </label>
               <select
                 id="budget"
                 name="budget"
                 value={formData.budget}
                 onChange={handleChange}
-                className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                className="field"
               >
                 <option value="">Select budget range</option>
                 <option value="10k">₹10,000</option>
@@ -225,8 +235,8 @@ export default function ContactForm({ type }: ContactFormProps) {
         {type === 'podcast' && (
           <>
             <div>
-              <label htmlFor="guestTopic" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                What topic would you like to discuss?
+              <label htmlFor="guestTopic" className="field-label">
+                What would you like to talk about?
               </label>
               <input
                 type="text"
@@ -234,14 +244,14 @@ export default function ContactForm({ type }: ContactFormProps) {
                 name="guestTopic"
                 value={formData.guestTopic}
                 onChange={handleChange}
-                placeholder="e.g., AI in Healthcare, Startup Journey, etc."
-                className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                placeholder="e.g. scaling a factory floor, pricing, the first hire"
+                className="field"
               />
             </div>
 
             <div>
-              <label htmlFor="expertise" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                Your Area of Expertise
+              <label htmlFor="expertise" className="field-label">
+                Your area of expertise
               </label>
               <input
                 type="text"
@@ -249,14 +259,14 @@ export default function ContactForm({ type }: ContactFormProps) {
                 name="expertise"
                 value={formData.expertise}
                 onChange={handleChange}
-                placeholder="e.g., Technology, Business, Marketing, etc."
-                className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                placeholder="e.g. manufacturing, technology, marketing"
+                className="field"
               />
             </div>
 
             <div>
-              <label htmlFor="website" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                Website/LinkedIn Profile
+              <label htmlFor="website" className="field-label">
+                Website or LinkedIn profile
               </label>
               <input
                 type="url"
@@ -264,8 +274,8 @@ export default function ContactForm({ type }: ContactFormProps) {
                 name="website"
                 value={formData.website}
                 onChange={handleChange}
-                placeholder="https://..."
-                className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+                placeholder="https://"
+                className="field"
               />
             </div>
           </>
@@ -273,10 +283,12 @@ export default function ContactForm({ type }: ContactFormProps) {
 
         {/* Message */}
         <div>
-          <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-            {type === 'training' ? 'Event Details & Requirements' : 
-             type === 'podcast' ? 'Tell us more about yourself and your story' : 
-             'Your Message'} *
+          <label htmlFor="message" className="field-label">
+            {type === 'training'
+              ? 'Event details and requirements *'
+              : type === 'podcast'
+                ? 'Tell me about yourself and your story *'
+                : 'Your message *'}
           </label>
           <textarea
             id="message"
@@ -286,28 +298,36 @@ export default function ContactForm({ type }: ContactFormProps) {
             value={formData.message}
             onChange={handleChange}
             placeholder={
-              type === 'training' ? 'Please describe your event, venue, target audience, and any specific requirements...' :
-              type === 'podcast' ? 'Share your background, achievements, and what unique insights you can bring to our audience...' :
-              'How can Mayank help you?'
+              type === 'training'
+                ? 'The team, the room, the outcome you want people to walk away with.'
+                : type === 'podcast'
+                  ? 'Where you started, what you have built, and the part of it most people get wrong.'
+                  : 'What are you working on, and where are you stuck?'
             }
-            className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+            className="field"
           />
         </div>
 
-        {/* Submit Button */}
-        <button
-          type="submit"
-          className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors font-medium"
-        >
-          {type === 'training' ? 'Request Training Session' :
-           type === 'podcast' ? 'Submit Guest Application' :
-           'Send Message'}
-        </button>
-      </form>
+        {status === 'error' && (
+          <p className="text-sm font-light text-accent" role="alert">
+            That did not go through. Please try again, or write to
+            connect@distk.in.
+          </p>
+        )}
 
-      <p className="text-sm text-gray-500 dark:text-gray-400 mt-4 text-center">
-        Mayank typically responds within 24-48 hours.
-      </p>
+        <div className="flex flex-wrap items-center gap-6 pt-2">
+          <button
+            type="submit"
+            disabled={status === 'sending'}
+            className="btn btn-solid disabled:opacity-40"
+          >
+            {status === 'sending' ? 'Sending' : submitLabel}
+          </button>
+          <p className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-dim">
+            Usually answered in a day or two
+          </p>
+        </div>
+      </form>
     </div>
   );
 }
