@@ -224,8 +224,10 @@ export default async function BlogPost({
               </p>
 
               <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-hair pt-6">
+                {/* Editorial byline rather than a personal one: these pieces
+                    are explanation, not first-hand testimony. */}
                 <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-paper">
-                  Mayank Jain
+                  Curious with Mayank
                 </span>
                 <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
                   {post.date}
