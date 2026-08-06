@@ -49,6 +49,431 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'dpdp-act-for-smes-using-ai-tools-2026',
+    tag: 'Compliance',
+    title: {
+      before: 'What the ',
+      em: 'DPDP Act',
+      after: ' Means for an Indian SME Using AI Tools in 2026',
+    },
+    plainTitle:
+      'What the DPDP Act Means for an Indian SME Using AI Tools in 2026',
+    standfirst:
+      'There is no turnover exemption and no employee-count exemption. A fifteen-person business holding customer names and phone numbers is a Data Fiduciary, and the transition period is running out. Here is the operator’s version, not the law firm’s.',
+    description:
+      'DPDP Act compliance for Indian small businesses using AI tools in 2026: who counts as a Data Fiduciary, what changes when customer data goes into an AI tool, and what to fix before the transition period ends.',
+    date: 'August 2026',
+    isoDate: '2026-08-06',
+    readTime: '9 min read',
+    tldr:
+      'India’s DPDP Act applies to businesses of every size. There is no blanket exemption by turnover or headcount, so most SMEs holding customer contact details are Data Fiduciaries in 2026. The DPDP Rules were notified in November 2025 with an eighteen-month transition, which places full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. The practical work for an SME using AI tools in 2026 is knowing what personal data goes into which tool, obtaining consent in clear language, and putting terms in writing with vendors.',
+    body: [
+      {
+        t: 'callout',
+        label: 'Not legal advice',
+        text: 'This is a plain-language explanation written for business owners, not a legal opinion. DPDP rules and timelines are still being operationalised through 2026 and specifics continue to move. Confirm anything that carries consequence with a qualified data protection lawyer before acting on it.',
+      },
+      { t: 'h2', text: 'Does the DPDP Act Apply to a Small Business in 2026?' },
+      {
+        t: 'p',
+        text: 'Yes, in almost all cases. India’s Digital Personal Data Protection framework does not provide a blanket exemption based on turnover, headcount or revenue. Any organisation deciding why and how personal data gets processed is a Data Fiduciary, which in 2026 includes a fifteen-person business holding a spreadsheet of customer names and phone numbers.',
+      },
+      {
+        t: 'p',
+        text: 'What varies by size is the level of obligation rather than whether obligations exist at all. A separate and heavier category, the Significant Data Fiduciary, carries additional duties such as independent audits. Reported thresholds for that category include processing data belonging to very large numbers of residents, high annual turnover, or handling sensitive data and using AI for profiling and automated decisions. Most SMEs sit outside it, and inside the core requirements regardless.',
+      },
+      { t: 'h2', text: 'What Are the DPDP Deadlines That Matter in 2026?' },
+      {
+        t: 'p',
+        text: 'The DPDP Rules were notified in November 2025 and carry an eighteen-month transition, which places full enforcement and the Data Protection Board’s ability to impose penalties around mid-May 2027. Through 2026 the regime is in its softer phase, with the Consent Manager framework reported as due to become operational during the year. The practical reading for 2026 is that this is preparation time, not spare time.',
+      },
+      {
+        t: 'table',
+        head: ['Milestone', 'Reported timing', 'What it means for an SME'],
+        rows: [
+          ['DPDP Rules notified', 'November 2025', 'The eighteen-month clock starts'],
+          ['Consent Manager framework operational', 'During 2026', 'Consent infrastructure becomes available'],
+          ['Soft enforcement phase', 'Through 2026', 'Time to fix records and consent language'],
+          ['Full enforcement and penalties', 'Around mid-May 2027', 'The Board can act on complaints'],
+        ],
+      },
+      {
+        t: 'p',
+        text: 'Treat these as reported timings rather than settled fact. Government implementation dates have moved before and the sensible planning assumption for 2026 is to be ready earlier than required rather than to time the work to a deadline that may shift.',
+      },
+      { t: 'h2', text: 'What Changes When You Put Customer Data Into an AI Tool?' },
+      {
+        t: 'p',
+        text: 'Pasting a customer list into a general-purpose AI tool is a disclosure of personal data to a third party. It does not become anonymous because it went into a chat box. The questions that matter in 2026 are what consent was obtained for that use, where the vendor stores and processes the data, whether it is used to train models, and whether any of that is documented.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Names, phone numbers, email addresses and order histories are personal data, whatever tool they are pasted into.',
+          'Consumer-tier AI accounts frequently have different data handling terms from business or enterprise tiers.',
+          'Free trials and personal accounts used for work are a common and invisible source of exposure in 2026.',
+          'Screenshots of customer records shared into chat tools count too.',
+          'A vendor promising not to train on your data is meaningful only if it is written into the terms you accepted.',
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'The shadow tool problem',
+        text: 'The largest practical DPDP risk inside most SMEs in 2026 is not the systems the owner knows about. It is the free AI account a team member signed up for personally and now pastes customer emails into every week. Nobody approved it and nobody documented it, which means nobody can answer a question about it if one arrives.',
+      },
+      { t: 'h2', text: 'How Should an SME Prepare in 2026?' },
+      {
+        t: 'p',
+        text: 'Start with an inventory, because nothing else can be decided without one. Most businesses cannot immediately answer which systems hold customer personal data, which staff have access, and which external tools it has been shared with. Producing that list in 2026 usually surfaces two or three exposures nobody had considered, and it is the input every later decision depends on.',
+      },
+      { t: 'h3', text: 'Step 1: List where personal data actually lives' },
+      {
+        t: 'p',
+        text: 'Every system, spreadsheet, inbox and third-party tool holding customer information. Include the personal accounts staff use for work, because those are where undocumented processing tends to occur and where an inventory built only from official systems will be wrong.',
+      },
+      { t: 'h3', text: 'Step 2: Fix the consent language' },
+      {
+        t: 'p',
+        text: 'Consent under the DPDP framework is expected to be specific, informed and given in clear language, with a genuine ability to withdraw it. A pre-ticked box or a link buried in a footer is weak in 2026. State plainly what is collected, why, and how somebody withdraws consent later.',
+      },
+      { t: 'h3', text: 'Step 3: Put vendor terms in writing' },
+      {
+        t: 'p',
+        text: 'Where a third party processes personal data on your behalf, the arrangement should be documented rather than assumed from a marketing page. That includes AI vendors, CRM providers, marketing platforms and anyone with access to your customer records.',
+      },
+      { t: 'h3', text: 'Step 4: Decide how you would answer a request' },
+      {
+        t: 'p',
+        text: 'Individuals can ask what data you hold and ask for it to be corrected or erased. Deciding in 2026 who receives that request, where it is logged and how it gets answered is far easier than improvising it under pressure with a complaint already filed.',
+      },
+      { t: 'h2', text: 'Can You Still Use AI in an Indian Business in 2026?' },
+      {
+        t: 'p',
+        text: 'Yes. The framework governs how personal data is handled, not whether AI may be used. A large share of useful AI work in 2026 involves no personal data at all: summarising a supplier contract, drafting marketing copy, classifying enquiries by topic. Those carry no DPDP exposure and should not be paused while the compliance work happens.',
+      },
+      {
+        t: 'p',
+        text: 'Where personal data is genuinely required, the workable pattern in 2026 is to minimise what is sent, use business-tier accounts with documented terms, keep processing inside tools you have assessed, and record the decision. The objective is a defensible process, not the elimination of a useful category of tool.',
+      },
+      {
+        t: 'quote',
+        text: 'Data does not become anonymous because it went into a chat box.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'Does the DPDP Act apply to small businesses in India?',
+        a: 'Yes. The framework provides no blanket exemption by turnover or headcount, so an organisation deciding why and how personal data is processed is a Data Fiduciary regardless of size. A small business holding customer names and phone numbers is covered. Heavier obligations apply only to Significant Data Fiduciaries.',
+      },
+      {
+        q: 'What is the DPDP compliance deadline?',
+        a: 'The DPDP Rules were notified in November 2025 with an eighteen-month transition, placing full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. Through 2026 the regime sits in a softer phase intended for preparation. Treat reported dates as subject to change and prepare earlier rather than later.',
+      },
+      {
+        q: 'Can I put customer data into ChatGPT or another AI tool in India?',
+        a: 'Doing so is a disclosure of personal data to a third party and needs to be treated as one. Consider what consent covers that use, what the vendor’s terms say about storage and model training, and whether the arrangement is documented. Business-tier accounts typically carry different terms from consumer accounts.',
+      },
+      {
+        q: 'What is the first thing an SME should do about DPDP in 2026?',
+        a: 'Build an inventory of where customer personal data actually lives: every system, spreadsheet, inbox and third-party tool, including personal accounts staff use for work. Most businesses discover two or three exposures they had not considered, and every subsequent decision depends on having that list.',
+      },
+      {
+        q: 'Does DPDP mean an Indian business should stop using AI?',
+        a: 'No. The framework governs how personal data is handled rather than whether AI may be used. Much useful AI work involves no personal data, such as summarising contracts or drafting copy. Where personal data is needed, minimise what is sent, use assessed tools with documented terms, and record the decision.',
+      },
+    ],
+    takeaways: [
+      'There is no size or turnover exemption. Most Indian SMEs are Data Fiduciaries.',
+      'Full enforcement is reported for around mid-May 2027, so 2026 is preparation time.',
+      'Pasting customer data into an AI tool is a disclosure to a third party.',
+      'The biggest practical risk is the unapproved tool nobody documented.',
+      'Start with an inventory of where personal data actually lives.',
+      'AI work involving no personal data carries no DPDP exposure at all.',
+    ],
+    cta: {
+      heading: 'Working out which AI uses are actually exposed',
+      text: 'The AI integration programme covers tool selection, what data should never leave your systems, and how to document the decisions, against your own operation rather than a generic checklist.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
+    slug: 'automation-vs-ai-agent-which-do-you-need-2026',
+    tag: 'Automation',
+    title: {
+      before: 'Automation or an ',
+      em: 'AI Agent',
+      after: ': Which Does Your Business Actually Need in 2026?',
+    },
+    plainTitle:
+      'Automation or an AI Agent: Which Does Your Business Actually Need in 2026?',
+    standfirst:
+      'Most businesses shopping for an AI agent in 2026 need a fixed workflow with an AI drafting step and a human approval gate. It is cheaper, it is reversible, and when it goes wrong somebody notices the same day.',
+    description:
+      'The practical difference between workflow automation and an AI agent in 2026, and a decision table for choosing between them based on task shape, reversibility and the cost of being wrong.',
+    date: 'August 2026',
+    isoDate: '2026-08-06',
+    readTime: '8 min read',
+    tldr:
+      'Workflow automation follows a fixed path decided in advance. An AI agent decides its own steps toward a goal. In 2026 most SME use cases suit a fixed workflow with an AI step inside it, because the path is knowable and the cost of a wrong decision is real. Choose an agent only where the path genuinely cannot be specified in advance, the work is reversible, and a person reviews the output before it has consequences.',
+    body: [
+      { t: 'h2', text: 'What Is the Difference Between Automation and an AI Agent in 2026?' },
+      {
+        t: 'p',
+        text: 'Workflow automation follows a path decided in advance: when this happens, do that, then that. An AI agent is given a goal and chooses its own steps, calling tools and reacting to what it finds. The distinction that matters commercially in 2026 is not intelligence but predictability. One does the same thing every time; the other may not.',
+      },
+      {
+        t: 'p',
+        text: 'A third pattern sits between them and covers most real business needs: a fixed workflow containing an AI step. The path is specified, but one stage uses a model to handle something unstructured, such as reading a document or drafting a reply. The route is predictable while the messy part is handled well.',
+      },
+      {
+        t: 'table',
+        head: ['', 'Fixed workflow', 'Workflow with an AI step', 'AI agent'],
+        rows: [
+          ['Decides the path', 'You, in advance', 'You, in advance', 'The model, at run time'],
+          ['Same input, same output', 'Always', 'Usually', 'Not guaranteed'],
+          ['Handles messy input', 'Poorly', 'Well', 'Well'],
+          ['Debugging when it breaks', 'Straightforward', 'Straightforward', 'Hard'],
+          ['Typical 2026 SME fit', 'High', 'Highest', 'Narrow'],
+        ],
+      },
+      { t: 'h2', text: 'Why Do Most SMEs Not Need an Agent in 2026?' },
+      {
+        t: 'p',
+        text: 'Because the path is usually already known. If a business can describe the steps of a process on one page, the flexibility an agent provides is not being used, and what is being paid for instead is unpredictability. The failure mode is specific: an agent that takes a different route on Tuesday than it took on Monday is difficult to debug and harder to trust.',
+      },
+      {
+        t: 'p',
+        text: 'The commercial framing in 2026 also matters. Agent products are sold on capability, which is genuinely impressive, while the buyer’s actual question is whether this particular task needs a system that makes its own decisions. Frequently it does not, and a smaller build produces the same saved hours with far less to go wrong.',
+      },
+      {
+        t: 'callout',
+        label: 'The reversibility test',
+        text: 'Before choosing an agent for any 2026 use case, ask what happens if it takes a wrong action. If the action can be undone in minutes and somebody would notice the same day, agent-style autonomy is a reasonable risk. If it sends money, commits the business, or writes to a system of record nobody reviews, keep the path fixed and put a person in front of the consequence.',
+      },
+      { t: 'h2', text: 'When Does an AI Agent Genuinely Earn Its Place?' },
+      {
+        t: 'p',
+        text: 'An agent earns its place in 2026 when the path genuinely cannot be specified in advance, the work is reversible, and output is reviewed before it carries consequence. Open-ended research across sources, exploratory data gathering, and triage where the next step depends on what was just found are the honest fits. All three share a trait: being wrong is cheap and visible.',
+      },
+      {
+        t: 'ol',
+        items: [
+          'The next step genuinely depends on what the previous step discovered.',
+          'The work is reversible, or produces a draft rather than an action.',
+            'A person reviews the output before anything irreversible happens.',
+          'Being wrong is cheap and would be noticed quickly.',
+          'The volume justifies the extra cost of supervision and debugging.',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Choose Between Them in 2026?' },
+      {
+        t: 'p',
+        text: 'Write the process down first, then let the shape of it decide. If the steps fit on one page, build a fixed workflow and put an AI step wherever the input is messy. If the steps genuinely cannot be written because they depend on what is found along the way, an agent becomes a reasonable candidate, subject to the reversibility test.',
+      },
+      {
+        t: 'p',
+        text: 'The sequencing matters more than the choice. A business that cannot document the process is not ready for either option in 2026, and buying the more sophisticated one will not compensate for that. Documentation is the work that makes the tooling decision obvious.',
+      },
+      {
+        t: 'quote',
+        text: 'If the path fits on one page, you are paying for unpredictability you will not use.',
+      },
+      { t: 'h2', text: 'What Does This Cost in Practice?' },
+      {
+        t: 'p',
+        text: 'Beyond licences, agents carry supervision cost. Somebody has to review what was decided, investigate unexpected routes, and maintain the guardrails. That cost is real and recurring in 2026, and it is frequently absent from the business case, which compares tool prices while ignoring the hours of oversight the more autonomous option requires.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between automation and an AI agent in 2026?',
+        a: 'Workflow automation follows a path decided in advance, while an AI agent is given a goal and chooses its own steps at run time. The commercially important difference is predictability rather than intelligence: one does the same thing every time and the other may not, which changes how it is debugged and trusted.',
+      },
+      {
+        q: 'Does a small business need an AI agent?',
+        a: 'Usually not in 2026. Most SME processes have a path that can be written on one page, which means an agent’s flexibility goes unused while its unpredictability is inherited. A fixed workflow containing an AI step for the messy part typically delivers the same saved hours with far less to debug.',
+      },
+      {
+        q: 'When is an AI agent the right choice?',
+        a: 'When the path genuinely cannot be specified in advance, the work is reversible or produces a draft, a person reviews output before anything irreversible happens, and being wrong is cheap and quickly visible. Open-ended research and triage fit this description; anything touching money or commitments does not.',
+      },
+      {
+        q: 'What is a workflow with an AI step?',
+        a: 'A fixed, predictable process where one stage uses a model to handle unstructured input, such as reading a document in any format or drafting a reply somebody will edit. The route stays specified while the messy part is handled well. It is the pattern that fits most 2026 SME use cases.',
+      },
+      {
+        q: 'How do you decide between them?',
+        a: 'Write the process down first. If the steps fit on one page, build a fixed workflow with an AI step where input is messy. If the steps genuinely depend on what is discovered along the way, consider an agent, subject to whether a wrong action is reversible and would be noticed quickly.',
+      },
+    ],
+    takeaways: [
+      'The difference that matters is predictability, not intelligence.',
+      'Most 2026 SME needs fit a fixed workflow with an AI step inside it.',
+      'If the path fits on one page, agent flexibility goes unused.',
+      'Apply the reversibility test before granting any autonomy.',
+      'Agents carry supervision cost that rarely appears in the business case.',
+      'A business that cannot document the process is not ready for either.',
+    ],
+    cta: {
+      heading: 'Deciding the shape before buying the tool',
+      text: 'The automation programme works through process documentation, where an AI step belongs, and when autonomy is worth its supervision cost, using your own workflows rather than a vendor demo.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
+    slug: 'how-to-get-recommended-by-chatgpt-and-google-ai-mode-2026',
+    tag: 'AI Search',
+    title: {
+      before: 'How to Get Your Business ',
+      em: 'Recommended by ChatGPT',
+      after: ' and Google AI Mode in 2026',
+    },
+    plainTitle:
+      'How to Get Your Business Recommended by ChatGPT and Google AI Mode in 2026',
+    standfirst:
+      'Much of the advice ranking for this question is now wrong. Google stated in June 2026 that it does not use llms.txt files at all. Here is what the evidence actually supports, with an India-specific view.',
+    description:
+      'Answer engine optimisation in 2026 for Indian businesses: what Google has confirmed it does and does not use, which signals genuinely influence AI recommendations, and a self-test to check whether you appear.',
+    date: 'August 2026',
+    isoDate: '2026-08-06',
+    readTime: '9 min read',
+    tldr:
+      'Getting recommended by AI answer engines in 2026 depends on being findable, quotable and corroborated rather than on any special file. Google confirmed in June 2026 that llms.txt is not used for Search or its generative features and does not affect rankings. What helps is content structured as direct answers to specific questions, consistent business details across the places an engine can check, and third-party mentions that corroborate what your own site claims.',
+    body: [
+      { t: 'h2', text: 'What Is Answer Engine Optimisation in 2026?' },
+      {
+        t: 'p',
+        text: 'Answer engine optimisation in 2026 means being the source an AI system draws on when it composes an answer, rather than being a link a person clicks. The unit of value shifts from the ranking position to the citation. That changes what to optimise: not a page that persuades a visitor who has already arrived, but a passage that answers a specific question cleanly enough to be lifted.',
+      },
+      {
+        t: 'p',
+        text: 'It sits alongside search optimisation rather than replacing it. The pages that get cited are generally pages that could also rank, because both depend on being crawlable, credible and genuinely responsive to a question somebody asked.',
+      },
+      { t: 'h2', text: 'What Has Google Actually Confirmed in 2026?' },
+      {
+        t: 'p',
+        text: 'Google updated its AI optimisation guidance in June 2026 to state that llms.txt files are not needed for Search including its generative AI features, and that maintaining one does not positively or negatively affect visibility or rankings. The clarification sits under its mythbusting section, and Google noted it was added to address recurring community questions.',
+      },
+      {
+        t: 'p',
+        text: 'Google has also stated that no machine-readable file, AI-specific markup or Markdown version of a page is required to appear in its AI-powered surfaces, because Search does not use them. Site owners may keep an llms.txt file for other systems that consume it, but it is not a Google ranking input and not a visibility signal in 2026.',
+      },
+      {
+        t: 'callout',
+        label: 'Why this matters more than it looks',
+        text: 'A large amount of currently-ranking AEO advice in 2026 still recommends llms.txt as a priority action. Following it wastes effort on a file Google has explicitly said it does not read. Worse, it displaces the work that does matter. Check the date and the source on any AI-search advice before acting on it, including this page.',
+      },
+      { t: 'h2', text: 'What Actually Influences AI Recommendations in 2026?' },
+      {
+        t: 'p',
+        text: 'Three things carry most of the weight in 2026: being findable by ordinary crawling, being quotable at passage level, and being corroborated somewhere other than your own website. Answer engines assemble responses from sources they can reach, extract cleanly and cross-check. A site failing any one of the three is difficult to cite regardless of how well written it is.',
+      },
+      {
+        t: 'table',
+        head: ['Signal', 'What it means in practice', 'Effort'],
+        rows: [
+          ['Findable', 'Crawlable, fast, server-rendered, in the sitemap', 'Low'],
+          ['Quotable', 'Question-shaped headings, direct answers, tables', 'Medium'],
+          ['Corroborated', 'Mentions on sites you do not control', 'High'],
+          ['Consistent', 'Same name, address and details everywhere', 'Low'],
+          ['Current', 'Dated, updated, factually checkable', 'Medium'],
+        ],
+      },
+      { t: 'h3', text: 'Write the answer before the argument' },
+      {
+        t: 'p',
+        text: 'A section that opens with forty to eighty words directly answering its own heading is extractable. A section that opens with context and reaches the answer in paragraph four is not. This single structural habit does more for citation in 2026 than any technical file, because it produces passages that stand alone when lifted out of the page.',
+      },
+      { t: 'h3', text: 'Be specific enough to be checkable' },
+      {
+        t: 'p',
+        text: 'Answer engines favour content that can be corroborated. Named constraints, dated facts, and figures traceable to a primary source are more citable than adjectives. Unverifiable claims are a liability in 2026 in a way they were not when the only reader was a person skimming.',
+      },
+      { t: 'h2', text: 'What Should an Indian Business Do Specifically in 2026?' },
+      {
+        t: 'p',
+        text: 'Most published AEO advice in 2026 assumes a US context and skips the places an engine can check an Indian business. Consistency across those surfaces is unglamorous, cheap, and frequently the reason a business is invisible: the entity cannot be resolved confidently because different sources disagree about its name, address or phone number.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Google Business Profile completed accurately, with categories that match how customers describe the work.',
+          'Business directories where Indian buyers actually search, listed consistently rather than exhaustively.',
+          'The same legal name, address and phone number everywhere, including old listings nobody has updated.',
+          'An about page stating plainly what the business does, where it operates and who it serves.',
+          'Public, checkable proof of activity, such as published work, talks or podcast episodes.',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Test Whether You Appear in 2026?' },
+      {
+        t: 'p',
+        text: 'Run the questions a customer would actually ask, not your own brand name. Searching your company name proves nothing, because an engine will find it either way. The useful test in 2026 is whether you surface for the problem you solve, asked in a customer’s language, in the geography you serve.',
+      },
+      {
+        t: 'ol',
+        items: [
+          'Ask an AI assistant to recommend providers for the problem you solve, in your city.',
+          'Ask it what to look for when choosing that kind of provider, and see whose framing it uses.',
+          'Ask it a specific technical question inside your expertise and check who gets cited.',
+          'Ask it directly about your business and check whether the details returned are correct.',
+          'Repeat across at least two different assistants, since their sources differ substantially.',
+        ],
+      },
+      {
+        t: 'p',
+        text: 'Record the answers, because the value is in the change over time rather than in any single result. Two assistants asked the same question in 2026 frequently cite entirely different sources, so treat one disappointing answer as a data point rather than a verdict.',
+      },
+      {
+        t: 'quote',
+        text: 'Searching your own brand name proves nothing. Search the problem you solve.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'Does llms.txt help my business appear in AI search in 2026?',
+        a: 'No, not for Google. Google updated its guidance in June 2026 to state that llms.txt is not needed for Search including generative AI features, and that having one does not positively or negatively affect visibility or rankings. It may be kept for other systems that consume it, but it is not a Google signal.',
+      },
+      {
+        q: 'How do I get my business recommended by ChatGPT?',
+        a: 'By being findable, quotable and corroborated. Ensure pages are crawlable and server-rendered, structure content as direct answers to specific questions, keep business details consistent everywhere they appear, and build mentions on sites you do not control. There is no file or markup that shortcuts this in 2026.',
+      },
+      {
+        q: 'Is answer engine optimisation different from SEO?',
+        a: 'It overlaps heavily. The unit of value shifts from a ranking position to a citation, which favours passage-level clarity: question-shaped headings and direct answers that stand alone when extracted. Pages that get cited are generally pages that could also rank, since both need crawlability and credibility.',
+      },
+      {
+        q: 'What should an Indian business do differently for AI search in 2026?',
+        a: 'Most published advice assumes a US context. Ensure the Google Business Profile is complete and accurately categorised, list consistently in the directories Indian buyers actually use, and make sure the legal name, address and phone number match everywhere, including old listings. Inconsistency prevents confident entity resolution.',
+      },
+      {
+        q: 'How do I check whether AI assistants recommend my business?',
+        a: 'Ask the questions a customer would ask rather than your brand name, which proves nothing. Ask for recommendations for the problem you solve in your city, ask what to look for when choosing such a provider, and ask a specific technical question in your field. Repeat across at least two assistants.',
+      },
+    ],
+    takeaways: [
+      'Google confirmed in June 2026 that it does not use llms.txt for Search or AI features.',
+      'No special file or markup is required to appear in Google’s AI surfaces.',
+      'Findable, quotable and corroborated is what actually carries weight.',
+      'Open every section with a direct answer so passages survive extraction.',
+      'Consistent business details are cheap and frequently the blocker.',
+      'Test with customer questions, not your own brand name.',
+    ],
+    cta: {
+      heading: 'Getting found when the search box is an assistant',
+      text: 'The sales and marketing programme covers how buyers now discover suppliers, what changes when an assistant sits between you and the customer, and what to fix first on your own site.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
     slug: 'why-business-automation-fails-2026',
     tag: 'Automation',
     title: {
