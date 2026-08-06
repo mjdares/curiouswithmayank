@@ -105,21 +105,24 @@ body {
     color: #8e8e98;
   }
 
+  /* The hero lockup is the brand itself: "Curious with Mayank Jain".
+     The two lines are sized as one unit, roughly 3:1, so the name reads as
+     part of the title rather than as a caption under it. */
   .t-hero {
     font-family: var(--font-instrument), "Times New Roman", serif;
-    font-size: clamp(5rem, 24vw, 15rem);
-    line-height: 0.82;
+    font-size: clamp(4.5rem, 23vw, 14.5rem);
+    line-height: 0.84;
     letter-spacing: -0.035em;
     font-weight: 400;
   }
 
-  /* The name, set like an author credit under a book title. */
-  .t-byline {
-    font-size: clamp(1.15rem, 2.7vw, 2.05rem);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: 0.26em;
-    text-transform: uppercase;
+  .t-hero-sub {
+    font-family: var(--font-instrument), "Times New Roman", serif;
+    font-size: clamp(1.6rem, 6.2vw, 5rem);
+    line-height: 1.06;
+    letter-spacing: -0.025em;
+    font-weight: 400;
+    margin-top: 0.14em;
   }
 
   .t-display {

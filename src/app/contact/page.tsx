@@ -103,8 +103,8 @@ export default function ContactPage() {
             </h1>
 
             <p className="t-lead measure-wide mt-9" data-reveal style={delay(90)}>
-              I read every message myself. The more specific you are about where
-              you are stuck, the more useful my first reply will be.
+              I read every message. The more specific you are about where you
+              are stuck, the more useful I could be for you.
             </p>
 
             <div className="mt-11" data-reveal style={delay(150)}>

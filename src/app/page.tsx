@@ -88,11 +88,10 @@ export default function Home() {
             {/* Title card: the word, then the name under it like a book jacket. */}
             <div className="mt-12 grid items-end gap-8 xl:grid-cols-[auto_1fr] xl:gap-16">
               <h1 data-reveal>
-                <span className="t-hero block text-paper">
-                  Curious<span className="text-accent">.</span>
-                </span>
-                <span className="t-byline mt-7 block border-t border-hair pt-6 text-paper">
-                  Mayank Jain
+                <span className="t-hero block text-paper">Curious</span>
+                <span className="t-hero-sub block text-dim">
+                  with <span className="text-paper">Mayank Jain</span>
+                  <span className="text-accent">.</span>
                 </span>
               </h1>
               <p
@@ -117,10 +116,9 @@ export default function Home() {
                   data-reveal
                   style={delay(100)}
                 >
-                  I am Mayank Jain. A computer engineer by training and self
-                  taught in everything since. I work where sales, marketing and
-                  technology meet, helping founders turn what they know into
-                  systems that keep running after the meeting ends.
+                  I work where sales, marketing and technology meet, helping
+                  founders turn what they know into systems that keep running
+                  after the meeting ends.
                 </p>
 
                 <div

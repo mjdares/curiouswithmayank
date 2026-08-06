@@ -82,7 +82,7 @@ export default function ContactForm({ type }: ContactFormProps) {
         <p className="t-eyebrow">Received</p>
         <h3 className="t-h2 mt-5 text-paper">Thank you. It landed.</h3>
         <p className="t-lead mx-auto mt-5 max-w-md">
-          I read every one of these myself and usually reply within a day or two.
+          I read every one of these and usually reply within a day or two.
           If it is urgent, write to connect@distk.in and say so in the subject.
         </p>
       </div>

@@ -82,7 +82,15 @@ export default function SiteFooter() {
             &copy; 2026 Mayank Jain
           </p>
           <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
-            Built in India
+            Built in India <span className="text-hair-strong">/</span> Powered by{' '}
+            <a
+              href="https://distk.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted transition-colors hover:text-accent"
+            >
+              Distk.in
+            </a>
           </p>
         </div>
       </div>
