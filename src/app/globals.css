@@ -209,6 +209,127 @@ body {
     color: #cfa75f;
   }
 
+  /* ---------- article prose ----------
+     Mirrors the block set used by the Distk blog template (h2/h3, p, lists,
+     data table, callout, pull quote) in this site's palette. */
+  .prose-article {
+    max-width: 42rem;
+  }
+
+  .prose-article > * + * {
+    margin-top: 1.5rem;
+  }
+
+  /* The body opens on an h2; its section already provides the space above. */
+  .prose-article > :first-child {
+    margin-top: 0;
+  }
+
+  .prose-article h2 {
+    font-family: var(--font-instrument), "Times New Roman", serif;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #f2f0ec;
+    margin-top: 3.75rem;
+  }
+
+  .prose-article h3 {
+    font-family: var(--font-instrument), "Times New Roman", serif;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    line-height: 1.25;
+    color: #f2f0ec;
+    margin-top: 2.75rem;
+  }
+
+  .prose-article p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    font-weight: 300;
+    color: #b4b4be;
+  }
+
+  .prose-article a {
+    color: #f2f0ec;
+    text-decoration: underline;
+    text-decoration-color: #cfa75f;
+    text-underline-offset: 5px;
+  }
+
+  .prose-article a:hover {
+    color: #cfa75f;
+  }
+
+  .prose-article ul,
+  .prose-article ol {
+    display: grid;
+    gap: 0.85rem;
+    counter-reset: step;
+  }
+
+  .prose-article li {
+    position: relative;
+    padding-left: 2rem;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    font-weight: 300;
+    color: #b4b4be;
+  }
+
+  .prose-article ul > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.92em;
+    width: 0.75rem;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .prose-article ol > li {
+    counter-increment: step;
+  }
+
+  .prose-article ol > li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0.35em;
+    font-family: var(--font-plex-mono), monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: #cfa75f;
+  }
+
+  .article-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+
+  .article-table th,
+  .article-table td {
+    border-top: 1px solid rgba(255, 255, 255, 0.11);
+    padding: 0.9rem 1rem 0.9rem 0;
+    text-align: left;
+    vertical-align: top;
+    font-weight: 300;
+    color: #b4b4be;
+  }
+
+  .article-table th {
+    font-family: var(--font-plex-mono), monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #8e8e98;
+    border-top: 0;
+  }
+
+  .article-table tbody tr td:first-child {
+    color: #f2f0ec;
+  }
+
   /* ---------- controls ---------- */
   .btn {
     display: inline-flex;

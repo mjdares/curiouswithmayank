@@ -8,6 +8,7 @@ const links = [
   { href: '/training', label: 'Training' },
   { href: '/brand-kickstart', label: 'Brand Kickstart' },
   { href: '/podcast', label: 'Podcast' },
+  { href: '/blog', label: 'Journal' },
 ];
 
 export default function SiteNav({ active }: { active?: string }) {

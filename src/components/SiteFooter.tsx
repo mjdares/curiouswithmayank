@@ -8,6 +8,7 @@ const columns = [
       { label: 'Training', href: '/training' },
       { label: 'Brand Kickstart', href: '/brand-kickstart' },
       { label: 'Podcast', href: '/podcast' },
+      { label: 'Journal', href: '/blog' },
       { label: 'Contact', href: '/contact' },
     ],
   },
