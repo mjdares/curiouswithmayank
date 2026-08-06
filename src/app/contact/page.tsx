@@ -190,7 +190,7 @@ export default function ContactPage() {
                     { label: 'Distk.in', href: 'https://distk.in' },
                     { label: 'YouTube', href: 'https://youtube.com/@curiouswithmayank' },
                     { label: 'Instagram', href: 'https://www.instagram.com/curiouswithmayank/' },
-                    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/themayankjain/' },
+                    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mj0/' },
                   ].map((item) => (
                     <li key={item.label}>
                       <a

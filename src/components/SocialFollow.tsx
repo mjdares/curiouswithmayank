@@ -18,8 +18,8 @@ const channels = [
   },
   {
     name: 'LinkedIn',
-    handle: 'themayankjain',
-    href: 'https://www.linkedin.com/in/themayankjain/',
+    handle: 'in/mj0',
+    href: 'https://www.linkedin.com/in/mj0/',
     note: 'Longer posts on brand, sales and automation',
   },
 ];

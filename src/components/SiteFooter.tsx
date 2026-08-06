@@ -17,7 +17,7 @@ const columns = [
       { label: 'Distk.in', href: 'https://distk.in', external: true },
       { label: 'YouTube', href: 'https://youtube.com/@curiouswithmayank', external: true },
       { label: 'Instagram', href: 'https://www.instagram.com/curiouswithmayank/', external: true },
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/themayankjain/', external: true },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mj0/', external: true },
     ],
   },
 ];

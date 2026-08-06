@@ -92,7 +92,7 @@ const jsonLd = {
     "Startup Marketing"
   ],
   sameAs: [
-    "https://www.linkedin.com/in/themayankjain/",
+    "https://www.linkedin.com/in/mj0/",
     "https://www.instagram.com/curiouswithmayank/"
   ],
   worksFor: {
