@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, Instrument_Serif, Manrope } from "next/font/google";
 import Script from "next/script";
-import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 
 const instrumentSerif = Instrument_Serif({
@@ -135,7 +134,6 @@ export default function RootLayout({
         </Script>
         {children}
         <div className="grain" aria-hidden />
-        <ScrollReveal />
       </body>
     </html>
   );

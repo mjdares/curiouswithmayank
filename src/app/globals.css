@@ -440,20 +440,29 @@ body {
   mask-image: radial-gradient(circle 46% at 50% 34%, #000 15%, transparent 74%);
 }
 
-/* ---------- scroll reveal ----------
-   One IntersectionObserver, class flipped once, then it stops.
-   Transform + opacity only, so it stays on the compositor. */
+/* ---------- entrance reveal ----------
+   Pure CSS, deliberately NOT scroll-triggered and NOT JavaScript-driven.
+   An earlier IntersectionObserver version gated content on hydration, which
+   left client-side navigations rendering blank because the observer lived in
+   the root layout and never re-ran on route change. Content must never wait
+   on a script to become visible, so this is a plain load animation: it
+   applies the moment CSS parses, re-applies for free on every navigation,
+   and still renders with JavaScript switched off.
+   Transform and opacity only, so it stays on the compositor. */
 [data-reveal] {
-  opacity: 0;
-  transform: translateY(18px);
+  animation: reveal-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--reveal-delay, 0ms);
 }
 
-[data-reveal].is-in {
-  opacity: 1;
-  transform: none;
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-  transition-delay: var(--reveal-delay, 0ms);
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -461,11 +470,10 @@ body {
     scroll-behavior: auto;
   }
 
-  [data-reveal],
-  [data-reveal].is-in {
+  [data-reveal] {
+    animation: none;
     opacity: 1;
     transform: none;
-    transition: none;
   }
 
   *,
