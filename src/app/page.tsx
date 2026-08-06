@@ -364,20 +364,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* =============================== QUOTE =========================== */}
-        <section className="border-t border-hair py-24 sm:py-32">
-          <div className="shell">
-            <figure className="mx-auto max-w-3xl text-center" data-reveal>
-              <blockquote className="font-display text-[clamp(1.6rem,3.6vw,2.75rem)] italic leading-[1.28] tracking-tight text-paper">
-                &ldquo;Curiosity is not a personality trait. It is a discipline.
-                You practise it by asking one more question after the answer
-                already sounds good enough.&rdquo;
-              </blockquote>
-              <figcaption className="t-eyebrow mt-10">Mayank Jain</figcaption>
-            </figure>
-          </div>
-        </section>
-
         {/* =============================== CTA =============================
             The newsletter lives in the footer, on every page. Repeating it here
             would put two email asks on one screen. */}
