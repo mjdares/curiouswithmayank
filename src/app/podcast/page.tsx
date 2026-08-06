@@ -82,8 +82,9 @@ const shows = [
 const topics = ['Technology', 'Branding', 'Innovation', 'Leadership'];
 
 /**
- * Details taken from the episode artwork in /public. Both link to the channel
- * for now; swap in the individual video URLs when they are to hand.
+ * Links point at the start of each video. The URLs supplied carried &t=
+ * offsets (20s and 682s) from wherever playback happened to be when they were
+ * copied, which would drop a first-time viewer into the middle of the episode.
  */
 const episodes = [
   {
@@ -92,7 +93,7 @@ const episodes = [
     role: 'Principal Architect, Design Matters',
     note: 'Episode 1, Part 1',
     image: '/Podcast_image_2.jpg',
-    href: 'https://youtube.com/@curiouswithmayank',
+    href: 'https://www.youtube.com/watch?v=2zVGbFDoKcM',
   },
   {
     title: 'The Art of Control',
@@ -100,7 +101,7 @@ const episodes = [
     role: 'Designing VRL',
     note: 'Curious with Mayank',
     image: '/Podcast_image_1.jpg',
-    href: 'https://youtube.com/@curiouswithmayank',
+    href: 'https://www.youtube.com/watch?v=NzLgo-A3dHE',
   },
 ];
 
