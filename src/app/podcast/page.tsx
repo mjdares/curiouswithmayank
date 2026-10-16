@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
@@ -333,6 +334,14 @@ export default function PodcastPage() {
                 Tell me what you have built and the part of it most people get
                 wrong. If there is an episode in it, I will write back.
               </p>
+              <Link
+                href="/blog/how-to-get-on-podcasts-as-a-guest-2026"
+                className="link-chev mt-6 inline-flex"
+                data-reveal
+                style={delay(120)}
+              >
+                New to guesting? Read the guide
+              </Link>
             </div>
             <ContactForm type="podcast" />
           </div>

@@ -1257,6 +1257,885 @@ export const posts: Post[] = [
       href: '/training',
     },
   },
+
+  {
+    slug: 'how-to-get-on-podcasts-as-a-guest-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'How to Get on ',
+      em: 'Podcasts as a Guest',
+      after: ' in 2026',
+    },
+    plainTitle: 'How to Get on Podcasts as a Guest in 2026',
+    standfirst:
+      'Getting booked on a podcast is less about reach and more about fit. Hosts are looking for one clear story told by someone who has lived it. Here is the full route, from picking shows to the follow-up after the episode goes live.',
+    description:
+      'How to get on podcasts as a guest in 2026: choosing the right shows, shaping one story, pitching or applying, preparing for the recording, and using the episode afterwards. Written for founders and operators.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '8 min read',
+    tldr:
+      'To get on podcasts as a guest in 2026, pick shows whose listeners match your customers, listen to a few episodes, and shape one specific story the host has not covered. Then apply through the show’s guest form or send a short pitch. Hosts book guests who are clear, specific and easy to work with, not guests with the largest following.',
+    body: [
+      { t: 'h2', text: 'What Does It Take to Get on a Podcast in 2026?' },
+      {
+        t: 'p',
+        text: 'It takes a clear story, a show whose audience cares about that story, and a short, specific request. In 2026 most hosts receive more requests than they can record, so they say yes to the guest whose topic fits the show and who makes the booking easy. Audience size helps far less than people assume.',
+      },
+      {
+        t: 'p',
+        text: 'Hosts are solving a programming problem. Every week they need a conversation that keeps their listeners interested, and a guest who arrives with a defined angle, a few concrete examples and a working microphone removes most of the risk from that week. That is the position a guest wants to be in.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'A story you know first hand: something you built, fixed, or got wrong and learned from.',
+          'A show where that story fits the regular listener, not just the host’s curiosity.',
+          'A short pitch or application that states the angle in one or two sentences.',
+          'Basic recording readiness: headphones, a decent microphone and a quiet room.',
+          'A plan for sharing the episode once it is published.',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Find the Right Podcasts to Guest On?' },
+      {
+        t: 'p',
+        text: 'Start from your customer, not from the charts. The right podcast in 2026 is one your buyers, partners or future hires already listen to. A small show with the right listeners is usually worth more to a founder than a large general show where your story is one of hundreds and the audience is not your market.',
+      },
+      {
+        t: 'ol',
+        items: [
+          'Write down who you want to reach: the job title, the industry and the country.',
+          'Search podcast apps and YouTube for shows that interview those people or talk to them.',
+          'Ask three customers which shows they actually listen to.',
+          'Listen to at least two recent episodes of each shortlisted show before contacting it.',
+          'Note how each show takes guests: a guest form, an email address, or invitation only.',
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'Listen before you pitch',
+        text: 'The fastest way to be ignored in 2026 is to pitch a topic the show covered last month. Two episodes of listening tells you the format, the length, the tone and what has already been said, which is everything a pitch needs to sound like it was written for that show rather than sent to a list.',
+      },
+      { t: 'h2', text: 'What Story Should You Bring as a Guest?' },
+      {
+        t: 'p',
+        text: 'Bring one specific story rather than a general biography. The strongest guest angle in 2026 is a problem you solved that most people in your industry get wrong, told with real detail about what it cost and what you would do differently. Hosts can build a whole conversation around one honest, well-defined story.',
+      },
+      {
+        t: 'table',
+        head: ['Weak angle', 'Strong angle'],
+        rows: [
+          ['My journey as an entrepreneur', 'Why our first factory hire nearly ended the business'],
+          ['Marketing tips for startups', 'What happened when we stopped running paid ads for a quarter'],
+          ['The future of AI', 'Which three tasks we automated, and the one we reversed'],
+          ['Leadership lessons', 'How we handled the month we could not make payroll'],
+        ],
+      },
+      {
+        t: 'p',
+        text: 'A narrow angle is easier for a host to say yes to because they can already picture the episode. It also gives the listener something they can repeat to a colleague, which is how podcast episodes travel in 2026.',
+      },
+      { t: 'h2', text: 'How Do You Pitch or Apply to a Podcast?' },
+      {
+        t: 'p',
+        text: 'Use whatever route the show asks for. Many podcasts in 2026 have a guest form on their website, and that form is the route the host actually reads. Where there is no form, a short email works: who you are, the one story, why it fits their listeners, and a link that proves you are real. Keep it under two hundred words.',
+      },
+      { t: 'h3', text: 'When the show has a guest form' },
+      {
+        t: 'p',
+        text: 'Fill in every field, and treat the free text box as the pitch itself. A form answer that says only "happy to chat about anything" gives the host nothing to decide with. Name the topic, your area of expertise, and the part of your story most people get wrong.',
+      },
+      { t: 'h3', text: 'When the show only lists an email address' },
+      {
+        t: 'p',
+        text: 'Write a subject line that states the episode idea, not a request. Mention one recent episode you listened to so the host knows the email is not part of a mass send. Offer two or three possible angles at most, and end with a simple question the host can answer quickly.',
+      },
+      { t: 'h2', text: 'How Do You Get Invited Back in 2026?' },
+      {
+        t: 'p',
+        text: 'Be easy to work with before, during and after the recording. Turn up on time with your audio checked, answer questions with examples rather than slogans, and share the episode properly once it is live. Hosts in 2026 remember the guests who helped an episode find listeners, and they recommend those guests to other hosts.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Confirm the recording slot and the platform a day ahead.',
+          'Send a short bio, a headshot and your preferred links before recording.',
+          'Share the episode on your own channels in the week it goes out.',
+          'Use the clips the show provides instead of cutting your own from the raw file.',
+          'Send a two-line thank you, and mention any listener response you received.',
+        ],
+      },
+      { t: 'h2', text: 'Why Is a Young Show Worth Your Time?' },
+      {
+        t: 'p',
+        text: 'A young podcast gives a guest more attention per episode and more room to tell the full story. In 2026 a newer show is often building its catalogue carefully, which means longer conversations, more preparation from the host and a proper edit. For a founder, that can produce a better long-form asset than a quick slot on a crowded show.',
+      },
+      {
+        t: 'p',
+        text: 'The Signal is one example. Its first episode, Part 1, features Dr. Anupama Maruvada, Psy.D (USA), Founder and Clinical Director of CBT2, and is available on YouTube at youtube.com/watch?v=7KLTuDaaJdg. Conversations on the show run 30 to 60 minutes, are recorded remotely and are edited before release.',
+      },
+      {
+        t: 'quote',
+        text: 'Hosts book clarity. A specific story beats a large following.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'How do I get on podcasts as a guest in 2026?',
+        a: 'Choose shows whose listeners match your customers, listen to a couple of recent episodes, and shape one specific story the host has not covered. Apply through the show’s guest form if it has one, or send a short email pitch. Prepare your audio and share the episode once it is live.',
+      },
+      {
+        q: 'Do I need a large audience to be a podcast guest?',
+        a: 'No. Most hosts decide on fit and clarity rather than follower counts. A guest with a specific, first-hand story that suits the show’s listeners is an easier yes than a well-known name with a vague topic. Being easy to work with matters too.',
+      },
+      {
+        q: 'How do I find podcasts that accept guests?',
+        a: 'Look for interview shows that talk to the people you want to reach, then check each show’s website or channel for a guest form, a booking email or a note about how guests are chosen. Asking your own customers which shows they listen to is one of the most reliable ways to build a shortlist.',
+      },
+      {
+        q: 'Should I pitch by email or use the guest form?',
+        a: 'Use whatever route the show asks for. If a guest form exists, it is usually the route the host reads and tracks. Email is the right choice only when no form is offered. In both cases, lead with the episode idea rather than your biography.',
+      },
+      {
+        q: 'What should I do after my podcast episode is published?',
+        a: 'Share it on your own channels in the week it goes out, use the clips the show provides, and thank the host. A guest who helps an episode find listeners is far more likely to be recommended to other hosts in 2026.',
+      },
+      {
+        q: 'Is it worth going on a new or small podcast?',
+        a: 'Often, yes. A newer show tends to give each guest more time, more preparation and a careful edit. If the listeners match your market, a smaller show can produce a more useful long-form conversation than a brief slot on a large general podcast.',
+      },
+    ],
+    takeaways: [
+      'Pick shows by who listens, not by chart position.',
+      'Listen to two recent episodes before contacting any show.',
+      'Bring one specific, first-hand story rather than a biography.',
+      'Use the show’s guest form when it has one.',
+      'Prepare your audio and arrive on time.',
+      'Share the episode properly, because hosts remember it.',
+    ],
+    cta: {
+      heading: 'Have a story worth an hour of conversation?',
+      text: 'Curious with Mayank and The Signal talk to founders, operators and specialists about the parts of the work that rarely make the press release. Tell me what you have built and what most people get wrong about it.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
+
+  {
+    slug: 'podcast-guesting-for-founders-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'What ',
+      em: 'Podcast Guesting',
+      after: ' Does for a Founder in 2026',
+    },
+    plainTitle: 'What Podcast Guesting Does for a Founder in 2026',
+    standfirst:
+      'Podcast guesting is one of the few channels where a founder gets a full hour to explain how they think. It does not replace sales or content. It gives both of them something better to point at.',
+    description:
+      'Podcast guesting for founders in 2026: what it is, why it works for trust and hiring, what it does not do, and how to make one appearance useful for months afterwards.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '7 min read',
+    tldr:
+      'Podcast guesting in 2026 means appearing on other people’s shows to tell your story to their listeners. For founders, the main value is long-form trust: prospects, partners and candidates can hear how you think before they ever speak to you. It works best as a steady habit tied to a clear story, and it should be measured on conversations started rather than downloads.',
+    body: [
+      { t: 'h2', text: 'What Is Podcast Guesting in 2026?' },
+      {
+        t: 'p',
+        text: 'Podcast guesting is appearing as an interviewee on someone else’s show rather than running your own. In 2026 it is a common way for founders and specialists to reach an existing audience without building one first. The host brings the listeners and the format; the guest brings a story, expertise and a point of view.',
+      },
+      {
+        t: 'p',
+        text: 'It differs from advertising because nothing is bought, and from running a podcast because the guest carries none of the production work. The trade is simple: the host gets a strong episode, and the guest gets time in front of listeners who chose to hear a long conversation.',
+      },
+      { t: 'h2', text: 'Why Does Podcast Guesting Work for Founders?' },
+      {
+        t: 'p',
+        text: 'Because it shows how a founder thinks, at length, in their own voice. A website states what a company does. A forty-minute conversation in 2026 shows judgement, honesty about mistakes and depth of knowledge, which are the things buyers and candidates are actually trying to assess before they commit time or money.',
+      },
+      {
+        t: 'table',
+        head: ['Who listens', 'What they take from the episode'],
+        rows: [
+          ['Prospective customers', 'Whether you understand their problem as well as you claim'],
+          ['Partners and suppliers', 'How you make decisions and treat people'],
+          ['Job candidates', 'What it would be like to work for you'],
+          ['Investors and advisors', 'How clearly you can explain the business'],
+          ['Your existing team', 'The story of the company told in one place'],
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'The sales follow-up',
+        text: 'One practical 2026 use: after a first sales call, send the prospect a link to the episode where you explain how you approach their kind of problem. It answers questions they did not ask on the call and gives them something to forward to the colleague who has to approve the decision.',
+      },
+      { t: 'h2', text: 'What Podcast Guesting Does Not Do' },
+      {
+        t: 'p',
+        text: 'It rarely produces immediate, trackable sales on its own. In 2026 most listeners hear an episode, remember a name, and act weeks later through a search or a referral, which makes attribution messy. Founders who expect a guest appearance to behave like a paid ad usually judge it too early and stop before it compounds.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'It is not a substitute for a working sales process.',
+          'It does not fix an unclear offer. An unclear offer just becomes an unclear hour.',
+          'It does not reward one appearance much. A steady habit works better.',
+          'It cannot be measured well by download counts alone.',
+        ],
+      },
+      { t: 'h2', text: 'How Should a Founder Measure Podcast Guesting in 2026?' },
+      {
+        t: 'p',
+        text: 'Measure conversations started rather than listens. The useful 2026 questions are whether prospects mention the episode, whether candidates reference it in interviews, whether the host introduces you to someone, and whether the clips earn replies on your own channels. These signals are slower than ad metrics but closer to what the business needs.',
+      },
+      {
+        t: 'ol',
+        items: [
+          'Add "How did you hear about us?" to your enquiry form if it is not already there.',
+          'Ask new hires and new customers whether they heard any of your conversations.',
+          'Track replies and messages on the posts where you share episode clips.',
+          'Note every introduction a host or listener makes on your behalf.',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Make One Appearance Last Longer?' },
+      {
+        t: 'p',
+        text: 'Treat the episode as raw material rather than a one-day announcement. A single conversation in 2026 can supply short clips, a written summary, quotes for social posts and a link for sales follow-ups for months. The work is in planning those uses before the recording, so you know which stories you want captured well.',
+      },
+      { t: 'h3', text: 'Before the recording' },
+      {
+        t: 'p',
+        text: 'Decide the two or three points you most want on record, and prepare one concrete example for each. Examples are what get clipped and shared, while general statements rarely survive the edit.',
+      },
+      { t: 'h3', text: 'After the episode goes live' },
+      {
+        t: 'p',
+        text: 'Share it in the week it is published, use the clips the show provides, and pin the episode somewhere permanent such as your website’s about page or your LinkedIn featured section. A conversation that stays findable keeps working long after its release week.',
+      },
+      {
+        t: 'quote',
+        text: 'A website says what you do. A conversation shows how you think.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'What is podcast guesting?',
+        a: 'Podcast guesting is appearing as the interviewee on someone else’s podcast. The host provides the audience and the production, and the guest provides a story and expertise. In 2026 it is a widely used way for founders and specialists to reach an established audience without building their own show first.',
+      },
+      {
+        q: 'What are the benefits of being a podcast guest for founders?',
+        a: 'The main benefit is long-form trust. Prospects, partners, investors and job candidates can hear how a founder thinks, at length and in their own voice, before speaking to them. Episodes also become reusable material for sales follow-ups, social clips and an about page.',
+      },
+      {
+        q: 'Does podcast guesting bring in customers?',
+        a: 'It can, but usually indirectly. Most listeners remember a name and act later through a search or referral, so results are hard to attribute to a single episode. It works best as a steady habit alongside a functioning sales process rather than as a replacement for one.',
+      },
+      {
+        q: 'How should I measure the results of podcast guesting?',
+        a: 'Measure conversations started: prospects and candidates who mention an episode, introductions from hosts, and replies on posts where you share clips. Download counts alone say little about whether the right people heard you, which is what matters for a founder in 2026.',
+      },
+      {
+        q: 'How many podcasts should a founder appear on?',
+        a: 'There is no fixed number. A steady rhythm of well-matched shows tends to work better than a burst of appearances followed by silence. Choose shows whose listeners match your market and keep the story sharp enough that each conversation adds something new.',
+      },
+    ],
+    takeaways: [
+      'Podcast guesting borrows an existing audience instead of building one.',
+      'Its main value for founders is long-form trust.',
+      'It will not fix an unclear offer or replace sales.',
+      'Measure conversations started, not downloads.',
+      'Plan your two or three key points before recording.',
+      'Keep the episode findable so it keeps working.',
+    ],
+    cta: {
+      heading: 'Tell your story on a show built for founders',
+      text: 'Curious with Mayank and The Signal record 30 to 60 minute conversations with founders and operators, edited properly, with clips you can use on your own channels. If you have built something and can be honest about it, pitch the episode.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
+
+  {
+    slug: 'podcast-guest-pitch-template-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'How to Pitch Yourself to a Podcast: ',
+      em: 'A Guest Pitch Template',
+      after: ' for 2026',
+    },
+    plainTitle: 'How to Pitch Yourself to a Podcast: A Guest Pitch Template for 2026',
+    standfirst:
+      'A good podcast pitch reads like a one-paragraph episode outline, not a request for a favour. Here is the structure, a template you can adapt, and the mistakes that get pitches ignored.',
+    description:
+      'How to pitch yourself to a podcast in 2026, with a guest pitch email template: subject line, opening, the one story, proof, and the close. Plus the common mistakes that get podcast pitches ignored.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '7 min read',
+    tldr:
+      'A strong podcast guest pitch in 2026 is short and specific. It names the show and a recent episode, states one episode idea in a sentence, explains why it fits the show’s listeners, offers brief proof that you know the subject, and ends with an easy question. Keep it under two hundred words and send it through the route the show asks for.',
+    body: [
+      { t: 'h2', text: 'What Makes a Podcast Pitch Work in 2026?' },
+      {
+        t: 'p',
+        text: 'A podcast pitch works when the host can picture the episode after reading it once. In 2026 hosts skim requests quickly, so the pitch has to state a specific topic, show it suits their listeners, and prove you have lived the story. Everything else, including a long biography, is secondary and often counts against you.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'It is written for one show, not sent to a list.',
+          'It leads with the episode idea, not with who you are.',
+          'It contains one concrete detail that makes the story believable.',
+          'It is short enough to read on a phone in under a minute.',
+          'It ends with a question that takes a few seconds to answer.',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Structure a Podcast Guest Pitch?' },
+      {
+        t: 'p',
+        text: 'Use five parts in a fixed order: subject line, a personal opening, the episode idea, proof, and a close. This structure suits 2026 because each part answers one question the host has, in the order they have it. Is this for me? What is the episode? Can this person deliver it? What do I do next?',
+      },
+      {
+        t: 'table',
+        head: ['Part', 'What it does', 'Length'],
+        rows: [
+          ['Subject line', 'States the episode idea', 'Under ten words'],
+          ['Opening', 'Shows you listen to the show', 'One sentence'],
+          ['Episode idea', 'The one story and why it fits', 'Two or three sentences'],
+          ['Proof', 'Why you can tell it', 'One or two sentences plus a link'],
+          ['Close', 'An easy next step', 'One question'],
+        ],
+      },
+      { t: 'h2', text: 'What Should the Podcast Pitch Template Say?' },
+      {
+        t: 'p',
+        text: 'Here is a template you can adapt for 2026. Replace every bracket with something specific to you and to the show. If any bracket stays generic after editing, the pitch is not ready to send, because generic is exactly what hosts filter out first.',
+      },
+      {
+        t: 'callout',
+        label: 'Template',
+        text: 'Subject: Episode idea: [the specific story in under ten words]. Hi [host name], I listened to your episode on [topic of a recent episode] and [one honest reaction]. I run [company] in [industry], and I would like to talk about [the specific story]. Most people in [industry] assume [common belief]; we found [what actually happened]. I think your listeners who [listener situation] would get something practical from it. For context: [one line of proof, such as years in the role or what you built], and here is my [website or LinkedIn link]. Would this suit the show, or is there a different angle that would fit better?',
+      },
+      {
+        t: 'p',
+        text: 'The final question matters in 2026. Asking whether a different angle would fit invites the host to shape the episode with you, and a host who has shaped an idea is far more likely to book it.',
+      },
+      { t: 'h2', text: 'How Do You Write the Subject Line?' },
+      {
+        t: 'p',
+        text: 'Write the subject line as an episode title rather than a request. "Guest request" or "Collaboration opportunity" gives a host nothing to judge in 2026. "Episode idea: why we stopped discounting" tells them the topic in five words, and a host can decide from the inbox whether it suits the show.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Good: Episode idea: the hire that nearly sank our factory',
+          'Good: Episode idea: what a year without paid ads taught us',
+          'Weak: Podcast guest opportunity',
+          'Weak: Would love to be on your show',
+        ],
+      },
+      { t: 'h2', text: 'Why Do Podcast Pitches Get Ignored?' },
+      {
+        t: 'p',
+        text: 'Most ignored pitches in 2026 share the same faults: they could have been sent to any show, they lead with credentials instead of an idea, or they offer a topic the show has already covered. Each of these tells the host the guest has not listened, which is the quickest way to lose a booking before it starts.',
+      },
+      {
+        t: 'table',
+        head: ['Mistake', 'Fix'],
+        rows: [
+          ['Mass email with the show name swapped in', 'Mention one specific recent episode'],
+          ['A full biography in the first paragraph', 'Lead with the episode idea'],
+          ['Five possible topics', 'One idea, with room for the host to adjust'],
+          ['A topic the show covered recently', 'Listen to recent episodes first'],
+          ['Attachments and long press kits', 'One link to a website or profile'],
+          ['Repeated follow-ups within days', 'One polite follow-up after a week or two'],
+        ],
+      },
+      { t: 'h2', text: 'When Should You Use a Form Instead of an Email?' },
+      {
+        t: 'p',
+        text: 'Whenever the show provides one. Many podcasts in 2026 publish a guest form because it keeps requests in one place and makes them easier to compare. If a form exists, an email sent around it is often missed. The same pitch structure still applies: put the episode idea and the proof into the form’s free text field.',
+      },
+      {
+        t: 'quote',
+        text: 'Pitch the episode, not yourself.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'How do I pitch myself to a podcast?',
+        a: 'Write a short message for one specific show. Mention a recent episode, state one episode idea in a sentence, explain why it fits the listeners, give brief proof that you know the subject, and end with an easy question. Send it through the route the show asks for, whether a guest form or an email address.',
+      },
+      {
+        q: 'How long should a podcast pitch be?',
+        a: 'Under two hundred words is a sensible limit in 2026. Hosts often read pitches on a phone between other tasks, and a short pitch with one clear idea is easier to say yes to than a long one with many options.',
+      },
+      {
+        q: 'What should a podcast pitch subject line say?',
+        a: 'State the episode idea as if it were a title, for example "Episode idea: what a year without paid ads taught us". Avoid generic lines such as "Guest opportunity", which give the host nothing to judge the request by.',
+      },
+      {
+        q: 'Should I follow up if a podcast does not reply?',
+        a: 'Once, politely, after a week or two. In 2026 the sensible approach is to restate the idea in a line and ask whether it suits the show. If there is still no reply, move on. Repeated follow-ups within a short time tend to close the door rather than open it.',
+      },
+      {
+        q: 'Should I attach a media kit to a podcast pitch?',
+        a: 'Usually not in the first message. A single link to your website or LinkedIn profile is enough for the host to check you are real. Offer a bio, headshot or one sheet once the host shows interest.',
+      },
+    ],
+    takeaways: [
+      'Write each pitch for one show and mention a recent episode.',
+      'Lead with the episode idea, not your biography.',
+      'Use five parts: subject, opening, idea, proof, close.',
+      'Make the subject line an episode title.',
+      'Use the show’s guest form if it has one.',
+      'Follow up once, then move on.',
+    ],
+    cta: {
+      heading: 'Try the pitch on a show that reads every one',
+      text: 'The guest form on the podcast page asks for exactly what this template covers: your topic, your area of expertise, a link, and the part of your story most people get wrong. If there is an episode in it, I will write back.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
+
+  {
+    slug: 'podcast-guest-application-what-hosts-look-for-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'How to Fill In a ',
+      em: 'Podcast Guest Application',
+      after: ' in 2026',
+    },
+    plainTitle: 'How to Fill In a Podcast Guest Application in 2026',
+    standfirst:
+      'A podcast guest form looks like admin. It is actually the whole pitch, compressed into a few fields. Here is what hosts are trying to learn from each one and how to answer it well.',
+    description:
+      'How to fill in a podcast guest application or guest form in 2026: what hosts look for in each field, how to describe your topic and expertise, and what to write in the story box so the host can say yes.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '7 min read',
+    tldr:
+      'A podcast guest application in 2026 is read as a pitch, so every field should help the host picture the episode. Name a specific topic rather than a broad category, describe your expertise in plain words, link to a profile that proves you are real, and use the free text box for one concrete story and the part most people get wrong.',
+    body: [
+      { t: 'h2', text: 'What Is a Podcast Guest Application?' },
+      {
+        t: 'p',
+        text: 'A podcast guest application is a form a show publishes so that people can request to appear as guests. In 2026 many shows prefer forms to email because every request arrives in the same shape and can be compared fairly. For the applicant, the form is the pitch, so each answer carries more weight than it appears to.',
+      },
+      {
+        t: 'p',
+        text: 'Most guest forms in 2026 ask for some version of the same things: your name and contact details, your company, the topic you want to discuss, your area of expertise, a link, and a free text box about your story. The wording varies by show, but the questions behind the fields are consistent.',
+      },
+      { t: 'h2', text: 'What Do Hosts Look For in a Guest Application?' },
+      {
+        t: 'p',
+        text: 'Hosts look for three things in 2026: a topic that fits their listeners, evidence that the applicant has lived the story, and signs the guest will be easy to work with. A form that answers all three in plain language is an easy yes. A form that is vague on any of them usually goes to the bottom of the pile.',
+      },
+      {
+        t: 'table',
+        head: ['Field', 'What the host is really asking', 'A strong answer'],
+        rows: [
+          ['Topic', 'Can I picture this episode?', 'A specific story, not a category'],
+          ['Area of expertise', 'Why you, rather than anyone else?', 'Your actual role and domain in plain words'],
+          ['Website or LinkedIn', 'Is this person real and current?', 'An up-to-date profile or company site'],
+          ['Your story', 'Is there an hour of conversation here?', 'One problem, what happened, what most people get wrong'],
+          ['Company', 'What context will listeners need?', 'The company name and a one-line description'],
+        ],
+      },
+      { t: 'h2', text: 'How Should You Describe Your Topic?' },
+      {
+        t: 'p',
+        text: 'Describe the topic as an episode, not a subject area. "Marketing" or "leadership" tells a host nothing in 2026 because every applicant could say it. "Why our best sales month came after we cut our product range in half" gives them a conversation they can already imagine, and that is the point of the field.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Weak: Scaling a business',
+          'Better: Scaling a factory floor from one shift to three',
+          'Weak: Pricing strategy',
+          'Better: What happened when we raised prices on our oldest customers',
+          'Weak: Hiring',
+          'Better: The first hire, and why we got it wrong twice',
+        ],
+      },
+      { t: 'h2', text: 'What Should You Write in the Story Box?' },
+      {
+        t: 'p',
+        text: 'Write where you started, what you built, and the part of it most people get wrong. In 2026 this box is the closest thing the form has to a conversation, and it is where hosts decide whether there is a full episode in the request. Four or five honest sentences with one concrete detail beat a page of achievements.',
+      },
+      { t: 'h3', text: 'A simple structure for the story box' },
+      {
+        t: 'ol',
+        items: [
+          'One sentence on where you started and what you do now.',
+          'One sentence on the specific problem you ran into.',
+          'One or two sentences on what you tried and what actually happened.',
+          'One sentence on what most people in your field get wrong about it.',
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'Honesty reads well',
+        text: 'Applications that admit a mistake are often stronger than ones that list only wins. A host in 2026 is looking for a guest who will be candid on the recording, and a story box that is already candid is the best evidence of that available to them.',
+      },
+      { t: 'h2', text: 'Why Do Guest Applications Get Passed Over?' },
+      {
+        t: 'p',
+        text: 'Most applications in 2026 are passed over for being vague rather than for being unimpressive. Blank optional fields, a topic described as "anything", a broken link or a story box copied from a company brochure all make the host do extra work to imagine the episode. Most hosts will simply move to the next request instead.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Topic left as "happy to discuss anything".',
+          'Expertise field filled with job title jargon instead of plain words.',
+          'A link to a profile that has not been updated in years.',
+          'A story box that reads like a sales page.',
+          'Obvious copy and paste from an application sent to another show.',
+        ],
+      },
+      { t: 'h2', text: 'What Happens After You Apply?' },
+      {
+        t: 'p',
+        text: 'Usually the host reviews requests in batches and writes back to the applicants who fit. In 2026 that reply often includes a short call or a few questions to shape the angle, then a recording slot. Shows vary, so read the guest page for timing, and do not send repeated follow-ups if the show has said how it responds.',
+      },
+      {
+        t: 'p',
+        text: 'On Curious with Mayank and The Signal, conversations run 30 to 60 minutes, are recorded remotely with good audio on both ends, are edited properly before release, and come with cross promotion across social and clips guests can use on their own channels.',
+      },
+      {
+        t: 'quote',
+        text: 'The form is the pitch. Every field is a chance to make the episode easy to picture.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'What should I write in a podcast guest application?',
+        a: 'A specific topic described as an episode, your area of expertise in plain words, a current link, and a short story covering where you started, the problem you faced, what happened, and what most people get wrong. Fill in every field, because each one helps the host picture the conversation.',
+      },
+      {
+        q: 'Is a podcast guest form better than emailing the host?',
+        a: 'If a show offers a guest form, use it. Forms keep requests in one place so hosts can compare them fairly, and an email sent around the form is easy to miss. Use email only when the show provides no form.',
+      },
+      {
+        q: 'How long should my answers be on a podcast guest form?',
+        a: 'Short and specific. A topic in one line, expertise in a phrase, and four or five sentences in the story box are usually enough in 2026. Length rarely helps; a concrete detail almost always does.',
+      },
+      {
+        q: 'Do I need media experience to apply as a podcast guest?',
+        a: 'No. In 2026 hosts are looking for a story that fits their listeners and a guest who will be honest and clear. Prior interviews can help, but a well-described first-hand story matters more than a media history.',
+      },
+      {
+        q: 'How long does it take to hear back after applying to a podcast?',
+        a: 'It varies by show. Many hosts review requests in batches and reply to the ones that fit. Check the show’s guest page for any stated timing, and avoid repeated follow-ups if the show explains how it responds.',
+      },
+    ],
+    takeaways: [
+      'Treat the guest form as the full pitch.',
+      'Describe the topic as an episode, not a category.',
+      'Use plain words for your expertise.',
+      'Link to a current profile.',
+      'Use the story box for one honest, concrete story.',
+      'Fill in every field, because each one helps the host decide.',
+    ],
+    cta: {
+      heading: 'The form is open',
+      text: 'The guest application on the podcast page asks for your topic, your area of expertise, a link, and your story. Tell me what you have built and the part of it most people get wrong. If there is an episode in it, I will write back.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
+
+  {
+    slug: 'how-to-prepare-for-a-podcast-interview-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'How to Prepare for a ',
+      em: 'Podcast Interview',
+      after: ' as a Guest in 2026',
+    },
+    plainTitle: 'How to Prepare for a Podcast Interview as a Guest in 2026',
+    standfirst:
+      'Most podcast preparation is not about rehearsing answers. It is about knowing your three stories cold, getting the audio right, and making the host’s job easy. Here is the checklist, from the week before to the week after.',
+    description:
+      'How to prepare for a podcast interview as a guest in 2026: what to research, how to prepare stories rather than scripts, a remote recording setup checklist, and what to do during and after the recording.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '8 min read',
+    tldr:
+      'To prepare for a podcast interview in 2026, listen to a recent episode, agree the angle with the host, and prepare three concrete stories rather than a script. For remote recording, use wired headphones, a decent microphone, a quiet room and a stable connection, and test it all beforehand. During the conversation, answer with examples. Afterwards, share the episode and its clips.',
+    body: [
+      { t: 'h2', text: 'How Should You Prepare for a Podcast Interview in 2026?' },
+      {
+        t: 'p',
+        text: 'Prepare stories, not scripts. The best podcast guests in 2026 arrive knowing the show, the angle they agreed with the host, and three or four concrete examples they can tell well. Memorised answers sound rehearsed on audio, while prepared stories sound like conversation, which is what listeners came for.',
+      },
+      {
+        t: 'table',
+        head: ['When', 'What to do'],
+        rows: [
+          ['A week before', 'Listen to a recent episode and confirm the angle with the host'],
+          ['A few days before', 'Prepare three stories and the one point you want remembered'],
+          ['The day before', 'Test the recording platform, microphone and headphones'],
+          ['An hour before', 'Close notifications, set up the room, have water nearby'],
+          ['The week after', 'Share the episode and the clips the show provides'],
+        ],
+      },
+      { t: 'h2', text: 'What Should You Research About the Show?' },
+      {
+        t: 'p',
+        text: 'Research the format, the host’s style and the listener. In 2026 one or two recent episodes tell you how long conversations run, whether the host interrupts or lets answers breathe, and what level of detail the audience expects. That shapes how long your answers should be and how much background you need to give.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'How long is a typical episode, and is it audio only or video too?',
+          'Does the host ask prepared questions or follow the conversation?',
+          'Who is the listener: founders, specialists, a general audience?',
+          'What topics has the show covered recently, so you do not repeat them?',
+          'Does the host send questions or an outline in advance?',
+        ],
+      },
+      { t: 'h2', text: 'How Do You Prepare Stories Instead of Scripts?' },
+      {
+        t: 'p',
+        text: 'Write down three moments from your work, each with a situation, a decision, and a result, plus what you would do differently. In 2026 these short stories are what listeners remember and what editors cut into clips. Practise telling each one aloud in under two minutes, without reading it, so it sounds natural on the day.',
+      },
+      { t: 'h3', text: 'The shape of a good podcast story' },
+      {
+        t: 'ol',
+        items: [
+          'The situation: where you were and what was at stake.',
+          'The decision: what you chose to do and why.',
+          'The result: what actually happened, including what went wrong.',
+          'The lesson: what you would tell someone facing the same thing.',
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'One point to be remembered for',
+        text: 'Before any recording in 2026, decide the single idea you want a listener to repeat to a colleague afterwards. Every story you prepare should support it. A guest with one clear point is remembered; a guest with ten good points is often remembered for none of them.',
+      },
+      { t: 'h2', text: 'What Do You Need for a Remote Podcast Recording?' },
+      {
+        t: 'p',
+        text: 'Most podcast interviews in 2026 are recorded remotely, so your setup is part of the episode. You need headphones to stop echo, a microphone better than a laptop’s built-in one, a quiet room with soft surfaces, and a stable internet connection. Test them together the day before, on the platform the host is using.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Wired headphones or earphones, so the host’s voice does not leak into your microphone.',
+          'A USB or external microphone placed close to your mouth.',
+          'A small room with curtains, carpet or furniture to reduce echo.',
+          'A wired internet connection if possible, or a seat close to the router.',
+          'Notifications switched off on every device in the room.',
+          'If it is a video episode: a light source in front of you and a tidy background.',
+        ],
+      },
+      { t: 'h2', text: 'How Should You Behave During the Recording?' },
+      {
+        t: 'p',
+        text: 'Answer the question asked, then add an example. In 2026 listeners lose interest in long general answers but stay for specifics. Let the host lead, pause before answering difficult questions, and correct yourself plainly if you misspeak, since a proper edit can tidy a restart far more easily than a rambling answer.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Keep most answers to a minute or two, then let the host follow up.',
+          'Use names, numbers you actually know, and real situations.',
+          'Avoid pitching your product. Explain the problem it solves instead.',
+          'If you do not know something, say so.',
+          'Do not read from notes word for word. Keep only short prompts nearby.',
+        ],
+      },
+      { t: 'h2', text: 'What Should You Do After the Podcast Interview?' },
+      {
+        t: 'p',
+        text: 'Thank the host, then help the episode find listeners when it is published. In 2026 that means sharing it on your own channels in its release week, using the clips the show provides, and adding the episode to your website or profile. Guests who do this are the ones hosts recommend to other shows.',
+      },
+      {
+        t: 'quote',
+        text: 'Prepare three stories and one point. Leave the rest to the conversation.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'How do I prepare for a podcast interview as a guest?',
+        a: 'Listen to a recent episode, confirm the angle with the host, and prepare three concrete stories rather than a script. Decide the one point you want remembered. Test your microphone, headphones and connection the day before, and switch off notifications before you start.',
+      },
+      {
+        q: 'What equipment do I need to be a podcast guest remotely?',
+        a: 'Wired headphones to prevent echo, an external or USB microphone placed close to you, a quiet room with soft surfaces, and a stable internet connection. For video episodes, add a light source in front of you and a tidy background.',
+      },
+      {
+        q: 'Should I ask for podcast questions in advance?',
+        a: 'It is reasonable to ask for an outline or the main themes. Some hosts share questions and some prefer an unscripted conversation. Either way, prepare stories that suit the agreed angle rather than memorising answers, because rehearsed answers sound stiff on audio.',
+      },
+      {
+        q: 'How long should my answers be in a podcast interview?',
+        a: 'Most answers work best at a minute or two, followed by space for the host to ask a follow-up. Longer stories are fine when they are concrete, but long general answers tend to lose listeners in 2026.',
+      },
+      {
+        q: 'What should I avoid as a podcast guest?',
+        a: 'Avoid pitching your product directly, reading from a script, claiming knowledge you do not have, and joining with untested audio. Explain the problems you solve and the decisions you made instead, which is more useful to listeners and more persuasive.',
+      },
+    ],
+    takeaways: [
+      'Prepare three stories and one point, not a script.',
+      'Listen to a recent episode before recording.',
+      'Use headphones, a proper microphone and a quiet room.',
+      'Test the whole setup the day before.',
+      'Answer the question, then give an example.',
+      'Share the episode and the clips in its release week.',
+    ],
+    cta: {
+      heading: 'Ready to have the conversation?',
+      text: 'Recordings for Curious with Mayank and The Signal are remote, 30 to 60 minutes long, and edited properly before release, with clips you can use afterwards. If you have a story worth preparing for, pitch it.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
+
+  {
+    slug: 'podcast-guest-one-sheet-2026',
+    tag: 'Podcast',
+    title: {
+      before: 'What to Put on a ',
+      em: 'Podcast Guest One Sheet',
+      after: ' in 2026',
+    },
+    plainTitle: 'What to Put on a Podcast Guest One Sheet in 2026',
+    standfirst:
+      'A one sheet is the page a host opens when deciding whether to book you and again when writing your introduction. It should answer both jobs in under a minute of reading.',
+    description:
+      'What to put on a podcast guest one sheet or guest media kit in 2026: the sections hosts use, how to write talking points and a short bio, what to leave out, and when to send it.',
+    date: 'October 2026',
+    isoDate: '2026-10-16',
+    readTime: '6 min read',
+    tldr:
+      'A podcast guest one sheet in 2026 is a single page that helps a host decide on you and introduce you. Include a headshot, a short bio, three specific talking points, a few sample questions, relevant links and contact details. Leave out long achievement lists and claims you cannot back up. Send it once a host shows interest, not with the first pitch.',
+    body: [
+      { t: 'h2', text: 'What Is a Podcast Guest One Sheet?' },
+      {
+        t: 'p',
+        text: 'A podcast guest one sheet is a single page, usually a PDF or a web page, that summarises who you are and what you can talk about as a guest. In 2026 hosts use it twice: first to decide whether you fit the show, then to write your introduction and plan questions. It is sometimes called a guest media kit.',
+      },
+      {
+        t: 'p',
+        text: 'The difference from a résumé or a company brochure in 2026 is purpose. A one sheet exists only to make a podcast conversation easy to plan, so every line should help a host picture the episode or introduce you accurately.',
+      },
+      { t: 'h2', text: 'What Should a Podcast Guest One Sheet Include?' },
+      {
+        t: 'p',
+        text: 'Include six things in 2026: a clear headshot, a short bio, three specific talking points, a handful of sample questions, links where listeners can find you, and how to reach you. Together they let a host decide quickly and prepare without sending a follow-up email asking for the basics.',
+      },
+      {
+        t: 'table',
+        head: ['Section', 'What to include', 'Why the host needs it'],
+        rows: [
+          ['Headshot', 'A recent, well-lit photo', 'Episode artwork and social posts'],
+          ['Short bio', 'Two or three sentences, in the third person', 'Reading your introduction'],
+          ['Talking points', 'Three specific episode angles', 'Deciding fit and planning the arc'],
+          ['Sample questions', 'Four to six questions you answer well', 'Preparing the conversation'],
+          ['Links', 'Website, LinkedIn, other channels', 'Show notes and listener follow-up'],
+          ['Contact', 'Email and preferred scheduling route', 'Booking without delay'],
+        ],
+      },
+      { t: 'h2', text: 'How Do You Write Talking Points That Get Booked?' },
+      {
+        t: 'p',
+        text: 'Write each talking point as an episode title followed by one sentence of substance. In 2026 a talking point like "Operations" is ignored, while "Why we moved from three suppliers to one, and what it cost us" is easy to book. Specific points also tell the host you have stories, not only opinions.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Make each point about something you did, not something you believe in general.',
+          'Include a tension or a mistake, since that is what makes a conversation.',
+          'Keep each point to one line of title and one line of explanation.',
+          'Offer three points, so the host can choose rather than having to invent one.',
+        ],
+      },
+      { t: 'h2', text: 'How Should You Write a Podcast Guest Bio?' },
+      {
+        t: 'p',
+        text: 'Write it in the third person, two or three sentences long, so a host can read it aloud as your introduction. In 2026 the best guest bios say what you do now, what you are known for in plain words, and one specific fact that makes the conversation credible. Leave the full career history for LinkedIn.',
+      },
+      {
+        t: 'callout',
+        label: 'Read it aloud',
+        text: 'Read your bio aloud before you put it on the page. If it takes more than about twenty seconds, or contains a phrase you would never say in conversation, cut it. The host will read it to listeners, so it needs to sound natural spoken in 2026, not just look impressive written down.',
+      },
+      { t: 'h2', text: 'What Should You Leave Off a One Sheet?' },
+      {
+        t: 'p',
+        text: 'Leave off anything that does not help a host decide or prepare. In 2026 that usually means long lists of awards, dense paragraphs of company history, sales language, and any claim you could not explain on the recording. A one sheet that is sparse and accurate is more useful than one that is crowded and promotional.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'Long award and certification lists.',
+          'Pricing, offers or sales calls to action.',
+          'Statistics you cannot source if a host asks.',
+          'More than one page of content.',
+          'Topics you are not willing to discuss on the record.',
+        ],
+      },
+      { t: 'h2', text: 'When Should You Send a Podcast One Sheet?' },
+      {
+        t: 'p',
+        text: 'Send it once a host has shown interest, or link to it if the show’s form asks for supporting material. In 2026 attaching a one sheet to a first cold email adds weight without adding interest. The pitch earns the reply; the one sheet then saves the host time while they plan the episode.',
+      },
+      {
+        t: 'p',
+        text: 'Keep a web version as well as a PDF in 2026. A simple page on your own site with the same sections is easy to link from a guest form, easy to update, and does not get lost in an inbox.',
+      },
+      {
+        t: 'quote',
+        text: 'A one sheet should make the episode easy to plan, not make you look busy.',
+      },
+      { t: 'h2', text: 'Key Takeaways for 2026' },
+    ],
+    faqs: [
+      {
+        q: 'What is a podcast guest one sheet?',
+        a: 'A single page, usually a PDF or web page, that summarises who you are and what you can discuss as a podcast guest. Hosts use it to decide whether you fit the show and later to write your introduction and plan questions. It is also called a guest media kit.',
+      },
+      {
+        q: 'What should be on a podcast guest one sheet?',
+        a: 'A headshot, a short third-person bio, three specific talking points, four to six sample questions, links to your website and profiles, and contact details. Each section should help a host decide quickly or prepare the conversation.',
+      },
+      {
+        q: 'Is a podcast one sheet the same as a podcast media kit?',
+        a: 'For guests, the terms are often used interchangeably. A podcast media kit can also mean the document a show sends to sponsors about its own audience, which is a different thing. A guest one sheet is about you and your topics.',
+      },
+      {
+        q: 'Should I send a one sheet with my podcast pitch?',
+        a: 'Usually not with the first cold email. In 2026 a short pitch with one link works better. Send or link the one sheet once the host shows interest, or when a guest form asks for supporting material.',
+      },
+      {
+        q: 'How long should a podcast guest bio be?',
+        a: 'Two or three sentences, in the third person, short enough to read aloud in around twenty seconds. Say what you do now, what you are known for in plain words, and one specific fact that makes the conversation credible.',
+      },
+    ],
+    takeaways: [
+      'A one sheet helps a host decide and then introduce you.',
+      'Include headshot, bio, talking points, questions, links and contact.',
+      'Write talking points as specific episode titles.',
+      'Keep the bio to two or three sentences that read aloud well.',
+      'Leave out sales language and claims you cannot support.',
+      'Send it after interest, not with the first pitch.',
+    ],
+    cta: {
+      heading: 'Bring your talking points to the show',
+      text: 'You do not need a one sheet to apply. The guest form on the podcast page asks for your topic, your expertise, a link and your story, which is the heart of any one sheet. Tell me the part of your work most people get wrong.',
+      label: 'Pitch your story to the show',
+      href: '/podcast#be-guest',
+    },
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
