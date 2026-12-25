@@ -67,7 +67,7 @@ export const posts2027: Post[] = [
     image: '/journal/pipeline-stage-sheet.png',
     related: [
       'how-to-train-a-sales-team-2026',
-      'how-to-train-sales-team-on-products-2027', 'sales-kpis-for-small-teams-2027'],
+      'how-to-train-sales-team-on-products-2027', 'sales-kpis-for-small-teams-2027', 'sales-presentation-2027'],
     tldr:
       'Sales pipeline stages are the steps a deal passes through between a first conversation and a decision. For a small B2B team, six are usually enough: Conversation held, Problem confirmed, Decision path known, Proposal requested, Terms being settled, and Closed (won or lost). Give each stage one piece of evidence the buyer has produced. If the evidence is missing, the deal has not moved, however good the meeting felt.',
     body: [
@@ -185,7 +185,7 @@ export const posts2027: Post[] = [
     image: '/journal/brand-positioning-worksheet.png',
     related: [
       'what-founders-get-wrong-about-brand-2026',
-      'how-to-find-product-market-fit-2026', 'how-to-write-a-case-study-2027'],
+      'how-to-find-product-market-fit-2026', 'how-to-write-a-case-study-2027', 'unique-selling-proposition-2027'],
     tldr:
       'Brand positioning is the answer a buyer gives when somebody asks, “Why them and not the others?” To find yours, write down five things: who the buyer is, what they would do without you, what you do differently, what that difference is worth to them, and what proves it. Then turn it into one sentence a customer could repeat. If a rival could say the same sentence truthfully, start again.',
     body: [
@@ -1578,7 +1578,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/sales-interview-scorecard.png',
-    related: ['how-to-train-a-sales-team-2026', 'sales-incentive-plan-2027'],
+    related: ['how-to-train-a-sales-team-2026', 'sales-incentive-plan-2027', 'employee-onboarding-checklist-2027'],
     tldr:
       'Ask every candidate the same questions, in the same order, and score each answer before you talk to the other interviewers. Ask about things they have done, such as a deal they lost, not what they would do. Add a short task: let them sell you something they know, then give one piece of feedback and watch what changes. Before all this, write down what the person will sell, to whom, and with what support.',
     body: [
@@ -1686,7 +1686,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/weekly-sales-numbers.png',
-    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027', 'lead-qualification-2027'],
+    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027', 'lead-qualification-2027', 'sales-forecasting-methods-2027'],
     tldr:
       'A small sales team can run on six numbers: new enquiries, time to first reply, real conversations, quotations sent, orders won, and money collected. Count them the same way every week and look at the steps between them. The step where most people drop out is where to work first. Do not track a number unless you know what you would do differently when it changes.',
     body: [
@@ -1784,7 +1784,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/objection-sheet.png',
-    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027', 'how-to-write-a-quotation-2027'],
+    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027', 'how-to-write-a-quotation-2027', 'sales-script-2027'],
     tldr:
       'To handle a sales objection, do four things in order: stop and let the buyer finish, ask one question to find the real worry, answer only that worry with proof, and check whether it is settled. “Too expensive” can mean five different things, so a discount is often the answer to a question nobody asked. If the worry is real and you cannot fix it, say so.',
     body: [
@@ -1973,7 +1973,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/distributor-review.png',
-    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027', 'key-account-management-2027'],
+    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027', 'key-account-management-2027', 'exhibition-stall-ideas-2027'],
     tldr:
       'Managing distributors well starts with their return, not your target. Work out what a distributor earns on the money they put into your stock and credit. If it is poor, no scheme will keep them interested. Choose new ones by visiting the shops they serve, write down territory and terms, and review the same few facts every month: what reached shops, what is stuck, and who is waiting for an answer.',
     body: [
@@ -2183,7 +2183,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/margin-worksheet.png',
-    related: ['sales-incentive-plan-2027', 'how-to-write-a-quotation-2027'],
+    related: ['sales-incentive-plan-2027', 'how-to-write-a-quotation-2027', 'how-to-price-a-product-2027'],
     tldr:
       'Profit margin is profit divided by the selling price, times 100. If something costs you ₹400 and sells for ₹500, the profit is ₹100 and the margin is 20%. Markup is the same ₹100 divided by the cost, which is 25%. Confusing the two makes you charge too little. With a 20% margin, a 10% discount means you must sell twice as much to earn the same profit.',
     body: [
@@ -2852,7 +2852,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/case-study-interview.png',
-    related: ['brand-positioning-2027', 'what-founders-get-wrong-about-brand-2026'],
+    related: ['brand-positioning-2027', 'what-founders-get-wrong-about-brand-2026', 'how-to-write-a-brand-story-2027'],
     tldr:
       'A case study tells how one customer moved from a problem to a result, so that a similar buyer can decide whether you suit them. Interview the customer for twenty minutes, write it in five parts (situation, choice, work, difficulty, result), and use numbers only when you can say where they came from. Get written permission for the name, the quotes and the photos. If they refuse, tell the story without the name and say so.',
     body: [
