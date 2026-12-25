@@ -990,4 +990,343 @@ export const posts2027: Post[] = [
       },
     ],
   },
+
+  {
+    slug: 'how-to-start-a-business-podcast-2027',
+    tag: 'Podcast',
+    title: {
+      before: 'How to Start a Business Podcast in 2027: ',
+      em: 'Decide Who You Want to Meet',
+    },
+    plainTitle:
+      'How to Start a Business Podcast in 2027: Decide Who You Want to Meet',
+    standfirst:
+      'Most advice starts with microphones. Start with the people you want to spend an hour with, because in the first year they matter more than the audience.',
+    description:
+      'How to start a business podcast as a founder: choose the guest before the microphone, plan six episodes, record simply, and make each one useful in text too.',
+    ...PUBLISHED,
+    readTime: '7 min read',
+    image: '/journal/podcast-episode-plan.png',
+    related: [
+      'podcast-guesting-for-founders-2026',
+      'how-to-prepare-for-a-podcast-interview-2026',
+    ],
+    tldr:
+      'Start a business podcast if you want regular, honest conversations with people your customers respect. Do not start one for quick leads. Pick one kind of guest and one question you always want answered. Record six episodes before you judge it. Good sound matters more than a studio. Publish the video, then a written page with timestamps, so people who prefer reading or searching can use it too.',
+    body: [
+      h2('Should a founder start a podcast at all?'),
+      p('Yes, if you would enjoy the conversations even if few people listened at first. Early episodes often have a small audience. What you get straight away is an hour with someone you wanted to learn from, and a reason to call them.'),
+      p('If you need enquiries this month, do something else. Being a guest on a show that already has listeners is quicker, and the Journal has [a piece on guesting for founders](/blog/podcast-guesting-for-founders-2026). Hosting is slower. It builds a body of work under your own name.'),
+      table(
+        ['Host your own show if', 'Be a guest instead if'],
+        ['You are curious about other people’s work', 'You mainly want to tell your own story'],
+        ['You can give it a few hours for every episode', 'You have one free afternoon a month'],
+        ['You want to meet a particular kind of person', 'You want to reach an audience that exists already'],
+        ['You will still like it at episode ten', 'You need a result by next quarter']
+      ),
+      h2('What should the show be about?'),
+      p('One kind of guest, and one question you never get tired of. “Business and life” is not a subject. “How manufacturers in Gujarat got their first export order” is. A narrow show is easier to describe, easier to pitch to guests and easier to find.'),
+      p('Write it as a sentence: “I ask [kind of person] about [the thing they rarely get asked].” If you cannot name ten people who fit, the idea is too narrow or you do not know the field yet. If you can name a thousand, it is too wide.'),
+      h2('What makes an episode worth listening to?'),
+      p('Detail that only the guest could give. Three published episodes of Curious with Mayank show how much this depends on the subject and the place.'),
+      ul(
+        'An episode recorded on site at the VRL terminal in Bengaluru has the designer pointing at the wall being discussed, and explaining [how a bus hit the rafters](/podcast/art-of-control) during the work. Nobody would think to say that in a studio.',
+        'An architect was asked directly whether [people with small plots need an architect at all](/podcast/architects-blueprint). The blunt question got the most useful answer in the episode.',
+        'A psychologist’s simplest example, [a child learning to hold a pencil](/podcast/the-signal-early-signs-in-children), explained early support better than any definition.'
+      ),
+      p('The pattern is the same each time: a real place, a direct question, a small example. None of these needs a budget. All of them need preparation.'),
+      h2('What equipment do you need?'),
+      p('A microphone close to each person, a quiet room and headphones to check the sound. People forgive an ordinary picture. They leave when they have to strain to hear. For remote guests, ask each person to use a microphone and to record on their own side if the software allows it.'),
+      p('Record two minutes, stop, and listen on a phone speaker. Do this every time, before the real conversation begins. It is the cheapest insurance you can buy.'),
+      h2('How do you prepare for each guest?'),
+      ol(
+        'Read or watch what they have already said, so you do not ask for it again.',
+        'Have a fifteen-minute call. Listen for the story they tell when they think the interview has not started.',
+        'Write five questions. The third should be the one you are slightly nervous to ask.',
+        'Send the subjects, not the full list of questions. Rehearsed answers sound rehearsed.',
+        'Agree what is off limits, and whether they will see it before it goes out.'
+      ),
+      sheet(
+        'podcast-episode-plan',
+        'One-page podcast episode plan with boxes for the guest, the one question, five prompts, limits, place, clips and the written page',
+        'A blank episode plan made for this article. One sheet per guest, filled in before the recording.'
+      ),
+      h2('What do you do after recording?'),
+      p('Publish more than the video. A conversation of thirty minutes contains answers that people search for, and most of them will never press play to find out. Make a page for every episode with a plain title, timestamps, a written summary and the guest’s links.'),
+      p('Timestamps are easy to add on YouTube. Its [help page](https://support.google.com/youtube/answer/9884579) says to list the times in the description, starting with 00:00, and that each chapter must be at least ten seconds long. Write chapter names as questions or facts, not “Introduction” and “Discussion”.'),
+      p('Then cut one or two short clips where the guest says something complete. If a clip needs explaining, it is the wrong clip.'),
+      h2('How often should you publish?'),
+      p('As often as you can keep it up for a year. One good conversation a month is better than four rushed ones followed by silence. Record two or three before you publish the first, so one cancelled guest does not break the schedule.'),
+      h2('How do you know if it is working?'),
+      p('Look at different things at different times. In the first six episodes, ask whether guests say yes, and whether they share the result. After that, ask whether people mention it when they contact you. Add “How did you find me?” to your enquiry form, because a person who listened for a month rarely clicks a link you can track.'),
+      table(
+        ['When', 'Ask'],
+        ['After episode 3', 'Would I listen to this if I did not know the host?'],
+        ['After episode 6', 'Are the people I hoped to meet saying yes?'],
+        ['After episode 12', 'Has anyone mentioned an episode in a real conversation?'],
+        ['Every episode', 'What did I learn that I did not know before?']
+      ),
+      h2('Who should not start one?'),
+      p('Anyone who wants to interview customers in order to sell to them. Guests notice, and they tell others. Also anyone who finds it hard to let another person talk. The host’s main job is to be quiet at the right moment.'),
+    ],
+    faqs: [
+      {
+        q: 'How long should a business podcast episode be?',
+        a: 'As long as it stays interesting. The three Curious with Mayank episodes with pages on this site run between 26 and 30 minutes. Start around half an hour, and cut whatever you would skip as a listener.',
+      },
+      {
+        q: 'Video or audio only?',
+        a: 'Video if the place or the object matters, or if you want short clips. Audio only if recording video would stop you from publishing at all. In both cases, put the sound first.',
+      },
+      {
+        q: 'Should I pay guests or charge them?',
+        a: 'Decide on a policy and be open about it. If money changes hands in either direction, tell the audience. A listener who finds out later will doubt every other episode too.',
+      },
+    ],
+    takeaways: [
+      'Choose the kind of person before the microphone.',
+      'Ask the direct question you are nervous about.',
+      'Record a two-minute test every time.',
+      'Give every episode a written page with timestamps.',
+      'Judge it after six episodes, not after one.',
+    ],
+    cta: {
+      heading: 'Rather be a guest first?',
+      text: 'Both shows are open to founders and operators who will be honest about how they built something.',
+      label: 'Come on the podcast',
+      href: '/podcast#be-guest',
+    },
+    sources: [
+      {
+        title: 'Video Chapters',
+        publisher: 'YouTube Help',
+        date: 'read December 2026',
+        href: 'https://support.google.com/youtube/answer/9884579',
+      },
+    ],
+  },
+
+  {
+    slug: 'how-to-run-a-branding-workshop-2027',
+    tag: 'Brand',
+    title: {
+      before: 'How to Run a Branding Workshop in 2027: ',
+      em: 'A Half-Day Plan for a Small Team',
+    },
+    plainTitle:
+      'How to Run a Branding Workshop in 2027: A Half-Day Plan for a Small Team',
+    standfirst:
+      'A branding workshop goes wrong when it opens with colours and adjectives. Spend the morning on what customers said, and leave with decisions that somebody has signed.',
+    description:
+      'A half-day branding workshop plan for a small team: who to invite, the customer homework, five exercises with timings, and the decisions to leave with.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/branding-workshop-agenda.png',
+    related: [
+      'brand-positioning-2027',
+      'what-founders-get-wrong-about-brand-2026',
+    ],
+    tldr:
+      'A useful branding workshop for a small team takes about four hours, has four to eight people, and ends with written decisions. Before the day, speak to five customers and bring their exact words. On the day, compare how people describe the company, read what customers said, choose who you serve and what you refuse, write one sentence, and list what must change. Leave logos and colours for later, because those follow from the decisions.',
+    body: [
+      h2('What should a branding workshop decide?'),
+      p('Four things: who you are for, what you want them to say about you, what you will stop doing, and who will make the changes. If the day ends with a wall of sticky notes and no decision, it was a pleasant morning and nothing more.'),
+      p('It should not decide the logo. A designer can do much better work after these four answers exist, and much worse work before them.'),
+      h2('Who should be in the room?'),
+      p('Four to eight people, including the one who can say yes. Bring somebody who speaks to customers every day, somebody who delivers the work, and somebody who handles complaints. The person answering the phone often knows more about your brand than the person approving the brochure.'),
+      p('If the founder cannot stay for the whole session, move the date. A decision made without the founder will be made again next week.'),
+      h2('What homework comes first?'),
+      p('Five customer conversations, held in the two weeks before. Without them, the team will spend four hours discussing its own opinions. Ask each customer the same questions, and write down the exact words. Do not tidy them.'),
+      ol(
+        'What was going on when you started looking for someone like us?',
+        'What else did you consider, including doing nothing?',
+        'What made you choose us?',
+        'What nearly stopped you?',
+        'If a friend asked what we do, what would you say?'
+      ),
+      p('Include one customer who left or one who said no. They are usually polite, and they will tell you something the others will not. Ask permission to use their words inside the team, and remove names if they prefer.'),
+      h2('What is the plan for the day?'),
+      p('Five exercises with a break. The timings are a starting plan for about six people. Protect the last one, because that is where most workshops run out of time.'),
+      table(
+        ['Time', 'Exercise', 'What you should have at the end'],
+        ['0:00 to 0:30', 'Everyone writes, alone, what the company does and for whom. Read them all aloud', 'Proof of how different the answers are'],
+        ['0:30 to 1:30', 'Read the customers’ words. Mark every phrase that two or more people used', 'A short list in the customers’ language'],
+        ['1:30 to 1:45', 'Break', 'Quieter people get a chance to talk'],
+        ['1:45 to 2:30', 'Choose the customer you most want more of, and the work you will turn down', 'One line for each, agreed by the decision maker'],
+        ['2:30 to 3:15', 'Write the sentence, alone first, then in pairs, then together', 'One sentence, and two that were rejected'],
+        ['3:15 to 4:00', 'List what has to change so the sentence is true', 'Five changes, each with a name and a date']
+      ),
+      sheet(
+        'branding-workshop-agenda',
+        'Branding workshop agenda sheet with five exercises, their timings and a space to record the decision from each',
+        'A blank agenda and decision sheet made for this article. Fill in the last column during the session, in front of everyone.'
+      ),
+      h2('How do you stop the loudest person deciding?'),
+      p('Write before you talk. Give everybody five quiet minutes for each question, then read the answers aloud without names. The most senior person speaks last. This feels slow for the first half hour, and then it saves the day.'),
+      p('When two people disagree, ask what a customer said about it. If no customer said anything, note the disagreement as a question to go and ask. You do not have to settle it by volume.'),
+      h2('What does a good result look like?'),
+      p('An imagined example: a company that services lifts for apartment buildings. In the first exercise, six people write six different answers. Customers, though, keep using one phrase: “they pick up the phone”. The team had never mentioned it, because to them it was normal.'),
+      p('Their sentence becomes “The lift company that answers the phone.” Then comes the hard list. Who answers at eleven at night? What happens on a public holiday? The five changes are about staffing and not about design. That is a good workshop.'),
+      h2('What happens in the next thirty days?'),
+      table(
+        ['By', 'Do this'],
+        ['Next day', 'Send one page with the decisions, the names and the dates'],
+        ['Week 1', 'Change the first line of the home page and the sales introduction'],
+        ['Week 2', 'Use the sentence on ten real calls and note what people reply'],
+        ['Week 4', 'Meet for thirty minutes. Which of the five changes happened?']
+      ),
+      h2('Do you need an outside facilitator?'),
+      p('It helps when people are related, when the founder has strong views, or when the team has argued about this before. An outsider can ask the obvious question without a history attached. If none of that applies, run it yourself with this plan.'),
+      note(
+        'My interest in this',
+        'Brand building is one of the training programmes I offer, and Distk.in, which I founded, does brand identity work. You can run everything on this page without either.'
+      ),
+      h2('When is a workshop the wrong thing to do?'),
+      p('When you already know the answer and want the team to agree with it. People can tell. Say what you have decided, explain why, and ask what could go wrong. That takes thirty minutes and is more respectful than a pretend discussion.'),
+    ],
+    faqs: [
+      {
+        q: 'How long should a branding workshop take?',
+        a: 'About four hours is enough for a small team that has done the customer homework. Longer sessions tend to tire people without producing better decisions. If the company has several very different businesses, hold one session for each.',
+      },
+      {
+        q: 'Can a branding workshop be done online?',
+        a: 'Yes. Split it into two sessions of about two hours, on different days, and keep the writing time silent with cameras optional. Ask one person to record decisions in a shared document that everybody can see.',
+      },
+      {
+        q: 'What is the difference between a branding and a marketing workshop?',
+        a: 'A branding workshop decides what you want to be known for and by whom. A marketing workshop decides how those people will hear about you: channels, budget and calendar. Do the branding one first, or you will plan how to spread a message you have not agreed.',
+      },
+    ],
+    takeaways: [
+      'Talk to five customers before you book the room.',
+      'Write first, talk second, and let the senior person speak last.',
+      'Leave with decisions, names and dates.',
+      'Do not discuss logos on the day.',
+      'Check after thirty days what really changed.',
+    ],
+    cta: {
+      heading: 'Want someone outside the family to run it?',
+      text: 'The brand programme can be run as a working session on your own customers’ words.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
+    slug: 'how-to-compare-sales-training-companies-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Compare Sales Training Companies in 2027: ',
+      em: 'Seven Checks Before You Sign',
+    },
+    plainTitle:
+      'How to Compare Sales Training Companies in 2027: Seven Checks Before You Sign',
+    standfirst:
+      'Three proposals can look identical: the same modules, the same photographs, the same promises. The differences are in what happens before the session and after it.',
+    description:
+      'How to compare corporate sales training proposals: seven checks on preparation, practice and follow-up, a scoring sheet, and warning signs to watch for.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/sales-training-scorecard.png',
+    related: [
+      'trainer-coach-or-consultant-2027',
+      'how-to-train-a-sales-team-2026',
+    ],
+    tldr:
+      'Compare sales training companies on seven things: what they ask you before quoting, who will actually teach, how much of the day is practice, whether they use your own deals, what your manager gets, what happens after thirty days, and how both sides will judge it. Give each company the same one-page brief so the proposals can be compared. Be wary of anyone who guarantees a sales increase or sends a full agenda before asking a question.',
+    body: [
+      note(
+        'Read this with one eye open',
+        'I provide sales training, so I am one of the people you might be comparing. Use the seven checks on me first.'
+      ),
+      h2('Why are proposals so hard to compare?'),
+      p('Because each company answers a different question. You asked for “sales training”, and one heard negotiation, another heard motivation and a third heard CRM. The prices differ because the work differs, and nobody can tell from the cover page.'),
+      p('Fix this by sending everyone the same brief. One page is enough: what you sell, who sells it, how many people, where deals get stuck, what you want them to do differently, and your budget range. If you do not yet know where deals get stuck, find that out first. Moving your open deals onto [stages based on what the buyer did](/blog/sales-pipeline-stages-2027) will usually show you.'),
+      h2('What are the seven checks?'),
+      p('Score each from 0 to 2. Zero means no answer, one means a general answer, two means a specific answer about your company. The total matters less than where the zeros are.'),
+      table(
+        ['Check', 'Ask this', 'A strong answer sounds like'],
+        ['1. Questions first', 'What do you need to know before you quote?', 'They ask about your buyers, your lost deals and your team'],
+        ['2. The person', 'Who will be in the room, and can we speak to them?', 'A name and a call, not “one of our experts”'],
+        ['3. Practice', 'How much of the time will our people be talking?', 'A clear share of the day, with an example exercise'],
+        ['4. Your deals', 'Will you use our real cases?', 'They ask for them in advance and explain how names are protected'],
+        ['5. The manager', 'What does our sales manager do afterwards?', 'A simple routine, and time to teach it'],
+        ['6. Follow-up', 'What happens after thirty days?', 'A dated check on real calls or real deals'],
+        ['7. Judging it', 'How will we both know if it worked?', 'A behaviour you can observe, not only a feedback form']
+      ),
+      sheet(
+        'sales-training-scorecard',
+        'Scorecard for comparing three sales training companies on seven checks, scored from zero to two',
+        'A blank scorecard made for this article. Two people should score separately and then compare notes.'
+      ),
+      h2('Why does follow-up matter so much?'),
+      p('Because people forget what they do not use. In a well-known study of memory, students who were [tested on a passage remembered more a week later](https://pubmed.ncbi.nlm.nih.gov/16507066/) than those who only read it again. A classroom is not a sales floor, but it is a fair reason to ask any trainer when and how your people will have to recall and use what they heard.'),
+      p('A single day with no follow-up can still be worth buying, if your manager is ready to carry it on. If nobody will, spend less on the day and more on the month after it.'),
+      h2('What should a proposal contain?'),
+      ul(
+        'Your problem, restated in their words, so you can see whether they understood.',
+        'What people will do differently, written as behaviour you can observe.',
+        'The plan for the session, with the time given to practice.',
+        'What they need from you, and by when.',
+        'The name of the trainer, and what happens if that person is unavailable.',
+        'Everything the fee includes: travel, material, follow-up and taxes.',
+        'What you may keep, record and reuse inside the company.'
+      ),
+      h2('What are the warning signs?'),
+      table(
+        ['What you hear', 'Why to slow down'],
+        ['“We guarantee a 30 percent increase in sales”', 'They do not control your price, product or enquiries'],
+        ['A full agenda in the first email', 'It was written for somebody else'],
+        ['A long list of logos and no one you can call', 'Ask for one conversation with a past client'],
+        ['“Our method works in every industry”', 'Ask what they would change for yours'],
+        ['A discount if you sign today', 'The problem will still be there on Monday'],
+        ['No questions about the manager', 'The learning will have no home after the day ends']
+      ),
+      h2('How do you test before you commit?'),
+      p('Buy a small piece first. Ask for a paid half-day with one team, on one problem, and sit at the back. Watch your people and not the trainer. Are they talking? Are they working on real deals? Is the quietest person taking part?'),
+      p('Two weeks later, listen to three calls, with permission to record. If you can hear the one thing that was practised, go ahead with the rest. If you cannot, talk to the trainer about why before you decide.'),
+      h2('Is a large training company better than an individual?'),
+      p('It depends on the size of the job. For hundreds of people in several cities, you need a company with many trainers and a standard method. For one team with a specific problem, an individual who prepares on your deals may suit you better. In both cases, judge the person who will be in the room.'),
+      p('Being local matters less than it used to. In the room is better for practising aloud. Remote is good for short follow-ups. Many teams need one of the first and several of the second.'),
+      h2('When should you not hire anyone?'),
+      p('When nobody has yet listened to your own calls. Spend a week doing that. You may find the problem is a slow quotation, an unclear price or a product nobody can explain. Two of those are not training problems, and for the third, start with [your own product sheet](/blog/how-to-train-sales-team-on-products-2027).'),
+    ],
+    faqs: [
+      {
+        q: 'How much does corporate sales training cost in India?',
+        a: 'It varies with the trainer, the group size, travel and preparation, so a single figure would mislead you. Give every company the same brief and ask for the same inclusions. Then compare the cost per person together with what happens after the session.',
+      },
+      {
+        q: 'How many companies should we ask for a proposal?',
+        a: 'Three is usually enough to see the differences. More than that takes time from everyone, including you, and the later ones begin to blur. Speak to each one before you ask for anything in writing.',
+      },
+      {
+        q: 'Should we ask for references?',
+        a: 'Yes, and ask the reference one useful question: what are people still doing differently today? “Everyone enjoyed it” is pleasant to hear, but it is not an answer to that question. Some trainers must keep client names private, so accept a call without a published testimonial.',
+      },
+    ],
+    takeaways: [
+      'Send every company the same one-page brief.',
+      'Judge them by the questions they ask you.',
+      'Meet the person who will teach.',
+      'Pay attention to what happens after thirty days.',
+      'Try half a day before you commit to a programme.',
+    ],
+    cta: {
+      heading: 'Put my sales training through the same checks',
+      text: 'The page lists who it suits, who it does not, and what I ask for before a session.',
+      label: 'See the sales training',
+      href: '/training/sales-training',
+    },
+    sources: [
+      {
+        title:
+          'Test-enhanced learning: taking memory tests improves long-term retention',
+        publisher: 'Roediger and Karpicke, Psychological Science (PubMed record)',
+        date: '2006',
+        href: 'https://pubmed.ncbi.nlm.nih.gov/16507066/',
+      },
+    ],
+  },
 ];

@@ -88,7 +88,7 @@ const posts2026: Post[] = [
     standfirst:
       'There is no turnover exemption and no employee-count exemption. A fifteen-person business holding customer names and phone numbers is a Data Fiduciary, and the transition period is running out. Here is the operator’s version, not the law firm’s.',
     description:
-      'DPDP Act compliance for Indian small businesses using AI tools in 2026: who counts as a Data Fiduciary, what changes when customer data goes into an AI tool, and what to fix before the transition period ends.',
+      'DPDP Act compliance for Indian small businesses using AI tools: who counts as a Data Fiduciary, what changes when customer data goes into an AI tool, and what to fix before the transition period ends.',
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '9 min read',
@@ -113,40 +113,40 @@ const posts2026: Post[] = [
       },
     ],
     tldr:
-      'India’s DPDP Act applies to businesses of every size. There is no blanket exemption by turnover or headcount, so most SMEs holding customer contact details are Data Fiduciaries in 2026. The DPDP Rules were notified in November 2025 with an eighteen-month transition, which places full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. The practical work for an SME using AI tools in 2026 is knowing what personal data goes into which tool, obtaining consent in clear language, and putting terms in writing with vendors.',
+      'India’s DPDP Act applies to businesses of every size. There is no blanket exemption by turnover or headcount, so most SMEs holding customer contact details are Data Fiduciaries. The DPDP Rules were notified in November 2025 with an eighteen-month transition, which places full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. The practical work for an SME using AI tools is knowing what personal data goes into which tool, obtaining consent in clear language, and putting terms in writing with vendors.',
     body: [
       {
         t: 'callout',
         label: 'Not legal advice',
-        text: 'This is a plain-language explanation written for business owners, not a legal opinion. DPDP rules and timelines are still being operationalised through 2026 and specifics continue to move. Confirm anything that carries consequence with a qualified data protection lawyer before acting on it.',
+        text: 'This is a plain-language explanation written for business owners, not a legal opinion. DPDP rules and timelines are still being put into operation and specifics continue to move. Confirm anything that carries consequence with a qualified data protection lawyer before acting on it.',
       },
-      { t: 'h2', text: 'Does the DPDP Act Apply to a Small Business in 2026?' },
+      { t: 'h2', text: 'Does the DPDP Act Apply to a Small Business?' },
       {
         t: 'p',
-        text: 'Yes, in almost all cases. India’s Digital Personal Data Protection framework does not provide a blanket exemption based on turnover, headcount or revenue. Any organisation deciding why and how personal data gets processed is a Data Fiduciary, which in 2026 includes a fifteen-person business holding a spreadsheet of customer names and phone numbers.',
+        text: 'Yes, in almost all cases. India’s Digital Personal Data Protection framework does not provide a blanket exemption based on turnover, headcount or revenue. Any organisation deciding why and how personal data gets processed is a Data Fiduciary, which includes a fifteen-person business holding a spreadsheet of customer names and phone numbers.',
       },
       {
         t: 'p',
         text: 'What varies by size is the level of obligation rather than whether obligations exist at all. A separate and heavier category, the Significant Data Fiduciary, carries additional duties such as independent audits. Reported thresholds for that category include processing data belonging to very large numbers of residents, high annual turnover, or handling sensitive data and using AI for profiling and automated decisions. Most SMEs sit outside it, and inside the core requirements regardless.',
       },
-      { t: 'h2', text: 'What Are the DPDP Deadlines That Matter in 2026?' },
+      { t: 'h2', text: 'What Are the DPDP Deadlines That Matter?' },
       {
         t: 'p',
-        text: 'The DPDP Rules were notified on 14 November 2025 with [an eighteen-month period for phased compliance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655), which places full enforcement and the Data Protection Board’s ability to impose penalties around mid-May 2027. Through 2026 the regime is in its softer phase, with the Consent Manager framework reported as due to become operational during the year. The practical reading for 2026 is that this is preparation time, not spare time.',
+        text: 'The DPDP Rules were notified on 14 November 2025 with [an eighteen-month period for phased compliance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655), which places full enforcement and the Data Protection Board’s ability to impose penalties around mid-May 2027. The practical reading is that this is preparation time, not spare time, and as of December 2026 only a few months of it are left.',
       },
       {
         t: 'table',
         head: ['Milestone', 'Reported timing', 'What it means for an SME'],
         rows: [
           ['DPDP Rules notified', 'November 2025', 'The eighteen-month clock starts'],
-          ['Consent Manager framework operational', 'During 2026', 'Consent infrastructure becomes available'],
-          ['Soft enforcement phase', 'Through 2026', 'Time to fix records and consent language'],
+          ['Rules for registering Consent Managers', 'Reported as one year after notification, November 2026', 'Consent infrastructure becomes available'],
+          ['Time left to prepare', 'Until around mid-May 2027', 'Time to fix records and consent language'],
           ['Full enforcement and penalties', 'Around mid-May 2027', 'The Board can act on complaints'],
         ],
       },
       {
         t: 'p',
-        text: 'Treat these as reported timings rather than settled fact. Government implementation dates have moved before and the sensible planning assumption for 2026 is to be ready earlier than required rather than to time the work to a deadline that may shift.',
+        text: 'Treat these as reported timings rather than settled fact. Government implementation dates have moved before and the sensible planning assumption is to be ready earlier than required rather than to time the work to a deadline that may shift.',
       },
       { t: 'h2', text: 'What Are the Penalties and Response Times?' },
       {
@@ -168,14 +168,14 @@ const posts2026: Post[] = [
       { t: 'h2', text: 'What Changes When You Put Customer Data Into an AI Tool?' },
       {
         t: 'p',
-        text: 'Pasting a customer list into a general-purpose AI tool is a disclosure of personal data to a third party. It does not become anonymous because it went into a chat box. The questions that matter in 2026 are what consent was obtained for that use, where the vendor stores and processes the data, whether it is used to train models, and whether any of that is documented.',
+        text: 'Pasting a customer list into a general-purpose AI tool is a disclosure of personal data to a third party. It does not become anonymous because it went into a chat box. The questions that matter are what consent was obtained for that use, where the vendor stores and processes the data, whether it is used to train models, and whether any of that is documented.',
       },
       {
         t: 'ul',
         items: [
           'Names, phone numbers, email addresses and order histories are personal data, whatever tool they are pasted into.',
           'Consumer-tier AI accounts can have different terms from business tiers. OpenAI, for example, [may use content from individual plans for training](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance) unless you opt out, and by default does not for its business plans.',
-          'Free trials and personal accounts used for work are a common and invisible source of exposure in 2026.',
+          'Free trials and personal accounts used for work are a common and invisible source of exposure.',
           'Screenshots of customer records shared into chat tools count too.',
           'A vendor promising not to train on your data is meaningful only if it is written into the terms you accepted.',
         ],
@@ -183,12 +183,12 @@ const posts2026: Post[] = [
       {
         t: 'callout',
         label: 'The shadow tool problem',
-        text: 'The largest practical DPDP risk inside most SMEs in 2026 is not the systems the owner knows about. It is the free AI account a team member signed up for personally and now pastes customer emails into every week. Nobody approved it and nobody documented it, which means nobody can answer a question about it if one arrives.',
+        text: 'The largest practical DPDP risk inside most SMEs is not the systems the owner knows about. It is the free AI account a team member signed up for personally and now pastes customer emails into every week. Nobody approved it and nobody documented it, which means nobody can answer a question about it if one arrives.',
       },
-      { t: 'h2', text: 'How Should an SME Prepare in 2026?' },
+      { t: 'h2', text: 'How Should an SME Prepare?' },
       {
         t: 'p',
-        text: 'Start with an inventory, because nothing else can be decided without one. Most businesses cannot immediately answer which systems hold customer personal data, which staff have access, and which external tools it has been shared with. Producing that list in 2026 usually surfaces two or three exposures nobody had considered, and it is the input every later decision depends on.',
+        text: 'Start with an inventory, because nothing else can be decided without one. Most businesses cannot immediately answer which systems hold customer personal data, which staff have access, and which external tools it has been shared with. Producing that list usually surfaces two or three exposures nobody had considered, and it is the input every later decision depends on.',
       },
       { t: 'h3', text: 'Step 1: List where personal data actually lives' },
       {
@@ -198,7 +198,7 @@ const posts2026: Post[] = [
       { t: 'h3', text: 'Step 2: Fix the consent language' },
       {
         t: 'p',
-        text: 'Consent under the DPDP framework is expected to be specific, informed and given in clear language, with a genuine ability to withdraw it. A pre-ticked box or a link buried in a footer is weak in 2026. State plainly what is collected, why, and how somebody withdraws consent later.',
+        text: 'Consent under the DPDP framework is expected to be specific, informed and given in clear language, with a genuine ability to withdraw it. A pre-ticked box or a link buried in a footer is weak. State plainly what is collected, why, and how somebody withdraws consent later.',
       },
       { t: 'h3', text: 'Step 3: Put vendor terms in writing' },
       {
@@ -208,7 +208,7 @@ const posts2026: Post[] = [
       { t: 'h3', text: 'Step 4: Decide how you would answer a request' },
       {
         t: 'p',
-        text: 'Individuals can ask what data you hold and ask for it to be corrected or erased. Deciding in 2026 who receives that request, where it is logged and how it gets answered is far easier than improvising it under pressure with a complaint already filed.',
+        text: 'Individuals can ask what data you hold and ask for it to be corrected or erased. Deciding who receives that request, where it is logged and how it gets answered is far easier than improvising it under pressure with a complaint already filed.',
       },
       { t: 'h2', text: 'What Do a Data List and a Notice Look Like?' },
       {
@@ -230,20 +230,20 @@ const posts2026: Post[] = [
         label: 'Sample notice for a form, imagined',
         text: 'We will use your name and phone number only to answer this enquiry and prepare a quotation. We will not use them for marketing unless you agree separately. To see, correct or remove your details, or to withdraw your consent, write to [email address]. If you are not satisfied with our answer, you can complain to the Data Protection Board of India.',
       },
-      { t: 'h2', text: 'Can You Still Use AI in an Indian Business in 2026?' },
+      { t: 'h2', text: 'Can You Still Use AI in an Indian Business?' },
       {
         t: 'p',
-        text: 'Yes. The framework governs how personal data is handled, not whether AI may be used. A large share of useful AI work in 2026 involves no personal data at all: summarising a supplier contract, drafting marketing copy, classifying enquiries by topic. Those carry no DPDP exposure and should not be paused while the compliance work happens.',
+        text: 'Yes. The framework governs how personal data is handled, not whether AI may be used. A large share of useful AI work involves no personal data at all: summarising a supplier contract, drafting marketing copy, classifying enquiries by topic. Those carry no DPDP exposure and should not be paused while the compliance work happens.',
       },
       {
         t: 'p',
-        text: 'Where personal data is genuinely required, the workable pattern in 2026 is to minimise what is sent, use business-tier accounts with documented terms, keep processing inside tools you have assessed, and record the decision. The objective is a defensible process, not the elimination of a useful category of tool.',
+        text: 'Where personal data is genuinely required, the workable pattern is to minimise what is sent, use business-tier accounts with documented terms, keep processing inside tools you have assessed, and record the decision. The objective is a defensible process, not the elimination of a useful category of tool.',
       },
       {
         t: 'quote',
         text: 'Data does not become anonymous because it went into a chat box.',
       },
-      { t: 'h2', text: 'Key Takeaways for 2026' },
+      { t: 'h2', text: 'Key Takeaways' },
     ],
     faqs: [
       {
@@ -252,14 +252,14 @@ const posts2026: Post[] = [
       },
       {
         q: 'What is the DPDP compliance deadline?',
-        a: 'The DPDP Rules were notified in November 2025 with an eighteen-month transition, placing full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. Through 2026 the regime sits in a softer phase intended for preparation. Treat reported dates as subject to change and prepare earlier rather than later.',
+        a: 'The DPDP Rules were notified in November 2025 with an eighteen-month transition, placing full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. Treat reported dates as subject to change and prepare earlier rather than later.',
       },
       {
         q: 'Can I put customer data into ChatGPT or another AI tool in India?',
         a: 'Doing so is a disclosure of personal data to a third party and needs to be treated as one. Consider what consent covers that use, what the vendor’s terms say about storage and model training, and whether the arrangement is documented. Business-tier accounts typically carry different terms from consumer accounts.',
       },
       {
-        q: 'What is the first thing an SME should do about DPDP in 2026?',
+        q: 'What is the first thing an SME should do about DPDP?',
         a: 'Build an inventory of where customer personal data actually lives: every system, spreadsheet, inbox and third-party tool, including personal accounts staff use for work. Most businesses discover two or three exposures they had not considered, and every subsequent decision depends on having that list.',
       },
       {
@@ -269,7 +269,7 @@ const posts2026: Post[] = [
     ],
     takeaways: [
       'There is no size or turnover exemption. Most Indian SMEs are Data Fiduciaries.',
-      'Full enforcement is reported for around mid-May 2027, so 2026 is preparation time.',
+      'Full enforcement is reported for around mid-May 2027, so use the months before it.',
       'Pasting customer data into an AI tool is a disclosure to a third party.',
       'The biggest practical risk is the unapproved tool nobody documented.',
       'Start with an inventory of where personal data actually lives.',
@@ -294,19 +294,34 @@ const posts2026: Post[] = [
     plainTitle:
       'Automation or an AI Agent: Which Does Your Business Actually Need in 2026?',
     standfirst:
-      'Most businesses shopping for an AI agent in 2026 need a fixed workflow with an AI drafting step and a human approval gate. It is cheaper, it is reversible, and when it goes wrong somebody notices the same day.',
+      'Most businesses shopping for an AI agent need a fixed workflow with an AI drafting step and a human approval gate. It is cheaper, it is reversible, and when it goes wrong somebody notices the same day.',
     description:
-      'The practical difference between workflow automation and an AI agent in 2026, and a decision table for choosing between them based on task shape, reversibility and the cost of being wrong.',
+      'The practical difference between workflow automation and an AI agent, and a decision table for choosing between them based on task shape, reversibility and the cost of being wrong.',
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '8 min read',
+    updated: {
+      date: '25 December 2026',
+      isoDate: '2026-12-25',
+      note: 'added a source for the definitions, a one-page permission sheet and a plan for switching an agent off.',
+    },
+    image: '/journal/agent-permission-sheet.png',
+    related: ['business-automation-tools-2027', 'why-business-automation-fails-2026'],
+    sources: [
+      {
+        title: 'Building effective agents',
+        publisher: 'Anthropic',
+        date: 'read December 2026',
+        href: 'https://www.anthropic.com/engineering/building-effective-agents',
+      },
+    ],
     tldr:
-      'Workflow automation follows a fixed path decided in advance. An AI agent decides its own steps toward a goal. In 2026 most SME use cases suit a fixed workflow with an AI step inside it, because the path is knowable and the cost of a wrong decision is real. Choose an agent only where the path genuinely cannot be specified in advance, the work is reversible, and a person reviews the output before it has consequences.',
+      'Workflow automation follows a fixed path decided in advance. An AI agent decides its own steps toward a goal. Most SME use cases suit a fixed workflow with an AI step inside it, because the path is knowable and the cost of a wrong decision is real. Choose an agent only where the path genuinely cannot be specified in advance, the work is reversible, and a person reviews the output before it has consequences.',
     body: [
-      { t: 'h2', text: 'What Is the Difference Between Automation and an AI Agent in 2026?' },
+      { t: 'h2', text: 'What Is the Difference Between Automation and an AI Agent?' },
       {
         t: 'p',
-        text: 'Workflow automation follows a path decided in advance: when this happens, do that, then that. An AI agent is given a goal and chooses its own steps, calling tools and reacting to what it finds. The distinction that matters commercially in 2026 is not intelligence but predictability. One does the same thing every time; the other may not.',
+        text: 'Workflow automation follows a path decided in advance: when this happens, do that, then that. An AI agent is given a goal and chooses its own steps, calling tools and reacting to what it finds. Anthropic, which makes the Claude models, [draws the same line](https://www.anthropic.com/engineering/building-effective-agents): workflows follow predefined paths, while agents direct their own process. It also recommends finding the simplest solution possible and adding complexity only when it is needed. The distinction that matters commercially is not intelligence but predictability. One does the same thing every time; the other may not.',
       },
       {
         t: 'p',
@@ -320,27 +335,27 @@ const posts2026: Post[] = [
           ['Same input, same output', 'Always', 'Usually', 'Not guaranteed'],
           ['Handles messy input', 'Poorly', 'Well', 'Well'],
           ['Debugging when it breaks', 'Straightforward', 'Straightforward', 'Hard'],
-          ['Typical 2026 SME fit', 'High', 'Highest', 'Narrow'],
+          ['Typical SME fit', 'High', 'Highest', 'Narrow'],
         ],
       },
-      { t: 'h2', text: 'Why Do Most SMEs Not Need an Agent in 2026?' },
+      { t: 'h2', text: 'Why Do Most SMEs Not Need an Agent?' },
       {
         t: 'p',
         text: 'Because the path is usually already known. If a business can describe the steps of a process on one page, the flexibility an agent provides is not being used, and what is being paid for instead is unpredictability. The failure mode is specific: an agent that takes a different route on Tuesday than it took on Monday is difficult to debug and harder to trust.',
       },
       {
         t: 'p',
-        text: 'The commercial framing in 2026 also matters. Agent products are sold on capability, which is genuinely impressive, while the buyer’s actual question is whether this particular task needs a system that makes its own decisions. Frequently it does not, and a smaller build produces the same saved hours with far less to go wrong.',
+        text: 'The commercial framing also matters. Agent products are sold on capability, which is genuinely impressive, while the buyer’s actual question is whether this particular task needs a system that makes its own decisions. Frequently it does not, and a smaller build produces the same saved hours with far less to go wrong.',
       },
       {
         t: 'callout',
         label: 'The reversibility test',
-        text: 'Before choosing an agent for any 2026 use case, ask what happens if it takes a wrong action. If the action can be undone in minutes and somebody would notice the same day, agent-style autonomy is a reasonable risk. If it sends money, commits the business, or writes to a system of record nobody reviews, keep the path fixed and put a person in front of the consequence.',
+        text: 'Before choosing an agent for any use case, ask what happens if it takes a wrong action. If the action can be undone in minutes and somebody would notice the same day, agent-style autonomy is a reasonable risk. If it sends money, commits the business, or writes to a system of record nobody reviews, keep the path fixed and put a person in front of the consequence.',
       },
       { t: 'h2', text: 'When Does an AI Agent Genuinely Earn Its Place?' },
       {
         t: 'p',
-        text: 'An agent earns its place in 2026 when the path genuinely cannot be specified in advance, the work is reversible, and output is reviewed before it carries consequence. Open-ended research across sources, exploratory data gathering, and triage where the next step depends on what was just found are the honest fits. All three share a trait: being wrong is cheap and visible.',
+        text: 'An agent earns its place when the path genuinely cannot be specified in advance, the work is reversible, and output is reviewed before it carries consequence. Open-ended research across sources, exploratory data gathering, and triage where the next step depends on what was just found are the honest fits. All three share a trait: being wrong is cheap and visible.',
       },
       {
         t: 'ol',
@@ -352,14 +367,14 @@ const posts2026: Post[] = [
           'The volume justifies the extra cost of supervision and debugging.',
         ],
       },
-      { t: 'h2', text: 'How Do You Choose Between Them in 2026?' },
+      { t: 'h2', text: 'How Do You Choose Between Them?' },
       {
         t: 'p',
         text: 'Write the process down first, then let the shape of it decide. If the steps fit on one page, build a fixed workflow and put an AI step wherever the input is messy. If the steps genuinely cannot be written because they depend on what is found along the way, an agent becomes a reasonable candidate, subject to the reversibility test.',
       },
       {
         t: 'p',
-        text: 'The sequencing matters more than the choice. A business that cannot document the process is not ready for either option in 2026, and buying the more sophisticated one will not compensate for that. Documentation is the work that makes the tooling decision obvious.',
+        text: 'The sequencing matters more than the choice. A business that cannot document the process is not ready for either option, and buying the more sophisticated one will not compensate for that. Documentation is the work that makes the tooling decision obvious.',
       },
       {
         t: 'quote',
@@ -368,18 +383,55 @@ const posts2026: Post[] = [
       { t: 'h2', text: 'What Does This Cost in Practice?' },
       {
         t: 'p',
-        text: 'Beyond licences, agents carry supervision cost. Somebody has to review what was decided, investigate unexpected routes, and maintain the guardrails. That cost is real and recurring in 2026, and it is frequently absent from the business case, which compares tool prices while ignoring the hours of oversight the more autonomous option requires.',
+        text: 'Beyond licences, agents carry supervision cost. Somebody has to review what was decided, investigate unexpected routes, and maintain the guardrails. That cost is real and recurring, and it is frequently absent from the business case, which compares tool prices while ignoring the hours of oversight the more autonomous option requires.',
       },
-      { t: 'h2', text: 'Key Takeaways for 2026' },
+      { t: 'h2', text: 'What Should You Write Down Before Giving an Agent Access?' },
+      {
+        t: 'p',
+        text: 'Write what it may read, what it may draft, what it may do alone and what it must never do. Most problems with agents are problems of permission. An agent that can only draft can embarrass you. One that can send, pay or delete can cost you money before anybody has looked.',
+      },
+      {
+        t: 'table',
+        head: ['Level', 'Imagined example for a service company', 'Who approves'],
+        rows: [
+          ['Read', 'Open enquiries and the service calendar', 'Owner of the data'],
+          ['Draft', 'A reply to the customer and a suggested date', 'The person who sends it'],
+          ['Act alone', 'Tag the enquiry by area and type', 'Nobody, but it is logged'],
+          ['Never', 'Change a price, send a payment reminder, delete a record', 'Not available to the agent'],
+        ],
+      },
+      {
+        t: 'figure',
+        src: '/journal/agent-permission-sheet.png',
+        alt: 'One-page agent permission sheet with rows for read, draft, act alone and never, and spaces for owner, log and off switch',
+        caption: 'A blank permission sheet made for this article. If the row marked never is empty, you have not finished.',
+        width: 1600,
+        height: 1000,
+      },
+      { t: 'h2', text: 'How Do You Switch an Agent Off?' },
+      {
+        t: 'p',
+        text: 'Decide before you switch it on. An agent that nobody knows how to stop will be left running long after people stop trusting it. Agree these four things on the first day.',
+      },
+      {
+        t: 'ol',
+        items: [
+          'Who can stop it, and where the switch is. Two people should know.',
+          'What makes you stop it: for example, one wrong message to a customer, or a week in which checking took longer than doing the work.',
+          'How the job gets done by hand on the day it is off.',
+          'When you will look again. If it has been off for a month and nobody has missed it, remove its access.',
+        ],
+      },
+      { t: 'h2', text: 'Key Takeaways' },
     ],
     faqs: [
       {
-        q: 'What is the difference between automation and an AI agent in 2026?',
+        q: 'What is the difference between automation and an AI agent?',
         a: 'Workflow automation follows a path decided in advance, while an AI agent is given a goal and chooses its own steps at run time. The commercially important difference is predictability rather than intelligence: one does the same thing every time and the other may not, which changes how it is debugged and trusted.',
       },
       {
         q: 'Does a small business need an AI agent?',
-        a: 'Usually not in 2026. Most SME processes have a path that can be written on one page, which means an agent’s flexibility goes unused while its unpredictability is inherited. A fixed workflow containing an AI step for the messy part typically delivers the same saved hours with far less to debug.',
+        a: 'Usually not. Most SME processes have a path that can be written on one page, which means an agent’s flexibility goes unused while its unpredictability is inherited. A fixed workflow containing an AI step for the messy part typically delivers the same saved hours with far less to debug.',
       },
       {
         q: 'When is an AI agent the right choice?',
@@ -387,7 +439,7 @@ const posts2026: Post[] = [
       },
       {
         q: 'What is a workflow with an AI step?',
-        a: 'A fixed, predictable process where one stage uses a model to handle unstructured input, such as reading a document in any format or drafting a reply somebody will edit. The route stays specified while the messy part is handled well. It is the pattern that fits most 2026 SME use cases.',
+        a: 'A fixed, predictable process where one stage uses a model to handle unstructured input, such as reading a document in any format or drafting a reply somebody will edit. The route stays specified while the messy part is handled well. It is the pattern that fits most SME use cases.',
       },
       {
         q: 'How do you decide between them?',
@@ -396,7 +448,7 @@ const posts2026: Post[] = [
     ],
     takeaways: [
       'The difference that matters is predictability, not intelligence.',
-      'Most 2026 SME needs fit a fixed workflow with an AI step inside it.',
+      'Most SME needs fit a fixed workflow with an AI step inside it.',
       'If the path fits on one page, agent flexibility goes unused.',
       'Apply the reversibility test before granting any autonomy.',
       'Agents carry supervision cost that rarely appears in the business case.',
@@ -423,7 +475,7 @@ const posts2026: Post[] = [
     standfirst:
       'Much of the advice ranking for this question is now wrong. Google stated in June 2026 that it does not use llms.txt files at all. Here is what the evidence actually supports, with an India-specific view.',
     description:
-      'Answer engine optimisation in 2026 for Indian businesses: what Google has confirmed it does and does not use, which signals genuinely influence AI recommendations, and a self-test to check whether you appear.',
+      'Answer engine optimisation for Indian businesses: what Google has confirmed it does and does not use, which signals genuinely influence AI recommendations, and a self-test to check whether you appear.',
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '9 min read',
@@ -453,30 +505,30 @@ const posts2026: Post[] = [
       },
     ],
     tldr:
-      'Getting recommended by AI answer engines in 2026 depends on being findable, quotable and corroborated rather than on any special file. Google confirmed in June 2026 that llms.txt is not used for Search or its generative features and does not affect rankings. What helps is content structured as direct answers to specific questions, consistent business details across the places an engine can check, and third-party mentions that corroborate what your own site claims.',
+      'Getting recommended by AI answer engines depends on being findable, quotable and corroborated rather than on any special file. Google confirmed in June 2026 that llms.txt is not used for Search or its generative features and does not affect rankings. What helps is content structured as direct answers to specific questions, consistent business details across the places an engine can check, and third-party mentions that corroborate what your own site claims.',
     body: [
-      { t: 'h2', text: 'What Is Answer Engine Optimisation in 2026?' },
+      { t: 'h2', text: 'What Is Answer Engine Optimisation?' },
       {
         t: 'p',
-        text: 'Answer engine optimisation in 2026 means being the source an AI system draws on when it composes an answer, rather than being a link a person clicks. The unit of value shifts from the ranking position to the citation. That changes what to optimise: not a page that persuades a visitor who has already arrived, but a passage that answers a specific question cleanly enough to be lifted.',
+        text: 'Answer engine optimisation means being the source an AI system draws on when it composes an answer, rather than being a link a person clicks. The unit of value shifts from the ranking position to the citation. That changes what to optimise: not a page that persuades a visitor who has already arrived, but a passage that answers a specific question cleanly enough to be lifted.',
       },
       {
         t: 'p',
         text: 'It sits alongside search optimisation rather than replacing it. The pages that get cited are generally pages that could also rank, because both depend on being crawlable, credible and genuinely responsive to a question somebody asked.',
       },
-      { t: 'h2', text: 'What Has Google Actually Confirmed in 2026?' },
+      { t: 'h2', text: 'What Has Google Actually Confirmed?' },
       {
         t: 'p',
         text: 'Google updated its [AI optimisation guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in June 2026 to state that llms.txt files are not needed for Search including its generative AI features, and that maintaining one does not positively or negatively affect visibility or rankings. The clarification sits under its mythbusting section, and Google noted it was added to address recurring community questions.',
       },
       {
         t: 'p',
-        text: 'Google has also stated that no machine-readable file, AI-specific markup or Markdown version of a page is required to appear in its AI-powered surfaces, because Search does not use them. Site owners may keep an llms.txt file for other systems that consume it, but it is not a Google ranking input and not a visibility signal in 2026.',
+        text: 'Google has also stated that no machine-readable file, AI-specific markup or Markdown version of a page is required to appear in its AI-powered surfaces, because Search does not use them. Site owners may keep an llms.txt file for other systems that consume it, but it is not a Google ranking input and not a visibility signal.',
       },
       {
         t: 'callout',
         label: 'Why this matters more than it looks',
-        text: 'A large amount of currently-ranking AEO advice in 2026 still recommends llms.txt as a priority action. Following it wastes effort on a file Google has explicitly said it does not read. Worse, it displaces the work that does matter. Check the date and the source on any AI-search advice before acting on it, including this page.',
+        text: 'A large amount of currently-ranking AEO advice still recommends llms.txt as a priority action. Following it wastes effort on a file Google has explicitly said it does not read. Worse, it displaces the work that does matter. Check the date and the source on any AI-search advice before acting on it, including this page.',
       },
       { t: 'h2', text: 'What Did Google Add in December 2026?' },
       {
@@ -495,10 +547,10 @@ const posts2026: Post[] = [
         t: 'p',
         text: 'Google’s guide also warns against making a separate page for every way somebody might phrase a question. Done mainly to influence rankings or AI answers, that falls under its [scaled content abuse policy](https://developers.google.com/search/docs/essentials/spam-policies). One good page for each real question is the safer plan.',
       },
-      { t: 'h2', text: 'What Actually Influences AI Recommendations in 2026?' },
+      { t: 'h2', text: 'What Actually Influences AI Recommendations?' },
       {
         t: 'p',
-        text: 'Three things carry most of the weight in 2026: being findable by ordinary crawling, being quotable at passage level, and being corroborated somewhere other than your own website. Answer engines assemble responses from sources they can reach, extract cleanly and cross-check. A site failing any one of the three is difficult to cite regardless of how well written it is.',
+        text: 'Three things carry most of the weight: being findable by ordinary crawling, being quotable at passage level, and being corroborated somewhere other than your own website. Answer engines assemble responses from sources they can reach, extract cleanly and cross-check. A site failing any one of the three is difficult to cite regardless of how well written it is.',
       },
       {
         t: 'table',
@@ -514,17 +566,17 @@ const posts2026: Post[] = [
       { t: 'h3', text: 'Write the answer before the argument' },
       {
         t: 'p',
-        text: 'A section that opens with forty to eighty words directly answering its own heading is extractable. A section that opens with context and reaches the answer in paragraph four is not. This single structural habit does more for citation in 2026 than any technical file, because it produces passages that stand alone when lifted out of the page.',
+        text: 'A section that opens with forty to eighty words directly answering its own heading is extractable. A section that opens with context and reaches the answer in paragraph four is not. This single structural habit does more for citation than any technical file, because it produces passages that stand alone when lifted out of the page.',
       },
       { t: 'h3', text: 'Be specific enough to be checkable' },
       {
         t: 'p',
-        text: 'Answer engines favour content that can be corroborated. Named constraints, dated facts, and figures traceable to a primary source are more citable than adjectives. Unverifiable claims are a liability in 2026 in a way they were not when the only reader was a person skimming.',
+        text: 'Answer engines favour content that can be corroborated. Named constraints, dated facts, and figures traceable to a primary source are more citable than adjectives. Unverifiable claims are a liability in a way they were not when the only reader was a person skimming.',
       },
-      { t: 'h2', text: 'What Should an Indian Business Do Specifically in 2026?' },
+      { t: 'h2', text: 'What Should an Indian Business Do Specifically?' },
       {
         t: 'p',
-        text: 'Most published AEO advice in 2026 assumes a US context and skips the places an engine can check an Indian business. Consistency across those surfaces is unglamorous, cheap, and frequently the reason a business is invisible: the entity cannot be resolved confidently because different sources disagree about its name, address or phone number.',
+        text: 'Most published AEO advice assumes a US context and skips the places an engine can check an Indian business. Consistency across those surfaces is unglamorous, cheap, and frequently the reason a business is invisible: the entity cannot be resolved confidently because different sources disagree about its name, address or phone number.',
       },
       {
         t: 'ul',
@@ -536,10 +588,10 @@ const posts2026: Post[] = [
           'Public, checkable proof of activity, such as published work, talks or podcast episodes.',
         ],
       },
-      { t: 'h2', text: 'How Do You Test Whether You Appear in 2026?' },
+      { t: 'h2', text: 'How Do You Test Whether You Appear?' },
       {
         t: 'p',
-        text: 'Run the questions a customer would actually ask, not your own brand name. Searching your company name proves nothing, because an engine will find it either way. The useful test in 2026 is whether you surface for the problem you solve, asked in a customer’s language, in the geography you serve.',
+        text: 'Run the questions a customer would actually ask, not your own brand name. Searching your company name proves nothing, because an engine will find it either way. The useful test is whether you surface for the problem you solve, asked in a customer’s language, in the geography you serve.',
       },
       {
         t: 'ol',
@@ -553,29 +605,29 @@ const posts2026: Post[] = [
       },
       {
         t: 'p',
-        text: 'Record the answers, because the value is in the change over time rather than in any single result. Two assistants asked the same question in 2026 frequently cite entirely different sources, so treat one disappointing answer as a data point rather than a verdict.',
+        text: 'Record the answers, because the value is in the change over time rather than in any single result. Two assistants asked the same question frequently cite entirely different sources, so treat one disappointing answer as a data point rather than a verdict.',
       },
       {
         t: 'quote',
         text: 'Searching your own brand name proves nothing. Search the problem you solve.',
       },
-      { t: 'h2', text: 'Key Takeaways for 2026' },
+      { t: 'h2', text: 'Key Takeaways' },
     ],
     faqs: [
       {
-        q: 'Does llms.txt help my business appear in AI search in 2026?',
+        q: 'Does llms.txt help my business appear in AI search?',
         a: 'No, not for Google. Google updated its guidance in June 2026 to state that llms.txt is not needed for Search including generative AI features, and that having one does not positively or negatively affect visibility or rankings. It may be kept for other systems that consume it, but it is not a Google signal.',
       },
       {
         q: 'How do I get my business recommended by ChatGPT?',
-        a: 'By being findable, quotable and corroborated. Ensure pages are crawlable and server-rendered, structure content as direct answers to specific questions, keep business details consistent everywhere they appear, and build mentions on sites you do not control. There is no file or markup that shortcuts this in 2026.',
+        a: 'By being findable, quotable and corroborated. Ensure pages are crawlable and server-rendered, structure content as direct answers to specific questions, keep business details consistent everywhere they appear, and build mentions on sites you do not control. There is no file or markup that shortcuts this.',
       },
       {
         q: 'Is answer engine optimisation different from SEO?',
         a: 'It overlaps heavily. The unit of value shifts from a ranking position to a citation, which favours passage-level clarity: question-shaped headings and direct answers that stand alone when extracted. Pages that get cited are generally pages that could also rank, since both need crawlability and credibility.',
       },
       {
-        q: 'What should an Indian business do differently for AI search in 2026?',
+        q: 'What should an Indian business do differently for AI search?',
         a: 'Most published advice assumes a US context. Ensure the Google Business Profile is complete and accurately categorised, list consistently in the directories Indian buyers actually use, and make sure the legal name, address and phone number match everywhere, including old listings. Inconsistency prevents confident entity resolution.',
       },
       {
@@ -611,18 +663,24 @@ const posts2026: Post[] = [
     standfirst:
       'Automation rarely fails because the tool was wrong. It fails because nobody agreed on what the process actually was before it got automated. Here is what separates the projects that survive contact with a real team from the ones quietly abandoned by month three.',
     description:
-      'Business automation in 2026 fails for process reasons far more often than technical ones. A framework for choosing the first workflow, measuring it honestly, and building something that runs without its author.',
+      'Business automation fails for process reasons far more often than technical ones. A framework for choosing the first workflow, measuring it honestly, and building something that runs without its author.',
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '8 min read',
+    updated: {
+      date: '25 December 2026',
+      isoDate: '2026-12-25',
+      note: 'added a process sheet with a before and after example.',
+    },
+    image: '/journal/process-sheet.png',
     related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026'],
     tldr:
-      'Business automation in 2026 usually fails for organisational reasons rather than technical ones: an undocumented process gets automated as-is, no single owner is named, and success is never defined as a number. The fix is to automate one high-frequency, low-judgement task first, write the process down before building, name one owner, and measure hours returned rather than tasks executed.',
+      'Business automation usually fails for organisational reasons rather than technical ones: an undocumented process gets automated as-is, no single owner is named, and success is never defined as a number. The fix is to automate one high-frequency, low-judgement task first, write the process down before building, name one owner, and measure hours returned rather than tasks executed.',
     body: [
-      { t: 'h2', text: 'What Does Business Automation Actually Mean in 2026?' },
+      { t: 'h2', text: 'What Does Business Automation Actually Mean?' },
       {
         t: 'p',
-        text: 'Business automation in 2026 means handing a repeatable, rule-based task to software so a person can spend that time on judgement work instead. It covers workflow tools, integrations between systems a business already pays for, and increasingly an AI layer that handles unstructured input. It does not mean replacing a person with a tool and hoping the process sorts itself out.',
+        text: 'Business automation means handing a repeatable, rule-based task to software so a person can spend that time on judgement work instead. It covers workflow tools, integrations between systems a business already pays for, and increasingly an AI layer that handles unstructured input. It does not mean replacing a person with a tool and hoping the process sorts itself out.',
       },
       {
         t: 'p',
@@ -635,7 +693,7 @@ const posts2026: Post[] = [
       },
       {
         t: 'p',
-        text: 'Four causes account for most abandoned automation work in 2026:',
+        text: 'Four causes account for most abandoned automation work:',
       },
       {
         t: 'ol',
@@ -651,7 +709,7 @@ const posts2026: Post[] = [
         label: 'The undocumented process problem',
         text: 'Before automating anything, have the person who actually performs the task narrate it while doing it, and record every branch. Three to five exceptions nobody raised in planning is a normal result. Those exceptions are the project. Handle them and the automation survives; skip them and it fails within weeks.',
       },
-      { t: 'h2', text: 'How to Choose the Right First Workflow in 2026' },
+      { t: 'h2', text: 'How to Choose the Right First Workflow' },
       {
         t: 'p',
         text: 'Choose the task with the highest frequency and the lowest judgement requirement. Frequency makes the return measurable. Low judgement means the rules can be written down completely, which means the automation can be correct rather than approximately correct. The instinct to start with whichever process is most irritating is usually wrong, because irritating processes are irritating precisely because they need judgement.',
@@ -670,7 +728,34 @@ const posts2026: Post[] = [
       { t: 'h3', text: 'Step 1: Write the process down before building' },
       {
         t: 'p',
-        text: 'Not a flowchart for a deck. A plain list of every step, every decision point and every exception, written by watching the work happen. This single step removes most of the failure risk in a 2026 automation project, and it is the step teams skip because it does not feel like progress.',
+        text: 'Not a flowchart for a deck. A plain list of every step, every decision point and every exception, written by watching the work happen. This single step removes most of the failure risk in an automation project, and it is the step teams skip because it does not feel like progress.',
+      },
+      {
+        t: 'p',
+        text: 'An imagined example shows the difference. A furniture maker describes its quotation process in a meeting as “customer asks, we send a quote”. Watching one afternoon of work gives a different list.',
+      },
+      {
+        t: 'table',
+        head: ['As described in the meeting', 'As it really happens'],
+        rows: [
+          ['Customer asks for a quote', 'Request arrives by WhatsApp, phone, email or a walk-in'],
+          ['We prepare it', 'Half the requests have no size, so somebody calls back'],
+          ['We check the price', 'Teak prices are on a paper list that only one person updates'],
+          ['We send it', 'Discounts above a limit wait for the owner, who may be travelling'],
+          ['Customer replies', 'Nobody follows up unless they remember'],
+        ],
+      },
+      {
+        t: 'p',
+        text: 'Automating the left column would send incomplete quotations faster. The right column shows what to fix first: one place for requests, a form that asks for the size, and a price list that everybody can see. Two of those three need no automation at all.',
+      },
+      {
+        t: 'figure',
+        src: '/journal/process-sheet.png',
+        alt: 'Process sheet with columns for step, who does it, what can go wrong and what happens then',
+        caption: 'A blank process sheet made for this article. Fill it in while watching the work, not from memory.',
+        width: 1600,
+        height: 1000,
       },
       { t: 'h3', text: 'Step 2: Name one owner' },
       {
@@ -682,10 +767,10 @@ const posts2026: Post[] = [
         t: 'p',
         text: 'Decide what success looks like as a figure that can be checked: hours returned per week, errors per hundred records, days removed from cycle time. Agreeing it beforehand matters, because agreeing it afterwards becomes an argument about whether the project was worth doing at all.',
       },
-      { t: 'h2', text: 'How Should Automation ROI Be Measured in 2026?' },
+      { t: 'h2', text: 'How Should Automation ROI Be Measured?' },
       {
         t: 'p',
-        text: 'Measure hours returned to people, and what those hours were spent on instead. Task counts are a vanity metric in 2026: a system can execute forty thousand actions a month and save nobody any time. The honest measure is whether a named person now spends their week differently, and whether the work they moved to is worth more than the work they left.',
+        text: 'Measure hours returned to people, and what those hours were spent on instead. Task counts are a vanity metric: a system can execute forty thousand actions a month and save nobody any time. The honest measure is whether a named person now spends their week differently, and whether the work they moved to is worth more than the work they left.',
       },
       {
         t: 'p',
@@ -695,21 +780,21 @@ const posts2026: Post[] = [
         t: 'quote',
         text: 'A system that needs someone to remember it is not finished.',
       },
-      { t: 'h2', text: 'Where Does AI Genuinely Fit in 2026?' },
+      { t: 'h2', text: 'Where Does AI Genuinely Fit?' },
       {
         t: 'p',
-        text: 'AI earns its place in 2026 where input is unstructured and output is checkable: reading supplier invoices in any format, summarising a long call into agreed fields, drafting a first reply somebody will edit. In each case a person can glance at the result and know immediately whether it is right, which is what makes the risk acceptable.',
+        text: 'AI earns its place where input is unstructured and output is checkable: reading supplier invoices in any format, summarising a long call into agreed fields, drafting a first reply somebody will edit. In each case a person can glance at the result and know immediately whether it is right, which is what makes the risk acceptable.',
       },
       {
         t: 'p',
         text: 'It is a poor fit where being wrong is expensive and hard to detect. Anything touching money, compliance or a legal commitment should stay rule-based, or keep a human approval step that is genuine rather than ceremonial. The useful question is not whether AI can do the task, but how quickly anyone would notice if it did the task badly.',
       },
-      { t: 'h2', text: 'Key Takeaways for 2026' },
+      { t: 'h2', text: 'Key Takeaways' },
     ],
     faqs: [
       {
-        q: 'Why do most business automation projects fail in 2026?',
-        a: 'Mostly for organisational rather than technical reasons. The process was never documented, so the automation met exceptions nobody had raised. No single person owned it once live. Success was never defined as a number, so nobody could tell whether it worked. Tooling is rarely the limiting factor in 2026.',
+        q: 'Why do most business automation projects fail?',
+        a: 'Mostly for organisational rather than technical reasons. The process was never documented, so the automation met exceptions nobody had raised. No single person owned it once live. Success was never defined as a number, so nobody could tell whether it worked. Tooling is rarely the limiting factor.',
       },
       {
         q: 'What should a small business automate first?',
@@ -720,11 +805,11 @@ const posts2026: Post[] = [
         a: 'By hours returned to named people, and what those hours are now spent on. Task execution counts mislead, because a system can perform thousands of actions and save nobody time. Silent failure rate matters equally, since an automation failing quietly can cost more than the manual process it replaced.',
       },
       {
-        q: 'Should small businesses use AI for automation in 2026?',
+        q: 'Should small businesses use AI for automation?',
         a: 'Where input is unstructured and output is easy to check, yes: reading documents in varied formats, summarising calls, drafting replies a person will edit. Keep it away from anything where being wrong is expensive and hard to detect, such as payments and compliance, or retain a genuine human approval step.',
       },
       {
-        q: 'How long should a first automation project take in 2026?',
+        q: 'How long should a first automation project take?',
         a: 'Aim for something usable within a week or two. A first build running to months indicates scope that is too large and a feedback loop too slow to correct a wrong assumption. Ship one narrow workflow, watch it run against real work, then extend it.',
       },
     ],
@@ -1272,26 +1357,44 @@ const posts2026: Post[] = [
     standfirst:
       'Product market fit is easier to recognise than to define. The reliable signals are behavioural: what customers do without being asked, and how much effort each new sale takes compared with the last.',
     description:
-      'Product market fit in 2026, judged on behavioural signals rather than opinion: what to measure, what false positives look like, and what to change when the signals are absent.',
+      'Product market fit, judged on behavioural signals rather than opinion: what to measure, what false positives look like, and what to change when the signals are absent.',
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '7 min read',
+    updated: {
+      date: '25 December 2026',
+      isoDate: '2026-12-25',
+      note: 'added the origin of the phrase, a worked example of the effort test and a monthly record.',
+    },
+    related: ['brand-positioning-2027', 'sales-pipeline-stages-2027'],
+    sources: [
+      {
+        title: 'The only thing that matters (The Pmarca Guide to Startups, part 4)',
+        publisher: 'Marc Andreessen, Pmarchive',
+        date: '2007',
+        href: 'https://pmarchive.com/guide_to_startups_part4.html',
+      },
+    ],
     tldr:
-      'Product market fit in 2026 shows up in behaviour rather than opinion: customers return without prompting, refer others unprompted, and each new sale takes less explanation than the last. Surveys and compliments are weak evidence. When the signals are missing, narrow the segment before changing the product, because most apparent product problems are audience problems.',
+      'Product market fit shows up in behaviour rather than opinion: customers return without prompting, refer others unprompted, and each new sale takes less explanation than the last. Surveys and compliments are weak evidence. When the signals are missing, narrow the segment before changing the product, because most apparent product problems are audience problems.',
     body: [
-      { t: 'h2', text: 'What Is Product Market Fit in 2026?' },
+      { t: 'h2', text: 'What Is Product Market Fit?' },
       {
         t: 'p',
-        text: 'Product market fit in 2026 is the point at which demand stops depending entirely on persuasion. Customers arrive already understanding the problem, buy with less explanation than before, return without prompting, and tell others unprompted. It is a behavioural state rather than a milestone that gets announced internally.',
+        text: 'Product market fit is the point at which demand stops depending entirely on persuasion. Customers arrive already understanding the problem, buy with less explanation than before, return without prompting, and tell others unprompted. It is a behavioural state rather than a milestone that gets announced internally.',
       },
       {
         t: 'p',
         text: 'The practical implication is that it cannot be assessed from opinion. What people say about a product in a friendly conversation is weak evidence; what they do with their own money and time when nobody is watching is strong evidence.',
       },
-      { t: 'h2', text: 'What Are the Reliable Signals in 2026?' },
       {
         t: 'p',
-        text: 'The reliable signals are all behavioural and all measurable: repeat purchase without prompting, unprompted referrals, shortening sales cycles, and falling explanation cost per sale. Together they indicate the market is pulling rather than the company pushing, which is the practical definition worth using in 2026.',
+        text: 'The phrase is best known from a 2007 essay by the investor Marc Andreessen, who described it as [being in a good market with a product that can satisfy that market](https://pmarchive.com/guide_to_startups_part4.html). His signs of its absence are familiar to any salesperson: word of mouth is not spreading, the sales cycle takes too long, and many deals never close.',
+      },
+      { t: 'h2', text: 'What Are the Reliable Signals?' },
+      {
+        t: 'p',
+        text: 'The reliable signals are all behavioural and all measurable: repeat purchase without prompting, unprompted referrals, shortening sales cycles, and falling explanation cost per sale. Together they indicate the market is pulling rather than the company pushing, which is the practical definition worth using.',
       },
       {
         t: 'table',
@@ -1307,7 +1410,26 @@ const posts2026: Post[] = [
       {
         t: 'callout',
         label: 'The effort test',
-        text: 'A straightforward 2026 check: is each new customer taking more effort to win than the last, or less? Rising effort per sale usually means the easiest segment has been exhausted and the offer is being stretched to fit people it does not suit. Falling effort is the clearest sign of genuine fit.',
+        text: 'A straightforward check: is each new customer taking more effort to win than the last, or less? Rising effort per sale usually means the easiest segment has been exhausted and the offer is being stretched to fit people it does not suit. Falling effort is the clearest sign of genuine fit.',
+      },
+      { t: 'h2', text: 'How Do You Run the Effort Test With Real Numbers?' },
+      {
+        t: 'p',
+        text: 'Write down four numbers for each new customer: conversations before they bought, days from first contact to payment, discount given, and whether the founder had to step in. Compare the last five customers with the five before them. This imagined company sells inventory software to small distributors.',
+      },
+      {
+        t: 'table',
+        head: ['Average per customer', 'Earlier five', 'Latest five'],
+        rows: [
+          ['Conversations before buying', '7', '4'],
+          ['Days to payment', '41', '26'],
+          ['Discount given', '15%', '5%'],
+          ['Founder needed to close', '5 of 5', '2 of 5'],
+        ],
+      },
+      {
+        t: 'p',
+        text: 'Every line is moving the right way, and the last is the most encouraging, because the product is starting to sell without its maker. Five customers is a small sample, so treat this as a direction and not as proof. If the lines disagree, look at who the easy customers were and what they had in common.',
       },
       { t: 'h2', text: 'Why Do Businesses Misread the Signals?' },
       {
@@ -1327,7 +1449,7 @@ const posts2026: Post[] = [
       { t: 'h2', text: 'How to Respond When the Signals Are Absent' },
       {
         t: 'p',
-        text: 'Narrow the segment before changing the product. Most apparent product problems in 2026 are audience problems: the offer suits somebody well but is being sold to everybody. Choosing the narrowest group for whom the current product is already close to right is faster and cheaper than a rebuild, and it produces clearer feedback.',
+        text: 'Narrow the segment before changing the product. Most apparent product problems are audience problems: the offer suits somebody well but is being sold to everybody. Choosing the narrowest group for whom the current product is already close to right is faster and cheaper than a rebuild, and it produces clearer feedback.',
       },
       { t: 'h3', text: 'Step 1: Find the customers who already behave correctly' },
       {
@@ -1348,11 +1470,11 @@ const posts2026: Post[] = [
         t: 'quote',
         text: 'Most product problems are audience problems in disguise.',
       },
-      { t: 'h2', text: 'Key Takeaways for 2026' },
+      { t: 'h2', text: 'Key Takeaways' },
     ],
     faqs: [
       {
-        q: 'How do you know if you have product market fit in 2026?',
+        q: 'How do you know if you have product market fit?',
         a: 'By behaviour rather than opinion: customers return without prompting, refer others unprompted, sales cycles shorten, and each sale requires less explanation than the last. Together these indicate the market is pulling rather than the company pushing, which is the useful working definition.',
       },
       {
@@ -1365,11 +1487,11 @@ const posts2026: Post[] = [
       },
       {
         q: 'Should you change the product or the audience first?',
-        a: 'The audience, in most cases. Apparent product problems in 2026 are frequently audience problems: the offer suits somebody well but is being sold to everybody. Narrowing to the group for whom the product is already close to right is faster, cheaper and produces clearer feedback than a rebuild.',
+        a: 'The audience, in most cases. Apparent product problems are frequently audience problems: the offer suits somebody well but is being sold to everybody. Narrowing to the group for whom the product is already close to right is faster, cheaper and produces clearer feedback than a rebuild.',
       },
       {
         q: 'How long does it take to find product market fit?',
-        a: 'There is no reliable timeline, but the measurement cycle can be short. Narrowing the segment, declining poor-fit work for a defined period, and re-measuring the same four behaviours gives a readable signal within a quarter or two for most businesses in 2026.',
+        a: 'There is no reliable timeline, but the measurement cycle can be short. Narrowing the segment, declining poor-fit work for a defined period, and re-measuring the same four behaviours gives a readable signal within a quarter or two for most businesses.',
       },
     ],
     takeaways: [

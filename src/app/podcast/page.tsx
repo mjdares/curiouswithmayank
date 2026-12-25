@@ -82,11 +82,6 @@ const shows = [
 
 const topics = ['Technology', 'Branding', 'Innovation', 'Leadership'];
 
-/**
- * Links point at the start of each video. The URLs supplied carried &t=
- * offsets (20s and 682s) from wherever playback happened to be when they were
- * copied, which would drop a first-time viewer into the middle of the episode.
- */
 const episodes = [
   {
     title: "The Signal",
@@ -94,7 +89,7 @@ const episodes = [
     role: "Founder & Clinical Director (CBT2)",
     note: "Episode 1, Part 1",
     image: "/the-signal-ep1.jpg",
-    href: "https://www.youtube.com/watch?v=7KLTuDaaJdg",
+    href: "/podcast/the-signal-early-signs-in-children",
   },
   {
     title: "The Architect’s Blueprint",
@@ -102,7 +97,7 @@ const episodes = [
     role: "Principal Architect, Design Matters",
     note: "Episode 1, Part 1",
     image: "/Podcast_image_2.jpg",
-    href: "https://www.youtube.com/watch?v=2zVGbFDoKcM",
+    href: "/podcast/architects-blueprint",
   },
   {
     title: "The Art of Control",
@@ -110,7 +105,7 @@ const episodes = [
     role: "Designing VRL",
     note: "Curious with Mayank",
     image: "/Podcast_image_1.jpg",
-    href: "https://www.youtube.com/watch?v=NzLgo-A3dHE",
+    href: "/podcast/art-of-control",
   },
 ];
 
@@ -190,11 +185,9 @@ export default function PodcastPage() {
 
             <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-10">
               {episodes.map((ep, i) => (
-                <a
+                <Link
                   key={ep.title}
                   href={ep.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="group block"
                   data-reveal
                   style={delay(i * 90)}
@@ -216,8 +209,8 @@ export default function PodcastPage() {
                     <span className="text-dim"> / </span>
                     {ep.role}
                   </p>
-                  <span className="link-chev mt-6 inline-flex">Watch the episode</span>
-                </a>
+                  <span className="link-chev mt-6 inline-flex">Watch, with notes</span>
+                </Link>
               ))}
             </div>
           </div>
