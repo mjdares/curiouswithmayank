@@ -194,6 +194,15 @@ export default function TrainingPage() {
                 </div>
               ))}
             </div>
+            <div className="mt-14 border-t border-hair pt-8">
+              <p className="t-body measure">
+                Is your team outside India? Remote sessions are US$500 each, at
+                an hour that suits your time zone.
+              </p>
+              <Link href="/training/international" className="link-chev mt-5 inline-flex">
+                Training for international teams
+              </Link>
+            </div>
           </div>
         </section>
 

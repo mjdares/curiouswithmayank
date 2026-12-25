@@ -120,6 +120,10 @@ const service: Service = {
   ],
   reading: [
     {
+      label: 'Team outside India? See remote sessions and the US dollar price',
+      href: '/training/international',
+    },
+    {
       label: 'Sales pipeline stages, named by what the buyer did',
       href: '/blog/sales-pipeline-stages-2027',
     },

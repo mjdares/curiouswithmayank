@@ -4,6 +4,8 @@ import { useState } from 'react';
 
 interface ContactFormProps {
   type: 'training' | 'podcast' | 'general';
+  /** Training only: US dollar budgets, and a field for the city or time zone. */
+  international?: boolean;
 }
 
 const emptyForm = {
@@ -17,13 +19,14 @@ const emptyForm = {
   audience: '',
   budget: '',
   topic: '',
+  timeZone: '',
   // Podcast specific
   guestTopic: '',
   expertise: '',
   website: '',
 };
 
-export default function ContactForm({ type }: ContactFormProps) {
+export default function ContactForm({ type, international = false }: ContactFormProps) {
   const [formData, setFormData] = useState(emptyForm);
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
@@ -161,7 +164,7 @@ export default function ContactForm({ type }: ContactFormProps) {
             <div className="grid gap-9 sm:grid-cols-2">
               <div>
                 <label htmlFor="eventDate" className="field-label">
-                  Event date
+                  {international ? 'Preferred date' : 'Event date'}
                 </label>
                 <input
                   type="date"
@@ -194,6 +197,24 @@ export default function ContactForm({ type }: ContactFormProps) {
                 </select>
               </div>
             </div>
+
+            {international && (
+              <div>
+                <label htmlFor="timeZone" className="field-label">
+                  Your city or time zone *
+                </label>
+                <input
+                  type="text"
+                  id="timeZone"
+                  name="timeZone"
+                  required
+                  value={formData.timeZone}
+                  onChange={handleChange}
+                  placeholder="e.g. Manchester, or UTC+4"
+                  className="field"
+                />
+              </div>
+            )}
 
             <div>
               <label htmlFor="topic" className="field-label">
@@ -229,9 +250,19 @@ export default function ContactForm({ type }: ContactFormProps) {
                 className="field"
               >
                 <option value="">Select budget range</option>
-                <option value="10k">₹10,000</option>
-                <option value="10k-25k">₹10,000 - ₹25,000</option>
-                <option value="25k+">₹25,000+</option>
+                {international ? (
+                  <>
+                    <option value="usd-500">US$500 (one session)</option>
+                    <option value="usd-1000-1500">US$1,000 to US$1,500 (two or three sessions)</option>
+                    <option value="usd-2000+">US$2,000 or more (four sessions or more)</option>
+                  </>
+                ) : (
+                  <>
+                    <option value="10k">₹10,000</option>
+                    <option value="10k-25k">₹10,000 - ₹25,000</option>
+                    <option value="25k+">₹25,000+</option>
+                  </>
+                )}
                 <option value="discuss">Prefer to discuss</option>
               </select>
             </div>
@@ -292,7 +323,9 @@ export default function ContactForm({ type }: ContactFormProps) {
         <div>
           <label htmlFor="message" className="field-label">
             {type === 'training'
-              ? 'Event details and requirements *'
+              ? international
+                ? 'Your team and what you need *'
+                : 'Event details and requirements *'
               : type === 'podcast'
                 ? 'Tell me about yourself and your story *'
                 : 'Your message *'}

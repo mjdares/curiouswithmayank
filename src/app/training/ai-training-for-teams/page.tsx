@@ -118,6 +118,10 @@ const service: Service = {
   ],
   reading: [
     {
+      label: 'Team outside India? See remote sessions and the US dollar price',
+      href: '/training/international',
+    },
+    {
       label: 'AI rules for employees: a one-page policy for a small team',
       href: '/blog/ai-policy-for-small-teams-2027',
     },

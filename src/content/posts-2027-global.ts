@@ -21,9 +21,9 @@ const PUBLISHED = { date: '26 December 2026', isoDate: '2026-12-26' };
 
 const CTA_TRAINING = {
   heading: 'Want to work on this together?',
-  text: 'The training page lists each programme, who it suits and what I ask for first. Remote sessions are possible.',
-  label: 'See the training programmes',
-  href: '/training',
+  text: 'Live remote sessions for small teams, in your time zone. The page shows the price, the subjects and how booking works.',
+  label: 'See remote training',
+  href: '/training/international',
 };
 
 const CTA_SPEAKING = {
@@ -127,7 +127,7 @@ export const posts2027Global: Post[] = [
       'Leave a week or two between sessions.',
       'Check calls two weeks later, not feedback forms.',
     ],
-    cta: CTA_SALES,
+    cta: CTA_TRAINING,
   },
 
   {

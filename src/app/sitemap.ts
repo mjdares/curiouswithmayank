@@ -13,9 +13,10 @@ const SITE = 'https://curiouswithmayank.com';
 const pages: [path: string, lastModified: string][] = [
   ['/', '2026-08-06'],
   ['/about/', '2026-12-25'],
-  ['/training/', '2026-12-25'],
-  ['/training/sales-training/', '2026-12-25'],
-  ['/training/ai-training-for-teams/', '2026-12-25'],
+  ['/training/', '2026-12-26'],
+  ['/training/sales-training/', '2026-12-26'],
+  ['/training/ai-training-for-teams/', '2026-12-26'],
+  ['/training/international/', '2026-12-26'],
   ['/speaking/', '2026-12-25'],
   ['/podcast/', '2026-12-25'],
   ['/brand-kickstart/', '2026-08-05'],
