@@ -185,7 +185,7 @@ export const posts2027: Post[] = [
     image: '/journal/brand-positioning-worksheet.png',
     related: [
       'what-founders-get-wrong-about-brand-2026',
-      'how-to-find-product-market-fit-2026', 'how-to-write-a-case-study-2027', 'unique-selling-proposition-2027'],
+      'how-to-find-product-market-fit-2026', 'how-to-write-a-case-study-2027', 'unique-selling-proposition-2027', 'customer-persona-2027'],
     tldr:
       'Brand positioning is the answer a buyer gives when somebody asks, “Why them and not the others?” To find yours, write down five things: who the buyer is, what they would do without you, what you do differently, what that difference is worth to them, and what proves it. Then turn it into one sentence a customer could repeat. If a rival could say the same sentence truthfully, start again.',
     body: [
@@ -414,7 +414,7 @@ export const posts2027: Post[] = [
     image: '/journal/ai-tool-trial-sheet.png',
     related: [
       'ai-policy-for-small-teams-2027',
-      'how-to-integrate-ai-into-a-small-business-2026', 'how-to-hire-an-ai-consultant-2027', 'chatgpt-for-excel-2027'],
+      'how-to-integrate-ai-into-a-small-business-2026', 'how-to-hire-an-ai-consultant-2027', 'chatgpt-for-excel-2027', 'ai-for-accounting-2027'],
     tldr:
       'Most small businesses need one general AI assistant on a business plan, plus the AI features already inside software they pay for. Add a specialist tool only when a specific weekly job is still slow. Before paying, pick one task, time it, check what the vendor does with your data, run the tool for two weeks, and count the corrections. Keep it if the task is faster and the output is as good. Otherwise cancel.',
     body: [
@@ -652,7 +652,7 @@ export const posts2027: Post[] = [
     image: '/journal/one-page-ai-rules.png',
     related: [
       'ai-tools-for-small-business-2027',
-      'dpdp-act-for-smes-using-ai-tools-2026', 'ai-training-for-employees-2027'],
+      'dpdp-act-for-smes-using-ai-tools-2026', 'ai-training-for-employees-2027', 'ai-hallucination-examples-2027'],
     tldr:
       'A small team needs five AI rules, on one page. Use only the tools on the approved list, through a company account. Never paste customer details, passwords, bank information or anything under a confidentiality agreement. A named person checks everything before it leaves the company. Say so when AI made something a customer would want to know about. Report mistakes the same day, without blame. Write it with the team, review it every quarter, and train people on real examples.',
     body: [
@@ -1002,7 +1002,7 @@ export const posts2027: Post[] = [
     image: '/journal/podcast-episode-plan.png',
     related: [
       'podcast-guesting-for-founders-2026',
-      'how-to-prepare-for-a-podcast-interview-2026', 'podcast-script-2027'],
+      'how-to-prepare-for-a-podcast-interview-2026', 'podcast-script-2027', 'podcast-name-ideas-2027'],
     tldr:
       'Start a business podcast if you want regular, honest conversations with people your customers respect. Do not start one for quick leads. Pick one kind of guest and one question you always want answered. Record six episodes before you judge it. Good sound matters more than a studio. Publish the video, then a written page with timestamps, so people who prefer reading or searching can use it too.',
     body: [
@@ -1116,7 +1116,7 @@ export const posts2027: Post[] = [
     image: '/journal/branding-workshop-agenda.png',
     related: [
       'brand-positioning-2027',
-      'what-founders-get-wrong-about-brand-2026', 'what-does-a-brand-consultant-do-2027'],
+      'what-founders-get-wrong-about-brand-2026', 'what-does-a-brand-consultant-do-2027', 'brand-guidelines-example-2027'],
     tldr:
       'A useful branding workshop for a small team takes about four hours, has four to eight people, and ends with written decisions. Before the day, speak to five customers and bring their exact words. On the day, compare how people describe the company, read what customers said, choose who you serve and what you refuse, write one sentence, and list what must change. Leave logos and colours for later, because those follow from the decisions.',
     body: [
@@ -1577,7 +1577,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/sales-interview-scorecard.png',
-    related: ['how-to-train-a-sales-team-2026', 'sales-incentive-plan-2027', 'employee-onboarding-checklist-2027'],
+    related: ['how-to-train-a-sales-team-2026', 'sales-incentive-plan-2027', 'employee-onboarding-checklist-2027', 'how-to-write-a-job-description-2027'],
     tldr:
       'Ask every candidate the same questions, in the same order, and score each answer before you talk to the other interviewers. Ask about things they have done, such as a deal they lost, not what they would do. Add a short task: let them sell you something they know, then give one piece of feedback and watch what changes. Before all this, write down what the person will sell, to whom, and with what support.',
     body: [
@@ -2291,7 +2291,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/quotation-checklist.png',
-    related: ['how-to-calculate-profit-margin-2027', 'sales-pipeline-stages-2027'],
+    related: ['how-to-calculate-profit-margin-2027', 'sales-pipeline-stages-2027', 'business-proposal-format-2027'],
     tldr:
       'A good quotation begins with the customer’s problem in one line, then states what they will get, what is not included, the price with tax, the payment terms, the timing and the date until which it is valid. Keep it to one or two pages. Before you send it, fix a time to talk about it. Then call on that day. Many quotations are lost because nobody called.',
     body: [
@@ -2713,7 +2713,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/whatsapp-message-plan.png',
-    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026'],
+    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026', 'ai-for-customer-service-2027'],
     tldr:
       'Start with the free WhatsApp Business app and its greeting, away and quick replies. Move to the WhatsApp Business Platform when several people must answer from one number or messages must come from your own system. There you need the customer’s permission, you can reply freely for 24 hours after they write, and after that you may send only approved templates. Automate confirmations and reminders. Keep complaints and prices with a person.',
     body: [

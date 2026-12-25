@@ -10,21 +10,21 @@ import { CTA_AI, CTA_SALES, h2, note, ol, p, sheet, table, ul } from './posts-20
 
 const PUBLISHED = { date: '26 December 2026', isoDate: '2026-12-26' };
 
-const CTA_TRAINING = {
+export const CTA_TRAINING = {
   heading: 'Want to work on this with your team?',
   text: 'The training page lists each programme, who it suits and what I ask for first.',
   label: 'See the training programmes',
   href: '/training',
 };
 
-const CTA_SPEAKING = {
+export const CTA_SPEAKING = {
   heading: 'Planning an event for business owners?',
   text: 'The speaking page lists the subjects, the formats and what I need from an organiser.',
   label: 'See the speaking page',
   href: '/speaking',
 };
 
-const CTA_PODCAST = {
+export const CTA_PODCAST = {
   heading: 'Hear how the conversations turn out',
   text: 'The podcast talks to founders and specialists about how they built what they built.',
   label: 'Listen to the podcast',
@@ -44,7 +44,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/minutes-sheet.png',
-    related: ['meeting-agenda-format-2027', 'how-to-write-an-sop-2027'],
+    related: ['meeting-agenda-format-2027', 'how-to-write-an-sop-2027', 'email-etiquette-2027'],
     tldr:
       'A good minutes of meeting format fits on one page and has five parts: the basics (date, people, purpose), decisions, tasks with one name and one date each, open questions, and the next meeting. Write decisions and tasks during the meeting, read them aloud before people leave, and send them the same day. Leave out who said what, unless there is a legal reason to keep it. Board and shareholder meetings have their own rules.',
     body: [
@@ -141,7 +141,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/agenda-sheet.png',
-    related: ['minutes-of-meeting-format-2027', 'sales-workshop-agenda-2027'],
+    related: ['minutes-of-meeting-format-2027', 'sales-workshop-agenda-2027', 'daily-standup-meeting-2027'],
     tldr:
       'A useful meeting agenda format has one purpose sentence and a short list of items, each written as a question with a time, an owner and the kind of result you want: decide, discuss or inform. Put the hardest decision first. Send it a day earlier with anything people have to read. If you cannot write a question for an item, take it out. If no question is left, cancel the meeting and send a message.',
     body: [
@@ -611,7 +611,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/speech-opening-card.png',
-    related: ['how-to-overcome-stage-fear-2027', 'how-to-brief-a-keynote-speaker-2027'],
+    related: ['how-to-overcome-stage-fear-2027', 'how-to-brief-a-keynote-speaker-2027', 'welcome-speech-for-event-2027'],
     tldr:
       'To start a speech well, wait two seconds, look at one person, and say something about the audience before you say anything about yourself. Good openings are a short scene, a question they can answer in their heads, a surprising fact with a source, an object in your hand, or a plain promise of what they will get. Keep greetings to one sentence. Learn the first two sentences by heart, and speak the rest from notes.',
     body: [
@@ -988,7 +988,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/cash-cycle-sheet.png',
-    related: ['how-to-ask-a-client-for-payment-2027', 'break-even-point-formula-2027'],
+    related: ['how-to-ask-a-client-for-payment-2027', 'break-even-point-formula-2027', 'cash-flow-forecast-2027'],
     tldr:
       'The working capital cycle is the number of days between paying for material and being paid by your customer. The formula is: stock days + days customers take to pay − days you take to pay suppliers. With 45 days of stock, 60 days of waiting for customers and 30 days of supplier credit, your money is away for 75 days. The longer the cycle, the more cash you need in order to grow, even when each sale is profitable.',
     body: [
@@ -1075,7 +1075,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/reorder-sheet.png',
-    related: ['dead-stock-2027', 'working-capital-cycle-2027'],
+    related: ['dead-stock-2027', 'working-capital-cycle-2027', 'abc-analysis-of-inventory-2027'],
     tldr:
       'The reorder level formula is: (average daily use × average lead time in days) + safety stock. If you use 20 pieces a day, the supplier takes 7 days and you keep 140 pieces for safety, order again when 280 are left. Safety stock covers the bad weeks, when you use more or the supplier is late. Another common version, maximum daily use × maximum lead time, gives the same answer when safety stock is worked out as shown here.',
     body: [
@@ -1365,7 +1365,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/five-whys-sheet.png',
-    related: ['kaizen-examples-2027', 'how-to-write-an-sop-2027'],
+    related: ['kaizen-examples-2027', 'how-to-write-an-sop-2027', 'quality-control-checklist-2027'],
     tldr:
       'Root cause analysis means asking why a problem happened until you reach something you can change so that it does not come back. The 5 whys is the simplest method: state the problem with numbers, ask why, check the answer with evidence, and ask again. Five is a guide and not a rule. Stop when the next answer would be a person’s character. Look for a second cause, change the process, and check after 30 days whether it worked.',
     body: [

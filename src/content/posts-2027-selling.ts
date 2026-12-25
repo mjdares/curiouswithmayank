@@ -29,7 +29,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/sales-presentation-plan.png',
-    related: ['how-to-handle-sales-objections-2027', 'how-to-write-a-case-study-2027'],
+    related: ['how-to-handle-sales-objections-2027', 'how-to-write-a-case-study-2027', 'elevator-pitch-examples-2027'],
     tldr:
       'A good sales presentation is about the buyer’s problem and takes about ten minutes. Use seven slides: what you understood, what the problem costs, what changes, how it works, proof, price and terms, and the next step. Put your company history last or leave it out. Before you open the laptop, ask whether anything has changed since you last spoke. If you do not know the problem yet, do not present. Ask questions.',
     body: [
@@ -125,7 +125,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/onboarding-checklist.png',
-    related: ['sales-interview-questions-2027', 'how-to-write-an-sop-2027', 'exit-interview-questions-2027'],
+    related: ['sales-interview-questions-2027', 'how-to-write-an-sop-2027', 'exit-interview-questions-2027', 'employee-retention-strategies-2027'],
     tldr:
       'A useful employee onboarding checklist covers five moments: before they arrive, day one, the first week, day 30 and day 90. Before day one, prepare the desk, the logins, the papers and one named helper. In the first week, let them finish one small real task. At day 30, ask what confuses them. At day 90, decide together whether it is working. Most of it costs time and care, and very little money.',
     body: [
@@ -332,7 +332,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/usp-tester.png',
-    related: ['brand-positioning-2027', 'how-to-write-a-brand-story-2027'],
+    related: ['brand-positioning-2027', 'how-to-write-a-brand-story-2027', 'packaging-design-ideas-2027'],
     tldr:
       'A unique selling proposition is one clear reason to buy from you that a customer cares about and a competitor cannot honestly claim today. “Best quality” fails, because everyone says it. “We replace a broken part within 24 hours, or that month’s service is free” can be checked. Test yours with four questions: is it true, does the customer care, could a competitor say it, and can you prove it?',
     body: [
