@@ -20,6 +20,7 @@
  */
 
 import { posts2027 } from './posts-2027';
+import { posts2027Global } from './posts-2027-global';
 
 export type Block =
   | { t: 'h2'; text: string }
@@ -2391,6 +2392,6 @@ const posts2026: Post[] = [
 ];
 
 /** Newest first. */
-export const posts: Post[] = [...posts2027, ...posts2026];
+export const posts: Post[] = [...posts2027Global, ...posts2027, ...posts2026];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

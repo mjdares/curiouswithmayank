@@ -10,7 +10,7 @@ import type { Block, Post } from './posts';
 const PUBLISHED = { date: '25 December 2026', isoDate: '2026-12-25' };
 
 /** Worksheets are rendered at 1600 x 1000. */
-const sheet = (name: string, alt: string, caption: string): Block => ({
+export const sheet = (name: string, alt: string, caption: string): Block => ({
   t: 'figure',
   src: `/journal/${name}.png`,
   alt,
@@ -19,29 +19,29 @@ const sheet = (name: string, alt: string, caption: string): Block => ({
   height: 1000,
 });
 
-const p = (text: string): Block => ({ t: 'p', text });
-const h2 = (text: string): Block => ({ t: 'h2', text });
-const ul = (...items: string[]): Block => ({ t: 'ul', items });
-const ol = (...items: string[]): Block => ({ t: 'ol', items });
-const table = (head: string[], ...rows: string[][]): Block => ({
+export const p = (text: string): Block => ({ t: 'p', text });
+export const h2 = (text: string): Block => ({ t: 'h2', text });
+export const ul = (...items: string[]): Block => ({ t: 'ul', items });
+export const ol = (...items: string[]): Block => ({ t: 'ol', items });
+export const table = (head: string[], ...rows: string[][]): Block => ({
   t: 'table',
   head,
   rows,
 });
-const note = (label: string, text: string): Block => ({
+export const note = (label: string, text: string): Block => ({
   t: 'callout',
   label,
   text,
 });
 
-const CTA_SALES = {
+export const CTA_SALES = {
   heading: 'Work on this with your own deals',
   text: 'The sales training session moves your real pipeline onto stages like these, with your team in the room.',
   label: 'See the sales training',
   href: '/training/sales-training',
 };
 
-const CTA_AI = {
+export const CTA_AI = {
   heading: 'Do this with your team',
   text: 'The AI training session works on the tasks your people already repeat every week, and ends with rules they helped write.',
   label: 'See the AI training',
@@ -297,7 +297,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/who-to-hire-chart.png',
-    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027'],
+    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027', 'business-consultant-for-small-business-2027'],
     tldr:
       'Choose by what is missing. If your people lack a skill, hire a trainer. If you know what to do and are not doing it, a coach helps. If you want the judgement of somebody who has been through it, find a mentor. If you need a problem diagnosed or a piece of work done, hire a consultant. If the work is clear and never ends, you probably need an employee. Write the problem down first, because the title on a visiting card will not tell you.',
     body: [
@@ -414,8 +414,7 @@ export const posts2027: Post[] = [
     image: '/journal/ai-tool-trial-sheet.png',
     related: [
       'ai-policy-for-small-teams-2027',
-      'how-to-integrate-ai-into-a-small-business-2026',
-    ],
+      'how-to-integrate-ai-into-a-small-business-2026', 'how-to-hire-an-ai-consultant-2027'],
     tldr:
       'Most small businesses need one general AI assistant on a business plan, plus the AI features already inside software they pay for. Add a specialist tool only when a specific weekly job is still slow. Before paying, pick one task, time it, check what the vendor does with your data, run the tool for two weeks, and count the corrections. Keep it if the task is faster and the output is as good. Otherwise cancel.',
     body: [
@@ -653,8 +652,7 @@ export const posts2027: Post[] = [
     image: '/journal/one-page-ai-rules.png',
     related: [
       'ai-tools-for-small-business-2027',
-      'dpdp-act-for-smes-using-ai-tools-2026',
-    ],
+      'dpdp-act-for-smes-using-ai-tools-2026', 'ai-training-for-employees-2027'],
     tldr:
       'A small team needs five AI rules, on one page. Use only the tools on the approved list, through a company account. Never paste customer details, passwords, bank information or anything under a confidentiality agreement. A named person checks everything before it leaves the company. Say so when AI made something a customer would want to know about. Report mistakes the same day, without blame. Write it with the team, review it every quarter, and train people on real examples.',
     body: [
@@ -885,8 +883,7 @@ export const posts2027: Post[] = [
     image: '/journal/speaker-brief.png',
     related: [
       'trainer-coach-or-consultant-2027',
-      'how-to-prepare-for-a-podcast-interview-2026',
-    ],
+      'how-to-prepare-for-a-podcast-interview-2026', 'virtual-keynote-speaker-2027'],
     tldr:
       'A keynote speaker gives the talk that sets the central idea of an event. The job is to give everyone in the room one shared thought to carry into the rest of the day. To get a good one, brief the speaker on who is in the room, what the audience already believes, what you want them to do afterwards, and what they are tired of hearing. Send it at least three weeks before, and have one call.',
     body: [
@@ -1120,8 +1117,7 @@ export const posts2027: Post[] = [
     image: '/journal/branding-workshop-agenda.png',
     related: [
       'brand-positioning-2027',
-      'what-founders-get-wrong-about-brand-2026',
-    ],
+      'what-founders-get-wrong-about-brand-2026', 'what-does-a-brand-consultant-do-2027'],
     tldr:
       'A useful branding workshop for a small team takes about four hours, has four to eight people, and ends with written decisions. Before the day, speak to five customers and bring their exact words. On the day, compare how people describe the company, read what customers said, choose who you serve and what you refuse, write one sentence, and list what must change. Leave logos and colours for later, because those follow from the decisions.',
     body: [
@@ -1227,8 +1223,7 @@ export const posts2027: Post[] = [
     image: '/journal/sales-training-scorecard.png',
     related: [
       'trainer-coach-or-consultant-2027',
-      'how-to-train-a-sales-team-2026',
-    ],
+      'how-to-train-a-sales-team-2026', 'virtual-sales-training-2027'],
     tldr:
       'Compare sales training companies on seven things: what they ask you before quoting, who will actually teach, how much of the day is practice, whether they use your own deals, what your manager gets, what happens after thirty days, and how both sides will judge it. Give each company the same one-page brief so the proposals can be compared. Be wary of anyone who guarantees a sales increase or sends a full agenda before asking a question.',
     body: [
@@ -2507,7 +2502,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/lead-qualification-card.png',
-    related: ['sales-pipeline-stages-2027', 'how-to-handle-sales-objections-2027'],
+    related: ['sales-pipeline-stages-2027', 'how-to-handle-sales-objections-2027', 'b2b-cold-email-rules-by-country-2027'],
     tldr:
       'Lead qualification means finding out early whether a person has a problem you can solve, a reason to solve it now, and a way to decide and pay. Ask five questions: what is happening, why now, what have you tried, who else decides, and what happens if you do nothing. Then sort leads into now, later and no. Reply to all three, because “later” is where much of next year’s work comes from.',
     body: [
