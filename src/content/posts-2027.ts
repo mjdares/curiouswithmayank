@@ -185,8 +185,7 @@ export const posts2027: Post[] = [
     image: '/journal/brand-positioning-worksheet.png',
     related: [
       'what-founders-get-wrong-about-brand-2026',
-      'how-to-find-product-market-fit-2026',
-    ],
+      'how-to-find-product-market-fit-2026', 'how-to-write-a-case-study-2027'],
     tldr:
       'Brand positioning is the answer a buyer gives when somebody asks, “Why them and not the others?” To find yours, write down five things: who the buyer is, what they would do without you, what you do differently, what that difference is worth to them, and what proves it. Then turn it into one sentence a customer could repeat. If a rival could say the same sentence truthfully, start again.',
     body: [
@@ -540,8 +539,7 @@ export const posts2027: Post[] = [
     image: '/journal/product-knowledge-sheet.png',
     related: [
       'sales-pipeline-stages-2027',
-      'how-to-train-a-sales-team-2026',
-    ],
+      'how-to-train-a-sales-team-2026', 'cross-selling-and-upselling-2027'],
     tldr:
       'Train a sales team on a product by starting with the questions buyers ask, not with the feature list. Put the answers on one page: what it does, who it is for, who it is not for, what people compare it with, and the five hardest questions. Have each person answer aloud, without the page. Test them again a week later, because recalling something helps it stay far better than reading it again.',
     body: [
@@ -772,8 +770,7 @@ export const posts2027: Post[] = [
     image: '/journal/automation-tool-questions.png',
     related: [
       'why-business-automation-fails-2026',
-      'automation-vs-ai-agent-which-do-you-need-2026',
-    ],
+      'automation-vs-ai-agent-which-do-you-need-2026', 'whatsapp-business-automation-2027'],
     tldr:
       'There are four kinds of business automation tool: features inside software you already use, connectors that pass data between apps, workflow tools for approvals and forms, and custom code. Try them in that order, because each step adds something you must maintain. Before paying, ask how the tool tells you it has failed, who can fix it, whose account it runs on, and how you would leave. A tool that fails silently costs more than doing the work by hand.',
     body: [
@@ -1482,7 +1479,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/one-page-sop.png',
-    related: ['why-business-automation-fails-2026', 'ai-policy-for-small-teams-2027'],
+    related: ['why-business-automation-fails-2026', 'ai-policy-for-small-teams-2027', 'how-to-handle-angry-customers-2027'],
     tldr:
       'To write an SOP, watch somebody do the job, write down each step in order, and note what to do when something goes wrong. Keep it to one page: when to use it, who does it, the steps, the limits and who to call. Then give it to a person who has never done the job. Wherever they stop to ask a question, the SOP needs another line.',
     body: [
@@ -1694,7 +1691,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/weekly-sales-numbers.png',
-    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027'],
+    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027', 'lead-qualification-2027'],
     tldr:
       'A small sales team can run on six numbers: new enquiries, time to first reply, real conversations, quotations sent, orders won, and money collected. Count them the same way every week and look at the steps between them. The step where most people drop out is where to work first. Do not track a number unless you know what you would do differently when it changes.',
     body: [
@@ -1792,7 +1789,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/objection-sheet.png',
-    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027'],
+    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027', 'how-to-write-a-quotation-2027'],
     tldr:
       'To handle a sales objection, do four things in order: stop and let the buyer finish, ask one question to find the real worry, answer only that worry with proof, and check whether it is settled. “Too expensive” can mean five different things, so a discount is often the answer to a question nobody asked. If the worry is real and you cannot fix it, say so.',
     body: [
@@ -1882,7 +1879,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/incentive-plan-test.png',
-    related: ['sales-kpis-for-small-teams-2027', 'sales-interview-questions-2027'],
+    related: ['sales-kpis-for-small-teams-2027', 'sales-interview-questions-2027', 'how-to-calculate-profit-margin-2027'],
     tldr:
       'A good sales incentive plan fits on one page, pays for one or two results the salesperson can control, and pays soon after the money arrives. Base it on margin or collected payment, not only on order value, or people will discount to win. Keep the fixed salary enough to live on. Before launch, work out three past months under the new rules and look for ways to cheat it.',
     body: [
@@ -1981,7 +1978,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/distributor-review.png',
-    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027'],
+    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027', 'key-account-management-2027'],
     tldr:
       'Managing distributors well starts with their return, not your target. Work out what a distributor earns on the money they put into your stock and credit. If it is poor, no scheme will keep them interested. Choose new ones by visiting the shops they serve, write down territory and terms, and review the same few facts every month: what reached shops, what is stuck, and who is waiting for an answer.',
     body: [
@@ -2069,5 +2066,885 @@ export const posts2027: Post[] = [
       'Decide the rules on direct and online sales in advance.',
     ],
     cta: CTA_SALES,
+  },
+
+  {
+    slug: 'how-to-handle-angry-customers-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Handle Angry Customers in 2027: ',
+      em: 'What to Say in the First Five Minutes',
+    },
+    plainTitle:
+      'How to Handle Angry Customers in 2027: What to Say in the First Five Minutes',
+    standfirst:
+      'An angry customer still wants something from you. The ones who have given up do not call. What you do in the first five minutes decides which of the two you will have tomorrow.',
+    description:
+      'How to handle angry customers: what to say first, words to avoid, a five-step complaint method for small teams, and how to stop the same problem returning.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/complaint-record.png',
+    related: ['how-to-write-an-sop-2027', 'how-to-handle-sales-objections-2027'],
+    tldr:
+      'To handle an angry customer, let them finish, repeat the problem in their words, and say you are sorry for the specific thing that happened. Then give one next step with a time, and keep it. Do not explain your side first, and do not promise a result you cannot control. After it is solved, write down the cause, because the third complaint about the same thing is your fault and not bad luck.',
+    body: [
+      h2('What should you do first?'),
+      p('Listen until they stop. It feels long, but most people run out of words in two or three minutes. If you interrupt to explain, they start again from the beginning, and louder.'),
+      p('While they talk, write down three things: what happened, what it cost them, and what they want now. The second is the one people miss. A delivery that came a day late is a small matter, unless it was for a wedding.'),
+      h2('What do you say?'),
+      ol(
+        'Repeat it: “So the cupboard came on Tuesday, one door is damaged, and your family arrives on Friday. Did I get that right?”',
+        'Be sorry for that thing: “I am sorry. You planned around our date and we let you down.”',
+        'Say what happens next, with a time: “I will speak to the workshop now and call you by four o’clock today.”',
+        'Give a name and a number: “I am handling this myself. This is my number.”',
+        'Call by four, even if you have no answer yet.'
+      ),
+      p('The fifth step is the one that repairs trust. “I do not have the part yet. I will know by eleven tomorrow” is a good call. Silence until you have good news is a second complaint.'),
+      h2('Which words make it worse?'),
+      table(
+        ['Do not say', 'Why it hurts', 'Say this'],
+        ['“Calm down”', 'It says the problem is their mood', '“Tell me what happened”'],
+        ['“That is our policy”', 'It ends the conversation', '“This is what I can do today”'],
+        ['“It is the courier’s fault”', 'They paid you, not the courier', '“We will sort it out with the courier”'],
+        ['“Nobody else has complained”', 'It calls them difficult', '“Thank you for telling me”'],
+        ['“We are sorry for any inconvenience”', 'It could be about anything', '“I am sorry the door was damaged”'],
+        ['“I will look into it”', 'There is no time in it', '“I will call you by four”']
+      ),
+      h2('What if the customer is wrong?'),
+      p('Still listen first, because you do not know it yet. Then show, do not argue. “Let me send you the photo we took at delivery, and we can look at it together.” Leave them a way to change their mind without losing face. If you prove someone wrong in front of their family, you will win the point and lose the family.'),
+      p('Sometimes a customer is asking for something unfair. Say clearly what you can do and what you cannot, once, in a normal voice. You do not have to agree in order to be kind.'),
+      h2('What if they become abusive?'),
+      p('Anger about the problem is acceptable. Insults and threats to your staff are not. Agree on a sentence that everybody may use: “I want to help you with this. I cannot continue while you speak to me like this. I will call you in thirty minutes.” Then the owner or manager takes the call. Tell your team in advance that you will stand behind them if they use it.'),
+      h2('Who should be allowed to fix things?'),
+      p('The person who receives the complaint, up to a limit. If every small refund waits for the owner, a ten-minute problem becomes a three-day one. Set an amount that anyone at the front desk can spend to put something right without asking. Look at the list once a month, and adjust the amount if you need to.'),
+      sheet(
+        'complaint-record',
+        'Complaint record sheet with columns for the customer’s words, what it cost them, the promised time, what was done and the cause',
+        'A blank complaint record made for this article. Read the last column down the page once a month.'
+      ),
+      h2('What about a complaint in a public review?'),
+      p('Reply once, in public, briefly. Then move to a call. Other people will read your reply to find out what you are like when things go wrong, so write it for them.'),
+      note(
+        'A reply you can adapt',
+        'Thank you for writing this. The delivery was late and nobody called you, and that is on us. I have sent you a message with my number and would like to put it right. [Name, role]'
+      ),
+      p('Do not share order details, the customer’s number or your side of the argument in public. Do not offer a gift in exchange for removing the review. If the review is false, report it to the platform and still answer politely.'),
+      h2('How do you stop the same complaint coming back?'),
+      p('Ask what allowed it to happen, not who did it. This is an imagined example from a furniture shop.'),
+      ul(
+        'The door was damaged. Why? It had no corner protection.',
+        'Why not? The packing team had run out of corners.',
+        'Why did nobody order more? Nobody is responsible for packing material.',
+        'The repair: one name, and a minimum quantity marked on the shelf.'
+      ),
+      p('A warning to the packer would have changed nothing. A line on the shelf changes it for everyone who will ever work there. Add what you learned to [the one-page SOP](/blog/how-to-write-an-sop-2027) for that job.'),
+      h2('Should you use AI to answer complaints?'),
+      p('Use it to sort them, to find the order and to suggest a first draft. Do not let it send the reply to somebody who is upset. A quick and polished answer that misses the point is more annoying than a slower one from a person. If you use a chatbot, make “talk to a person” easy to find.'),
+      h2('When should you let a customer go?'),
+      p('When they mistreat your people again after a clear warning, or when you truly cannot give them what they need. Finish what you owe, return what is fair, and say goodbye politely. Do not do it in the middle of the argument. Wait a day.'),
+    ],
+    faqs: [
+      {
+        q: 'What are the steps to handle a customer complaint?',
+        a: 'Listen without interrupting, repeat the problem in their words, apologise for the specific thing, promise one next step with a time, and call back when you said you would. Once it is solved, record the cause and fix whatever allowed it to happen.',
+      },
+      {
+        q: 'How do you calm an angry customer on the phone?',
+        a: 'Slow down and lower your voice a little. Let them finish, then repeat what you heard and ask if it is right. People usually calm down when they are sure they have been understood. Avoid putting them on hold without saying for how long.',
+      },
+      {
+        q: 'Should you always give a refund?',
+        a: 'No. Ask what would put it right, because many people want the job finished properly and not the money. Where the law or your own terms give a right to a refund, do not make them fight for it.',
+      },
+    ],
+    takeaways: [
+      'Let them finish before you explain anything.',
+      'Apologise for the actual thing that happened.',
+      'Promise a time, and call even without news.',
+      'Give the front desk a limit they can spend.',
+      'Fix the cause so that nobody has to apologise again.',
+    ],
+    cta: {
+      heading: 'Practise this with your own team',
+      text: 'Bring three real complaints, with the names removed. The team works on what they would say.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
+    slug: 'how-to-calculate-profit-margin-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Calculate Profit Margin in 2027: ',
+      em: 'And What a 10% Discount Costs You',
+    },
+    plainTitle:
+      'How to Calculate Profit Margin in 2027: And What a 10% Discount Costs You',
+    standfirst:
+      'Many owners add 30 percent to their cost and believe they make 30 percent. They make 23. The gap looks small until somebody asks for a discount.',
+    description:
+      'How to calculate profit margin with a worked example, the difference between margin and markup, and a table showing how much more to sell after a discount.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/margin-worksheet.png',
+    related: ['sales-incentive-plan-2027', 'how-to-write-a-quotation-2027'],
+    tldr:
+      'Profit margin is profit divided by the selling price, times 100. If something costs you ₹400 and sells for ₹500, the profit is ₹100 and the margin is 20%. Markup is the same ₹100 divided by the cost, which is 25%. Confusing the two makes you charge too little. With a 20% margin, a 10% discount means you must sell twice as much to earn the same profit.',
+    body: [
+      h2('What is the formula for profit margin?'),
+      p('Margin = (selling price − cost) ÷ selling price × 100. Leave GST out of both figures, because it is not your money. It passes through you to the government.'),
+      p('Remember what you are dividing by. Margin divides by the price the customer pays. Markup divides by what the item cost you.'),
+      table(
+        ['', 'Calculation', 'Result'],
+        ['Selling price', '', '₹500'],
+        ['Cost', '', '₹400'],
+        ['Profit', '500 − 400', '₹100'],
+        ['Margin', '100 ÷ 500', '20%'],
+        ['Markup', '100 ÷ 400', '25%']
+      ),
+      h2('Which costs should you include?'),
+      p('Every cost that appears only because you made this sale. This is where most margins go wrong. An imagined company makes cloth bags. The owner counts fabric and stitching, and stops there.'),
+      table(
+        ['Cost for one bag', 'Owner’s count', 'Full count'],
+        ['Fabric', '₹240', '₹240'],
+        ['Stitching', '₹90', '₹90'],
+        ['Packing', 'left out', '₹20'],
+        ['Delivery', 'left out', '₹30'],
+        ['Payment and marketplace fees', 'left out', '₹20'],
+        ['Total cost', '₹330', '₹400'],
+        ['Margin at a price of ₹500', '34%', '20%']
+      ),
+      p('Nothing was hidden. The three missing lines were simply paid from another account. For services, the line usually left out is time: the site visits, the third revision and the calls after the job is finished.'),
+      h2('What is the difference between gross and net margin?'),
+      p('Gross margin counts the direct costs of what you sold. Net margin also takes away rent, salaries, interest and everything else it takes to stay open. Use gross margin to decide on a price or a discount. Use net margin to see whether the business is healthy. A shop can have a good gross margin on every item and still lose money, because it does not sell enough items to pay the rent.'),
+      h2('How do you set a price for the margin you want?'),
+      p('Divide the cost by one minus the margin. To earn 30% on a bag that costs ₹400, the price is 400 ÷ 0.70, which is about ₹571. If you just add 30% to the cost, you get ₹520, and the margin is only 23%.'),
+      table(
+        ['If you add this to the cost', 'Your margin is'],
+        ['20%', '16.7%'],
+        ['25%', '20%'],
+        ['33.3%', '25%'],
+        ['50%', '33.3%'],
+        ['100%', '50%']
+      ),
+      p('Cost tells you the lowest price you can accept. It does not tell you what the product is worth to the buyer. Adding a fixed percentage to cost is a safe floor and a poor ceiling. If customers never hesitate at your price, it may be too low.'),
+      h2('What does a discount really cost?'),
+      p('It comes out of your profit and not out of the price. With a 20% margin, a 10% discount takes half of what you earn. The table shows how many more units you must sell to end up with the same rupees as before.'),
+      table(
+        ['Discount', 'If your margin is 20%', 'If it is 30%', 'If it is 40%'],
+        ['5%', '33% more', '20% more', '14% more'],
+        ['10%', '100% more', '50% more', '33% more'],
+        ['15%', '300% more', '100% more', '60% more']
+      ),
+      p('To calculate your own, divide the discount by the margin minus the discount. For 10% off a 30% margin, that is 10 ÷ 20, or 50% more. Then ask honestly: will this discount bring half as many orders again?'),
+      sheet(
+        'margin-worksheet',
+        'Margin worksheet with rows for every direct cost, selling price, profit, margin and the lowest price to accept',
+        'A blank margin worksheet made for this article. Fill it in for the three things you sell most.'
+      ),
+      h2('What can you offer in place of a discount?'),
+      ul(
+        'A lower price for a smaller job. Take something out, and say what you took out.',
+        'A better price for full payment in advance, if early cash helps you.',
+        'Something that costs you little and matters to them, such as an earlier date.',
+        'A price for a real quantity, ordered now, not promised for later.'
+      ),
+      p('Each of these gives a reason for the lower price. A discount without a reason tells the buyer that the first price was invented. If the request is really about something else, the piece on [handling objections](/blog/how-to-handle-sales-objections-2027) shows how to find out.'),
+      h2('What happens if you raise the price?'),
+      p('The same sum works in the other direction. With a 20% margin, a 5% increase means you could lose a fifth of your orders and still earn what you do now. Most owners imagine they will lose everybody. Try it with new customers first, and tell existing ones in advance, with a date.'),
+      h2('How often should you check?'),
+      p('Every three months for your main items, and whenever a supplier changes a price. Look at the actual margin on finished jobs, not at the one in the quotation. The difference between those two will tell you which costs you keep forgetting.'),
+      h2('When is margin the wrong thing to look at?'),
+      p('When speed matters more. An item with a small margin that sells every week can earn more in a year than one with a large margin that waits on the shelf. Margin also says nothing about whether you were paid. Look at it together with how fast stock moves and [when the money arrives](/blog/how-to-ask-a-client-for-payment-2027). For tax and accounts, let your accountant decide what goes where.'),
+    ],
+    faqs: [
+      {
+        q: 'What is a good profit margin for a small business?',
+        a: 'It depends on the trade. A grocery shop lives on small margins and fast sales, while a design studio needs large ones because it sells few jobs. Compare yourself with your own last year, and check that the total covers your rent, salaries and your own pay.',
+      },
+      {
+        q: 'Is margin the same as markup?',
+        a: 'No. Both use the same profit, but margin divides it by the selling price and markup divides it by the cost. A 25% markup is a 20% margin. When a supplier or distributor quotes a percentage, ask which one they mean.',
+      },
+      {
+        q: 'Should GST be included when calculating margin?',
+        a: 'Usually not. If you are registered and can claim credit on your purchases, work out both price and cost without GST. If you cannot claim that credit, the tax you pay on purchases is a real cost. Ask your accountant which applies to you.',
+      },
+    ],
+    takeaways: [
+      'Divide by the selling price, not by the cost.',
+      'Count packing, delivery, fees and your time.',
+      'For a 30% margin, divide the cost by 0.70.',
+      'With a 20% margin, 10% off means selling double.',
+      'Change what is included before you change the price.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'how-to-write-a-quotation-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Write a Quotation in 2027: ',
+      em: 'So That It Gets an Answer',
+    },
+    plainTitle: 'How to Write a Quotation in 2027: So That It Gets an Answer',
+    standfirst:
+      'Your quotation will be read by someone you have never met, next to two others, probably on a phone. Write it for that person.',
+    description:
+      'How to write a quotation that gets an answer: what to include, a sample layout, how to show options and exclusions, and when to follow up after sending it.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/quotation-checklist.png',
+    related: ['how-to-calculate-profit-margin-2027', 'sales-pipeline-stages-2027'],
+    tldr:
+      'A good quotation begins with the customer’s problem in one line, then states what they will get, what is not included, the price with tax, the payment terms, the timing and the date until which it is valid. Keep it to one or two pages. Before you send it, fix a time to talk about it. Then call on that day. Many quotations are lost because nobody called.',
+    body: [
+      h2('What should you know before you quote?'),
+      p('Four answers. If you cannot fill them in, you are guessing, and so is your price.'),
+      ul(
+        'What does the customer want to be different afterwards?',
+        'Who else will read this, and who approves it?',
+        'When do they need it, and why then?',
+        'Do they have an amount in mind?'
+      ),
+      p('Some buyers will not tell you the last one. Offer a range and watch: “Jobs like this usually fall between these two amounts. Is that near what you expected?” It may save both of you a week.'),
+      h2('What should a quotation include?'),
+      table(
+        ['Part', 'What to write'],
+        ['Heading', 'Your business name, address, phone, GSTIN if registered, quotation number and date'],
+        ['For', 'The customer’s name, company and site or delivery address'],
+        ['The need', 'One or two lines on what they want to achieve, in their words'],
+        ['What you will supply', 'Item, size, brand or grade, quantity, rate and amount'],
+        ['Not included', 'What they may assume is included but is not'],
+        ['Total', 'Amount before tax, tax, and the final figure'],
+        ['Payment', 'How much, and at which point'],
+        ['Time', 'Start, finish, and what you need from them first'],
+        ['Valid until', 'A date'],
+        ['Next step', 'How to say yes, and a person to call']
+      ),
+      h2('What does the opening look like?'),
+      p('Most quotations open with a paragraph about the supplier. Open with the customer. Here are two imagined versions for the same office air conditioning job.'),
+      table(
+        ['Usual opening', 'Better opening'],
+        ['“With reference to your esteemed enquiry, we are pleased to submit our most competitive offer.”', '“Your second floor gets too warm after two in the afternoon, and you want it fixed before April without closing the office. This is how we would do it.”']
+      ),
+      p('The second one shows that you listened. It also helps the person who met you explain the job to the person who did not.'),
+      h2('Why write what is not included?'),
+      p('Because every buyer who compares quotations is comparing different things without knowing it. If yours includes removing the old units and another does not, say so. If yours leaves out the electrical work, say that too. An honest “not included” list loses a few jobs, and it prevents the argument that ruins the rest.'),
+      h2('Should you give options?'),
+      p('Two or three, when there is a real choice to make. Name each one by what it does and not by a metal: “Repair the existing units”, “Replace the two oldest”, “Replace all, with a five-year service plan”. Say which one you would choose and why. Do not add a bad option just to make another look better. People notice, and then they doubt the rest.'),
+      sheet(
+        'quotation-checklist',
+        'Quotation checklist with ten points to check before sending, and spaces for yes, no and the missing detail',
+        'A blank checklist made for this article. Ask somebody who did not write the quotation to go through it.'
+      ),
+      h2('How do you show the price?'),
+      p('Clearly, once, with the tax. If the final amount appears only after three pages, the reader will go looking for it and skip everything else. Do not quote a low figure and add transport and fitting later. If a cost depends on something you do not know yet, say what it depends on and give the likely range.'),
+      p('Before you decide the figure, work out [your real margin](/blog/how-to-calculate-profit-margin-2027). It is hard to hold a price when you are not sure of it yourself.'),
+      h2('How do you send it?'),
+      ol(
+        'Agree a time to discuss it before you send it: “I will send it by five today. Can we go through it at eleven tomorrow?”',
+        'Send a PDF with a clear file name, such as the customer’s name and the job.',
+        'Put the total, the date and one key point in the message itself.',
+        'Go through it on the call. Watch where they stop.',
+        'End with a question: “What would you need to see to go ahead?”'
+      ),
+      p('Sending it without a call feels efficient. It also means you will not know which line worried them.'),
+      h2('How do you follow up?'),
+      p('With something useful each time and not with “any update?”. After two days, answer a question they raised. After a week, share a photo or a contact from a similar job, with permission. Near the end of the validity date, ask plainly whether to keep it open. After that, close it and tell them so. A clear no is worth having, because it lets you plan.'),
+      h2('Is a quotation legally binding?'),
+      p('It can become part of an agreement once the customer accepts it, depending on the wording and on what happened between you. Write the validity date and the conditions clearly, and get the acceptance in writing. For large or unusual jobs, ask a lawyer to look at your standard terms once. This is general information and not legal advice.'),
+      h2('When should you not send a quotation?'),
+      p('When somebody asks for “just a rough price” and will not answer two questions. Give a range on the phone and stop there. Also when you know you are the third quotation needed for a file. If you suspect it, ask: “Is there someone you already prefer?” You may lose an afternoon’s work, and keep the afternoon.'),
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between a quotation and an estimate?',
+        a: 'A quotation states a price for a defined job, usually valid until a date. An estimate is a considered guess that may change as you learn more. Write which one it is at the top, because customers often use the two words for the same thing.',
+      },
+      {
+        q: 'What is the difference between a quotation and an invoice?',
+        a: 'A quotation comes before the customer agrees, and offers a price. An invoice comes after the sale and asks for payment. In India a tax invoice has its own required details under GST, so do not use a quotation in place of one.',
+      },
+      {
+        q: 'How long should a quotation be valid?',
+        a: 'As long as you can hold your costs. Two to four weeks suits many small businesses. Use less when material prices move quickly, and say why. Write the actual date, since “valid for 30 days” makes the reader count.',
+      },
+    ],
+    takeaways: [
+      'Open with the customer’s need, not your history.',
+      'Say what is not included.',
+      'Show one clear total with tax.',
+      'Fix the call before you send the file.',
+      'Follow up with something useful, then close it.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'cross-selling-and-upselling-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Cross-Selling and Upselling in 2027: ',
+      em: 'How to Suggest More Without Being Pushy',
+    },
+    plainTitle:
+      'Cross-Selling and Upselling in 2027: How to Suggest More Without Being Pushy',
+    standfirst:
+      'The shopkeeper who asks “do you have the right screws for that?” is not being pushy. You would be annoyed to reach home without them. That is the whole idea.',
+    description:
+      'Cross-selling and upselling explained with simple examples: the difference, when to suggest, what to say, how to measure it, and the line you should not cross.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/what-goes-with-what.png',
+    related: ['how-to-train-sales-team-on-products-2027', 'how-to-handle-sales-objections-2027'],
+    tldr:
+      'Cross-selling means suggesting something that goes with what the customer is buying, such as screws with a shelf. Upselling means suggesting a better or larger version of the same thing. Both work when the suggestion helps the customer use what they came for. Suggest one thing, give the reason, and accept a no. Never add anything to a bill without asking. In India, doing that online is listed as an unfair practice.',
+    body: [
+      h2('What is the difference between the two?'),
+      table(
+        ['', 'Cross-selling', 'Upselling'],
+        ['What it is', 'Something that goes with the purchase', 'A better or bigger version of it'],
+        ['Shop', 'A cover with the phone', 'The phone with more storage'],
+        ['Service company', 'Tank cleaning with a water purifier service', 'A yearly plan in place of one visit'],
+        ['B2B supplier', 'Spare blades with a cutting machine', 'The machine that handles thicker sheets'],
+        ['Good reason to suggest it', 'They will need it to use what they bought', 'What they chose will not do the job they described']
+      ),
+      h2('When does a suggestion help?'),
+      p('When the customer would thank you for it a month later. Ask yourself: if I say nothing, will they have a problem? A person who buys paint and no primer will be back, unhappy, in six months. Staying silent is not politeness. It is poor service.'),
+      p('The same test tells you when to keep quiet. If the only person who gains is you, do not say it.'),
+      h2('What do you say?'),
+      p('One suggestion, one reason, and an easy way out. These are imagined examples.'),
+      ul(
+        'Hardware shop: “That shelf needs wall plugs for a hollow wall. Do you have some at home?”',
+        'Software company: “You said five people will use this. The plan you chose allows three. Would you like to see the next one?”',
+        'Caterer: “For eighty people outdoors in May, most hosts add a second water counter. Shall I include it?”',
+        'Going down, not up: “Honestly, for one room you do not need the larger machine.”'
+      ),
+      p('Say the last one whenever it is true. A customer who has once been talked out of spending more will believe your next suggestion.'),
+      h2('When in the sale should you say it?'),
+      p('Suggest the better version early, while the customer is still choosing. After they have decided, it sounds as if you are saying they chose badly. Suggest the item that goes with it after the main decision, when they are thinking about how they will use it. And suggest repeat items after delivery, when you know how it is working for them.'),
+      h2('How do you teach it to a team?'),
+      p('Make a list of what goes with what. Do not write a script. For each of your ten best-selling items, ask the person who handles returns and complaints: what do people forget to buy, and what do they wish they had chosen? They know better than the sales team.'),
+      sheet(
+        'what-goes-with-what',
+        'Sheet listing a main product, what customers forget to buy with it, the reason in one line and when not to suggest it',
+        'A blank sheet made for this article. The last column, when not to suggest it, keeps it honest.'
+      ),
+      p('Then practise the reason and not the product name. “Do you want anything else?” gets a no almost every time, because it gives the customer all the work. A particular item with a reason gives them something to decide. The [one-page product sheet](/blog/how-to-train-sales-team-on-products-2027) is a good place to keep these lines.'),
+      h2('Where is the line you should not cross?'),
+      p('Consent. In 2023 India’s consumer protection authority issued [guidelines that list 13 dark patterns](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1983994), which are designs that push people into choices they did not mean to make. One of them is [basket sneaking](https://en.vikaspedia.in/viewcontent/social-welfare/social-awareness/consumer-education/the-guidelines-for-prevention-and-regulation-of-dark-patterns-2023?lgn=en): adding items, services or a donation at checkout without consent, so that the customer pays more than the price of what they chose.'),
+      p('The guidelines concern platforms, advertisers and sellers. The principle is a good one for a shop counter too:'),
+      ul(
+        'Never tick a box for the customer.',
+        'Never put an extra item on the bill and wait to see if they notice.',
+        'Never make the “no” button embarrassing: “No, I do not care about my family’s safety.”',
+        'Never say “only today” if it is also true tomorrow.'
+      ),
+      p('Ask a lawyer to check your website if you sell online. This is a short summary and not legal advice.'),
+      h2('How do you measure it?'),
+      p('Not only by the size of the bill. Watch three things together: the average order, how many added items come back, and how many customers buy again. If the first rises and the third falls, you are selling people things they regret.'),
+      p('Be careful with incentives as well. If you pay staff for every added item, they will add items. Pay on [something that includes returns](/blog/sales-incentive-plan-2027), or leave it out of the plan.'),
+      h2('Can AI do the suggesting?'),
+      p('A shop system can show what is often bought together, and that is useful as a hint. It does not know that this customer has a hollow wall. Use the machine for the list and a person for the reason. If your website suggests products, check the suggestions yourself once a month. Some will be silly.'),
+      h2('When should you not do either?'),
+      p('When the customer is already unhappy, when they have told you their limit, or when you have not yet delivered the first thing properly. Also when you do not know the answer to “why would they need it?”. Finish the job they came for. The next sale starts there.'),
+    ],
+    faqs: [
+      {
+        q: 'What is an example of cross-selling and upselling?',
+        a: 'Someone buys a basic printer. Suggesting ink and paper is cross-selling, because they go with it. Suggesting a printer that also scans, because the customer mentioned sending documents, is upselling. In both cases the reason comes from something the customer said.',
+      },
+      {
+        q: 'Which is better for a small business, cross-selling or upselling?',
+        a: 'Cross-selling is usually easier to begin with, because the extra item is small and the reason is plain. Upselling needs a better understanding of what the customer wants to do. Start with your ten most common sales and what people forget to buy with them.',
+      },
+      {
+        q: 'How many suggestions should you make?',
+        a: 'One, perhaps two if the second is needed to use the first. After a no, stop. A customer who feels they have to defend their wallet at your counter will choose another counter next time.',
+      },
+    ],
+    takeaways: [
+      'Suggest what they would thank you for in a month.',
+      'One item, one reason, and an easy no.',
+      'Suggest the better version early and the extras later.',
+      'Never add anything without asking.',
+      'Watch returns and repeat orders, not only bill size.',
+    ],
+    cta: CTA_SALES,
+    sources: [
+      {
+        title:
+          'Central Consumer Protection Authority issues Guidelines for Prevention and Regulation of Dark Patterns, 2023',
+        publisher: 'Press Information Bureau, Government of India',
+        date: '8 December 2023',
+        href: 'https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1983994',
+      },
+      {
+        title: 'The Guidelines for Prevention and Regulation of Dark Patterns, 2023',
+        publisher: 'Vikaspedia, Government of India',
+        date: 'read December 2026',
+        href: 'https://en.vikaspedia.in/viewcontent/social-welfare/social-awareness/consumer-education/the-guidelines-for-prevention-and-regulation-of-dark-patterns-2023?lgn=en',
+      },
+    ],
+  },
+
+  {
+    slug: 'lead-qualification-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Lead Qualification in 2027: ',
+      em: 'Five Questions Before You Spend a Week on a Lead',
+    },
+    plainTitle:
+      'Lead Qualification in 2027: Five Questions Before You Spend a Week on a Lead',
+    standfirst:
+      'The busiest salesperson in a small company is often the one chasing people who were never going to buy. Qualifying is how you find that out on day one and not in week six.',
+    description:
+      'Lead qualification for small sales teams: five questions to ask, what BANT gets right and misses, a simple way to sort leads, and how to say no politely.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/lead-qualification-card.png',
+    related: ['sales-pipeline-stages-2027', 'how-to-handle-sales-objections-2027'],
+    tldr:
+      'Lead qualification means finding out early whether a person has a problem you can solve, a reason to solve it now, and a way to decide and pay. Ask five questions: what is happening, why now, what have you tried, who else decides, and what happens if you do nothing. Then sort leads into now, later and no. Reply to all three, because “later” is where much of next year’s work comes from.',
+    body: [
+      h2('What does it mean to qualify a lead?'),
+      p('It means deciding, together with the buyer, whether it makes sense to go on. It is not an exam they must pass. A good first call also lets them decide that you are not right for them, and that saves both of you a month.'),
+      h2('What is BANT, and is it still useful?'),
+      p('BANT is an old sales checklist: budget, authority, need and timing. The four subjects are right. The order is the trouble. If your first question to a stranger is “what is your budget?”, you will get a careful answer or none.'),
+      table(
+        ['BANT word', 'What goes wrong', 'A better way in'],
+        ['Budget', 'Asked before the buyer sees any value', '“What does this problem cost you now?”'],
+        ['Authority', '“Are you the decision maker?” is a little rude', '“Who else will want to look at this?”'],
+        ['Need', 'Taken as proved because they called', '“What made you look for this now?”'],
+        ['Timing', '“When will you buy?”', '“Is there a date this has to be ready by?”']
+      ),
+      p('Begin with need, then timing, then who decides, then money. By the fourth, you will have earned an honest answer.'),
+      h2('Which five questions should you ask?'),
+      ol(
+        'What is going on at the moment? Let them describe it. Listen for something you have solved before.',
+        'Why now? Something changed: a complaint, a new branch, a deadline. If nothing did, the purchase may wait forever.',
+        'What have you already tried? You learn what they will compare you with, and what disappointed them.',
+        'Who else will be part of this decision? In a family business it may be someone who never joins the call.',
+        'What happens if you do nothing? If the honest answer is “not much”, there is no deal yet.'
+      ),
+      p('The fifth is the most useful, and it feels the most uncomfortable to ask. Ask it with curiosity and wait. Either they explain to themselves why it matters, or you both learn that it does not.'),
+      h2('How do you sort the leads?'),
+      p('Into three groups. More than three, and people start discussing the label and forget the customer.'),
+      table(
+        ['Group', 'It means', 'What you do'],
+        ['Now', 'A real problem, a reason for the date, and you can reach the person who decides', 'Fix the next meeting before the call ends'],
+        ['Later', 'A real problem, but no reason to act yet', 'Agree when to speak again, and put it in the calendar'],
+        ['No', 'Not something you do well, or not affordable for them', 'Say so the same day, and suggest someone if you can']
+      ),
+      p('Then put only the “now” group into your [pipeline](/blog/sales-pipeline-stages-2027). If you add everyone who ever filled in a form, the total will look wonderful and tell you nothing.'),
+      sheet(
+        'lead-qualification-card',
+        'Lead qualification card with five questions, space for the buyer’s own words, and a choice of now, later or no with the next date',
+        'A blank card made for this article. Write what the buyer said, not what you concluded.'
+      ),
+      h2('What does it sound like in practice?'),
+      p('An imagined call. A school owner asks a furniture maker for the price of 200 desks.'),
+      ul(
+        '“What is happening at the school?” They are adding a floor.',
+        '“Is there a date it has to be ready?” The new session starts in June.',
+        '“What do you use now?” Desks from another supplier. The welds broke within a year.',
+        '“Who else will look at this?” The two trustees meet on the first Monday.',
+        '“And if the desks are not ready by June?” They would have to rent, and the parents would notice.'
+      ),
+      p('In five minutes, the price is no longer the main subject. The date, the welds and a trustees’ meeting are. A quotation that speaks about those three will stand out from one that gives a rate per desk.'),
+      h2('Should you score leads with points?'),
+      p('Not until you have a lot of them. Giving 10 points for a job title and 5 for opening an email looks scientific, but the points are usually invented. With fewer than about fifty new leads a month, let a person ask the five questions. If you do score later, use your own records: what did the customers who bought have in common?'),
+      h2('Can AI qualify leads for you?'),
+      p('It can do the first part. A form or a chat assistant can ask what the person needs, where they are and by when, and pass on a neat summary. Tell people it is an assistant, and offer a person. Leave the fifth question to a human. Nobody explains their real worry to a form.'),
+      p('Collect only what you will use. Names, numbers and budgets are personal or sensitive details, and [India’s data protection rules](/blog/dpdp-act-for-smes-using-ai-tools-2026) apply to small companies as well.'),
+      h2('How do you say no to a lead?'),
+      note(
+        'Words you can use',
+        '“Thank you for explaining it so clearly. I do not think we are the right people for this, because we mostly do larger jobs. You may want a local workshop that takes small orders. If things change, please call me.”'
+      ),
+      p('It takes two minutes. People remember it, and they send others to you, because you are the one who told them the truth.'),
+      h2('When should you not qualify too hard?'),
+      p('When you are new. In the first year, speak to almost everyone, since you are still learning who your customer is. The same is true when enquiries are few. Strict rules make sense when you have more leads than hours. Before that, they are a tidy way to avoid difficult conversations.'),
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between a lead and a prospect?',
+        a: 'People use the words differently, so agree on a meaning within your team. A common one is that a lead has shown some interest, while a prospect is a lead you have spoken to and who has a real need you can meet.',
+      },
+      {
+        q: 'How quickly should you contact a new lead?',
+        a: 'As soon as a person can do it properly, ideally the same hour during working time. The person has the problem in mind now and may have written to others. If you cannot call, send a short reply that says when you will.',
+      },
+      {
+        q: 'Who should qualify leads in a small company?',
+        a: 'The person who will handle the sale, if there are not many leads. If somebody else takes the first call, let them use the same five questions and pass on the buyer’s exact words, so that the customer does not have to start again.',
+      },
+    ],
+    takeaways: [
+      'Start with the need, and leave budget for last.',
+      'Ask what happens if they do nothing.',
+      'Sort into now, later and no.',
+      'Answer everyone, including the noes.',
+      'Do not use points until you have the numbers.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'key-account-management-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Key Account Management in 2027: ',
+      em: 'Look After the Few Customers You Cannot Lose',
+    },
+    plainTitle:
+      'Key Account Management in 2027: Look After the Few Customers You Cannot Lose',
+    standfirst:
+      'In many small companies, three or four customers pay most of the salaries. They usually get the least attention, because they never complain. Then one of them leaves.',
+    description:
+      'Key account management for small companies: how to pick your key customers, a one-page plan for each, a review meeting that helps, and early warning signs.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/key-account-plan.png',
+    related: ['how-to-manage-distributors-2027', 'sales-kpis-for-small-teams-2027'],
+    tldr:
+      'Key account management means giving planned attention to the few customers your business depends on. Choose three to five, not only by sales but by margin, payment and future. Write one page for each: what they are trying to do, who matters, what could go wrong and what you will do this quarter. Know at least three people there. Meet twice a year about their business, not about your order book.',
+    body: [
+      h2('What is a key account?'),
+      p('A customer whose leaving would change your plans for the year. That is usually a large buyer. It can also be a smaller one who brings you others, or who asks for things that make you better at your work.'),
+      h2('How do you choose them?'),
+      p('Take your ten largest customers and answer the five questions below. The result may surprise you. The biggest name on your list can turn out to be a customer you serve at a loss.'),
+      table(
+        ['Question', 'Why ask'],
+        ['What margin is left after all the extra work?', 'Large customers ask for large favours'],
+        ['Do they pay on time?', 'Late money is a cost that you carry'],
+        ['Is their business growing?', 'You will grow or shrink with them'],
+        ['Do they treat you as a partner or as a rate?', 'It decides whether effort will be returned'],
+        ['How hard would it be to replace them?', 'It shows how exposed you are']
+      ),
+      p('Choose three to five. If you call twenty customers “key”, none of them is.'),
+      h2('How much depends on one customer?'),
+      p('Work it out before you do anything else. Here is an imagined packaging supplier with a yearly margin of ₹60 lakh and fixed costs of ₹45 lakh.'),
+      table(
+        ['', 'Today', 'If the largest customer leaves'],
+        ['Margin from the largest customer', '₹24 lakh', '0'],
+        ['Margin from everyone else', '₹36 lakh', '₹36 lakh'],
+        ['Fixed costs', '₹45 lakh', '₹45 lakh'],
+        ['What is left', '₹15 lakh', 'A loss of ₹9 lakh']
+      ),
+      p('One customer brings in 40% of the margin and all of the profit. So this owner has two jobs: look after that customer very well, and find others so that the answer changes by next year. Doing only the first makes the risk larger.'),
+      h2('What goes into a one-page account plan?'),
+      ul(
+        'Their goal this year, in their words. If you do not know it, that is your first task.',
+        'The people: who uses what you supply, who pays, who decides, and who would prefer another supplier.',
+        'What they buy, and what they buy elsewhere that you could supply.',
+        'What went wrong in the last six months, and whether it was really fixed.',
+        'Two things you will do for them this quarter, with a name and a date.',
+        'What would make them leave.'
+      ),
+      sheet(
+        'key-account-plan',
+        'One-page key account plan with boxes for the customer’s goal, people, purchases, problems, actions and the reason they might leave',
+        'A blank account plan made for this article. Keep it to one page so that somebody will read it.'
+      ),
+      h2('Why should you know more than one person?'),
+      p('Because people change jobs. If your whole relationship is one friendly purchase manager, it leaves when they do. Get to know at least three people: someone who uses the product, someone in accounts, and someone senior. On your side, let two people know the customer as well. If your salesperson leaves tomorrow, who will the customer call?'),
+      h2('What do you talk about in a review meeting?'),
+      p('Twice a year, ask for forty-five minutes. Do not bring a presentation about yourselves. Bring one page and four questions.'),
+      ol(
+        'What has changed in your business since we last spoke?',
+        'Where did we make your work harder?',
+        'What are you worried about for the next six months?',
+        'If you were starting again, would you choose us? Why?'
+      ),
+      p('Then stop talking. Send a short note the next day with what you heard and what you will do. At the next meeting, begin with that list. Few suppliers do so, and customers notice.'),
+      h2('What are the early signs that a customer is leaving?'),
+      table(
+        ['You notice', 'It may mean', 'Do this'],
+        ['Orders are smaller or less regular', 'They are testing someone else', 'Ask directly, without blame'],
+        ['A new person asks for all the old rates', 'A review has started', 'Meet them this week and start from the beginning'],
+        ['They have stopped complaining', 'They have stopped expecting better', 'Visit the people who use your product'],
+        ['Payments slow down', 'A dispute, or trouble at their end', 'Call accounts, then your main contact'],
+        ['Your calls are returned later', 'You matter less than you did', 'Bring something useful, not a request']
+      ),
+      h2('How do you grow a key account honestly?'),
+      p('Solve the next problem, not the next target. Walk around their site, with permission. See what your product sits beside. The question is, “What do your people still have to work around?” If you can fix it, tell them. If you cannot, tell them who can. The piece on [suggesting more without being pushy](/blog/cross-selling-and-upselling-2027) covers what to say.'),
+      p('Be careful with exclusive deals and special prices. A discount given to keep a customer is hard to take back, and others will hear of it.'),
+      h2('Do you need a key account manager?'),
+      p('Not in a small company. You need a name beside each account and time in the calendar. For the two or three largest, that name is probably the founder’s. Do not hand them to a new employee with a list and good wishes. Go together for the first few months.'),
+      h2('Who should not bother with this?'),
+      p('A business with many small customers, where no one of them matters much, such as a busy shop. There the better investment is a service that works the same for all. And do not start on this while deliveries are late. A review meeting does not repair a late truck.'),
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between sales and key account management?',
+        a: 'Sales is mostly about winning a customer. Key account management is about keeping and growing one that you already have. The skills overlap, but the second needs more patience, more people on both sides, and a view of a year and not of a month.',
+      },
+      {
+        q: 'How many key accounts can one person handle?',
+        a: 'It depends on how much work each needs, but a handful is realistic if the attention is to be real. Count the hours: visits, reviews, problems and planning. If there is no time to know the people there, the list is too long.',
+      },
+      {
+        q: 'How much business from one customer is too much?',
+        a: 'There is no fixed limit. Ask whether you could pay salaries for six months if they left tomorrow. If the answer is no, start finding other customers now, while things are going well with this one.',
+      },
+    ],
+    takeaways: [
+      'Choose three to five, by margin and future, not only size.',
+      'Work out what happens if the largest one leaves.',
+      'Know three people there, and let two of yours know them.',
+      'Ask where you made their work harder.',
+      'Treat silence as a warning sign.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'whatsapp-business-automation-2027',
+    tag: 'Automation',
+    title: {
+      before: 'WhatsApp Business Automation in 2027: ',
+      em: 'What to Automate and What to Answer Yourself',
+    },
+    plainTitle:
+      'WhatsApp Business Automation in 2027: What to Automate and What to Answer Yourself',
+    standfirst:
+      'Your customers already write to you on WhatsApp, at night, on Sundays, and all in one chat. You can automate part of that. The rules on what you may send are stricter than most owners think.',
+    description:
+      'WhatsApp business automation for small companies: app or platform, the 24-hour rule, opt-in, how Meta charges, five messages to automate and what to avoid.',
+    ...PUBLISHED,
+    readTime: '7 min read',
+    image: '/journal/whatsapp-message-plan.png',
+    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026'],
+    tldr:
+      'Start with the free WhatsApp Business app and its greeting, away and quick replies. Move to the WhatsApp Business Platform when several people must answer from one number or messages must come from your own system. There you need the customer’s permission, you can reply freely for 24 hours after they write, and after that you may send only approved templates. Automate confirmations and reminders. Keep complaints and prices with a person.',
+    body: [
+      note(
+        'Checked in December 2026',
+        'The rules and charges below come from WhatsApp’s own pages, read in December 2026. They change often. Look at the linked pages before you build anything.'
+      ),
+      h2('Do you need the app or the platform?'),
+      p('There are two different products with similar names. The app is something you use on a phone. The platform is for software to use, and you normally reach it through a provider or a developer.'),
+      table(
+        ['', 'WhatsApp Business app', 'WhatsApp Business Platform'],
+        ['Suits', 'An owner and one or two helpers', 'A team, or messages sent from your system'],
+        ['Automation', 'Greeting, away message, saved quick replies', 'Order updates, reminders, routing, chat assistants'],
+        ['Cost', 'Free to use', 'Meta charges per message, and most providers add a fee'],
+        ['Setting up', 'An hour', 'Days or weeks, including templates for approval'],
+        ['Move on when', 'Messages are missed even when people try', 'Not applicable']
+      ),
+      p('Many small companies need only the app and some discipline: labels, five good quick replies, and one person who is responsible each day. Try that for a month first. You will also learn what is worth automating.'),
+      h2('What are the rules for sending messages?'),
+      p('Three matter most, and all of them are in the [WhatsApp Business Policy](https://business.whatsapp.com/policy).'),
+      ul(
+        'Permission. You may contact people only if they gave you their number and agreed to receive messages from you. A bought list fails this test, and so does a list of visiting cards from an exhibition.',
+        'The 24-hour window. When a customer writes, you can reply freely for 24 hours, and each new message from them starts the time again. After that, you may send only message templates that WhatsApp has approved.',
+        'A way to reach a person. You may use automation in that window, but you must offer a clear route out of it, such as a human in the chat, a phone number or an email.'
+      ),
+      p('You must also respect every request to stop, whether it was made on WhatsApp or somewhere else. Keep one list of people who said no, and let every system read it.'),
+      h2('How does Meta charge?'),
+      p('By the message, on the platform. According to [Meta’s pricing page](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), it charges for messages that are delivered from a business to a customer. The rate depends on the country and on the type: marketing, utility, authentication or service. Messages that customers send to you are not charged. Since 1 October 2026, replies in the service category are charged too, after the first 1,000 each month for each number.'),
+      p('That last change matters. A chat assistant that sends six short messages where one would do now costs more once you pass the free limit. Ask your provider for a quotation with their own fee and Meta’s charge on separate lines.'),
+      h2('Which messages should you automate?'),
+      p('The ones where the customer wants a fact, quickly, and the fact is already in your system.'),
+      table(
+        ['Message', 'When it goes', 'What it needs to work'],
+        ['We have your enquiry', 'Immediately', 'A true time for the reply'],
+        ['Your visit is on Tuesday at 11', 'On booking, and the day before', 'A calendar that is up to date'],
+        ['Your order has left', 'On dispatch', 'Somebody marks the dispatch'],
+        ['Your invoice is due on the 10th', 'A week before', 'Correct payment records'],
+        ['Is everything working?', 'A week after delivery', 'A person ready to answer if it is not']
+      ),
+      p('Look at the third column. If the calendar is wrong, automation will tell people the wrong time, politely and at once. Correct records come first.'),
+      h2('Which messages should a person send?'),
+      ul(
+        'A reply to someone who is upset.',
+        'A price that depends on the job.',
+        'A second reminder about payment. The first can be automatic, and [after that you should call](/blog/how-to-ask-a-client-for-payment-2027).',
+        'Bad news, such as a delay or a cancellation.',
+        'Anything about health, money or family matters.'
+      ),
+      sheet(
+        'whatsapp-message-plan',
+        'WhatsApp message plan with columns for the message, what starts it, whether permission was given, who takes over and how to stop it',
+        'A blank message plan made for this article. If you cannot fill in who takes over, do not automate that message.'
+      ),
+      h2('How do you write a message people do not block?'),
+      p('Say who you are, say one thing, and make it easy to stop. An imagined example from a service company:'),
+      note(
+        'Example',
+        'Hello Asha, this is Clearwater Service. Your purifier visit is tomorrow, Tuesday, between 11 and 12. The technician is Ravi. Reply 1 to confirm or 2 to change the time. To speak to someone, call [number].'
+      ),
+      p('It has a name, a fact, a choice and a person. It has no banner, no emoji parade and no offer hidden at the end. If you add an offer to a service message, it may be treated as marketing, and customers will stop reading your reminders.'),
+      h2('Should you put an AI assistant on WhatsApp?'),
+      p('Perhaps, once you know your twenty most common questions and have written the right answers. Let it answer those and pass on the rest. It should say that it is an assistant, and it should never invent a price or a date. Test it by asking the strangest things your customers have asked. The [permission sheet for agents](/blog/automation-vs-ai-agent-which-do-you-need-2026) helps you decide what it may do alone.'),
+      p('Customer chats contain personal details. Find out where the provider stores them and who can read them. The [guide to the DPDP Act](/blog/dpdp-act-for-smes-using-ai-tools-2026) explains why that is your responsibility.'),
+      h2('How do you start?'),
+      ol(
+        'For one week, write down why each person contacted you.',
+        'Pick the one factual question that comes up most.',
+        'Write the answer in two lines and use it as a quick reply for two weeks.',
+        'If people stop asking a second question after it, automate it.',
+        'Read ten chats every week, from beginning to end.'
+      ),
+      h2('Who should not automate WhatsApp?'),
+      p('Anyone with fewer than about twenty messages a day, because a person can answer those better. Also anyone who mainly wants to send offers to thousands of people who never asked. It breaks the rules, it costs money for every message, and enough people pressing “block” can cost you the number that your real customers use.'),
+      note(
+        'My interest in this',
+        'Business automation is one of the training programmes I offer. No tool or provider paid to be mentioned, and that is why I have not named any.'
+      ),
+    ],
+    faqs: [
+      {
+        q: 'Is WhatsApp Business automation free?',
+        a: 'The simple tools in the WhatsApp Business app, such as greeting and away messages, are free. The WhatsApp Business Platform charges for delivered messages by country and type, and providers usually add their own fee. Check the current rates on Meta’s page before you decide.',
+      },
+      {
+        q: 'Can I send bulk messages on WhatsApp?',
+        a: 'Only to people who gave you their number and agreed to hear from you, and on the platform you must use approved templates to start a conversation. Tools that promise unlimited bulk sending outside the official routes put your number at risk.',
+      },
+      {
+        q: 'What is the 24-hour rule on WhatsApp?',
+        a: 'On the WhatsApp Business Platform, you can reply freely for 24 hours after a customer’s last message. Each new message from them restarts the time. Once it has passed, you may send only approved templates until they write to you again.',
+      },
+    ],
+    takeaways: [
+      'Use the free app well before you pay for the platform.',
+      'Get permission, and keep one list of people who said stop.',
+      'Automate facts. Let people handle feelings and prices.',
+      'Correct your records before you automate a reminder.',
+      'Always show how to reach a person.',
+    ],
+    cta: {
+      heading: 'Not sure what is worth automating?',
+      text: 'The automation programme starts with your own messages and records, before any tool is chosen.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+    sources: [
+      {
+        title: 'WhatsApp Business Policy',
+        publisher: 'WhatsApp',
+        date: 'read December 2026',
+        href: 'https://business.whatsapp.com/policy',
+      },
+      {
+        title: 'Pricing on the WhatsApp Business Platform',
+        publisher: 'Meta for Developers',
+        date: 'updated 15 December 2026',
+        href: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing',
+      },
+    ],
+  },
+
+  {
+    slug: 'how-to-write-a-case-study-2027',
+    tag: 'Brand',
+    title: {
+      before: 'How to Write a Case Study in 2027: ',
+      em: 'A Customer Story That Is True and Useful',
+    },
+    plainTitle:
+      'How to Write a Case Study in 2027: A Customer Story That Is True and Useful',
+    standfirst:
+      'Most case studies say the client was delighted and the results were outstanding. Nobody believes them. The one that admits what went wrong in week three gets read to the end.',
+    description:
+      'How to write a business case study: questions to ask the customer, a simple structure, how to be honest about results, permission, and a one-page template.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/case-study-interview.png',
+    related: ['brand-positioning-2027', 'what-founders-get-wrong-about-brand-2026'],
+    tldr:
+      'A case study tells how one customer moved from a problem to a result, so that a similar buyer can decide whether you suit them. Interview the customer for twenty minutes, write it in five parts (situation, choice, work, difficulty, result), and use numbers only when you can say where they came from. Get written permission for the name, the quotes and the photos. If they refuse, tell the story without the name and say so.',
+    body: [
+      h2('What is a case study for?'),
+      p('It answers the question every careful buyer has: “Have you done this for somebody like me?” It is not a trophy. If a reader cannot tell what the customer was worried about, it is only an advertisement with a longer text.'),
+      h2('Which customer should you choose?'),
+      p('The one who is most like the customers you want next. That is often not the most famous name. A small factory owner learns little from your work for a large airline. They learn a lot from your work for another small factory.'),
+      p('Also choose a job that is finished and has been in use for some time. A story written on the day of delivery can only say that you delivered.'),
+      h2('What should you ask the customer?'),
+      p('Talk for twenty minutes, and record it with permission. Do not send a form. On a form, people write what they think you want.'),
+      ol(
+        'What was going on before you called us?',
+        'What had you tried already?',
+        'What nearly stopped you from choosing us?',
+        'What was harder than you expected?',
+        'What is different now? How do you know?',
+        'What would you tell somebody who is thinking about doing this?'
+      ),
+      p('The third and fourth are the ones that make people believe the rest. If the customer says, “I thought you were too expensive”, keep it. The next reader is thinking the same.'),
+      sheet(
+        'case-study-interview',
+        'Case study interview sheet with six questions, space for the customer’s exact words, and boxes for proof and permission',
+        'A blank interview sheet made for this article. The permission boxes come before the writing, not after.'
+      ),
+      h2('How should you structure it?'),
+      table(
+        ['Part', 'What it answers', 'Length'],
+        ['Heading', 'Who, and what changed', 'One line'],
+        ['Situation', 'What was happening, and what it cost them', 'A paragraph'],
+        ['Choice', 'What they considered, and why this', 'A paragraph'],
+        ['Work', 'What was done, by whom, in what time', 'Two paragraphs or a list'],
+        ['Difficulty', 'What went wrong, and how it was handled', 'A paragraph'],
+        ['Result', 'What is different, with the source of any number', 'A paragraph'],
+        ['Next', 'Who this suits, and who it does not', 'Two lines']
+      ),
+      h2('What does it sound like?'),
+      p('Both versions below are imagined. The company installs shelving for warehouses.'),
+      table(
+        ['Usual version', 'Useful version'],
+        ['“We delivered a world-class storage solution that transformed the client’s operations.”', '“Two people used to spend the first hour of every day looking for cartons. The racks went up over two Sundays. We got the aisle width wrong for the trolley, and moved one row in the second week. The morning search now takes about ten minutes, by the store manager’s own count.”']
+      ),
+      p('The second is stronger although it admits a mistake. In fact, it is stronger because of it. It has a place, a time, an error and a number that somebody counted.'),
+      h2('How do you write honestly about results?'),
+      ul(
+        'Say where the number came from: “from their billing records, April to June”.',
+        'Say what it was before. “40% faster” means nothing without the starting point.',
+        'Mention what else changed. If they also hired two people, the result is not all yours.',
+        'If nobody measured, say what people noticed, and do not turn it into a percentage.',
+        'Do not present one good result as what everybody will get.'
+      ),
+      p('If you have no number, you can still write a good story. “The owner went on leave for a week in May, for the first time in three years” is a result, provided the owner told you so.'),
+      h2('What permission do you need?'),
+      p('Ask in writing, and be exact. Show the finished page before it goes live, and agree on each of these separately: company name, person’s name, logo, photographs, quotes and figures. Agree also where it will be used. A yes for the website is not a yes for an advertisement.'),
+      p('Tell the reader if the customer received a discount or anything else for taking part, or if there is a family or business connection. If you cannot name the customer, write “a packaging company in western India, name withheld at their request”. Do not invent a name to fill the gap.'),
+      h2('Can AI write your case study?'),
+      p('It can turn a transcript into a first draft and suggest cuts. It should not supply facts. AI tools like to add tidy percentages and pleasant quotes that nobody said. Check each sentence against the recording. If it is not there, it goes. The same page also helps [AI search tools understand who you serve](/blog/how-to-get-recommended-by-chatgpt-and-google-ai-mode-2026), and that is one more reason to keep it accurate.'),
+      h2('Where should you use it?'),
+      p('Send it to one person at a time. A salesperson who says, “This company had the same doubt as you, here is what happened” will do more with it than any page of logos. Put it on your site as text, not only as a PDF, with a heading that names the problem. Then pick one honest sentence from the customer and use it where people are deciding.'),
+      h2('When should you not write one?'),
+      p('When the job did not go well and the customer is only being polite. When you would have to hide something important. And when you have no finished work yet. In that case, write clearly about how you work and what the customer can check at each step. A new company can be believed without a case study. It will not be believed after a false one.'),
+    ],
+    faqs: [
+      {
+        q: 'How long should a case study be?',
+        a: 'Between 400 and 800 words is enough for most small businesses, with one or two photos. Put a three-line summary at the top for people who are in a hurry. Make it longer only if the buyer needs technical detail to decide.',
+      },
+      {
+        q: 'What is the difference between a case study and a testimonial?',
+        a: 'A testimonial is the customer’s opinion in a line or two. A case study explains what happened and why, usually with evidence. They work well together: the testimonial makes somebody curious, and the case study answers their questions.',
+      },
+      {
+        q: 'What if the customer does not want to be named?',
+        a: 'Respect it. Describe the type of company and the region, leave out details that would identify them, and say that the name is withheld. Show them the text first anyway. You can offer to connect a serious buyer by phone, if the customer agrees.',
+      },
+    ],
+    takeaways: [
+      'Choose a customer like the ones you want next.',
+      'Talk to them. Do not send a form.',
+      'Include what was difficult.',
+      'Give every number a source and a starting point.',
+      'Get written permission for each thing you use.',
+    ],
+    cta: {
+      heading: 'Want your brand to be believed?',
+      text: 'The brand programme works from what your customers say, in their words.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
   },
 ];
