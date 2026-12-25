@@ -67,8 +67,7 @@ export const posts2027: Post[] = [
     image: '/journal/pipeline-stage-sheet.png',
     related: [
       'how-to-train-a-sales-team-2026',
-      'how-to-train-sales-team-on-products-2027',
-    ],
+      'how-to-train-sales-team-on-products-2027', 'sales-kpis-for-small-teams-2027'],
     tldr:
       'Sales pipeline stages are the steps a deal passes through between a first conversation and a decision. For a small B2B team, six are usually enough: Conversation held, Problem confirmed, Decision path known, Proposal requested, Terms being settled, and Closed (won or lost). Give each stage one piece of evidence the buyer has produced. If the evidence is missing, the deal has not moved, however good the meeting felt.',
     body: [
@@ -1328,5 +1327,747 @@ export const posts2027: Post[] = [
         href: 'https://pubmed.ncbi.nlm.nih.gov/16507066/',
       },
     ],
+  },
+
+  {
+    slug: 'how-to-ask-a-client-for-payment-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Ask a Client for Payment in 2027: ',
+      em: 'Messages to Send, and When the Law Helps',
+    },
+    plainTitle:
+      'How to Ask a Client for Payment in 2027: Messages to Send, and When the Law Helps',
+    standfirst:
+      'Most late payments are not refusals. Somebody is waiting for a document, an approval or a phone call you have been putting off. Ask early, ask plainly, and know your rights before you need them.',
+    description:
+      'How to ask a client for payment without spoiling the relationship: messages for each stage, a follow-up ladder, and what Indian law gives small suppliers.',
+    ...PUBLISHED,
+    readTime: '7 min read',
+    image: '/journal/payment-follow-up-ladder.png',
+    related: ['sales-pipeline-stages-2027', 'how-to-write-an-sop-2027'],
+    tldr:
+      'Ask for payment before it is due, not after. Send a short message that names the invoice, the amount and the date, and ask one question: is anything stopping this? If the date passes, call the person who approves payments. Move up in small, agreed steps. In India, a registered micro or small supplier also has a legal limit of 45 days and a right to interest.',
+    body: [
+      note(
+        'General information',
+        'The legal part of this article describes the position in December 2026 for India. It is not legal or tax advice. Speak to a lawyer or chartered accountant before you act on it.'
+      ),
+      h2('Why do clients pay late?'),
+      p('Find the reason before you choose the tone. A client who has lost the invoice needs a copy. A client who is unhappy with the work needs a conversation. Sending both of them the same stern message gets you nowhere with either.'),
+      table(
+        ['What is going on', 'How it sounds', 'What to do'],
+        ['Paperwork is missing', '“It is with accounts”', 'Ask which document, then send it the same hour'],
+        ['Nobody approved it', '“I will check and tell you”', 'Ask for the name of the person who approves'],
+        ['They are not happy', 'Silence, or a new complaint', 'Settle the complaint first, in writing'],
+        ['They have no money', '“Next week, definitely”', 'Agree part payments with dates'],
+        ['It is a habit', '“Everybody waits 90 days”', 'Change the terms before the next order']
+      ),
+      h2('What should you say before the due date?'),
+      p('Send this a week before. It is polite, because nobody is late yet, and it brings out missing paperwork while there is still time to fix it.'),
+      note(
+        'Message, 7 days before',
+        'Hello [name], invoice [number] for [amount] is due on [date]. Do you have everything you need to process it? If a purchase order or delivery proof is missing, tell me today and I will send it.'
+      ),
+      h2('What should you say after the due date?'),
+      p('Be short and stay factual. Do not apologise for asking, and do not write “gentle reminder”. Name the invoice, the number of days and the one thing you need back.'),
+      note(
+        'Message, 3 days after',
+        'Hello [name], invoice [number] for [amount] was due on [date]. Is something holding it up? Please send me the date it will be paid, and I will note it here.'
+      ),
+      note(
+        'Message, 15 days after, following a call',
+        'Thank you for speaking to me. As agreed, you will pay [amount] by [date] and the rest by [date]. I will call on [day] to confirm. Until then we will hold the next dispatch.'
+      ),
+      p('Say the last line only if it is true and your agreement allows it. A warning you do not carry out teaches the client to ignore the next one.'),
+      h2('When should you stop writing and call?'),
+      p('After one unanswered message. Call the person who approves payments, who is often not the person you sold to. Ask for a date and then stop talking. After the call, write down what was agreed and send it to them, so both sides have the same record.'),
+      sheet(
+        'payment-follow-up-ladder',
+        'Payment follow-up ladder with six steps from seven days before the due date to outside help, with spaces for the owner and the result',
+        'A blank follow-up ladder made for this article. Agree the days and the names once, and use it for every client.'
+      ),
+      h2('What does Indian law give a small supplier?'),
+      p('More than many owners know. Under the MSMED Act, a buyer who does not pay a micro or small enterprise within 45 days of accepting the goods or services owes [compound interest at three times the bank rate](https://www.dcmsme.gov.in/publications/LegalFramework.pdf) set by the Reserve Bank, added monthly. Where there is no written agreement about credit, [the limit is 15 days](https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html). Agreeing to 90 days on paper does not remove the 45-day limit.'),
+      ul(
+        'It covers micro and small enterprises with Udyam registration. Medium enterprises are not covered by this rule.',
+        'Register before you supply. A later registration [does not reach back](https://desaidiwanji.com/insights/articles/from-protection-to-payment-architecture-the-msmed-amendment-act-2026) to cover earlier supplies.',
+        'If you are a trader and not a manufacturer or service provider, take advice first. Most advisers do not treat traders as protected.',
+        'The buyer has a tax reason to pay as well. Dues to micro and small enterprises paid after the limit can be deducted only in the year they are paid.'
+      ),
+      p('New complaints about delayed payment are filed on the [MSME ODR portal](https://odr.msme.gov.in/). The older Samadhaan site now sends new applicants there.'),
+      h2('What changed in 2026?'),
+      p('Parliament amended the Act in 2026, and it is starting in stages. According to [the ministry’s statement](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352404), some sections began on 15 October 2026 and one more on 15 December 2026. The amendment also sets time limits for mediation and arbitration, and allows awards to be recovered in the same way as land revenue dues. Lawyers reported in the autumn that those dispute sections did not yet have a start date, so check the position before you rely on them.'),
+      h2('How do you stop it happening again?'),
+      p('Settle payment at the time of sale, when everyone is still friendly. Many collection problems begin with a salesperson who mentioned the terms quickly, or did not mention them at all.'),
+      ol(
+        'Write the due date as a date. “30 days” invites a discussion about when the counting began.',
+        'Ask on the first call: who approves payments, on which day, and what do they need to see?',
+        'Take an advance for new clients, or bill in stages for long jobs.',
+        'Get the delivery or completion signed on the day.',
+        'Look at the list of unpaid invoices every week, sorted by age and not by size.'
+      ),
+      p('Once the steps are fixed, a tool can send the first reminder by itself. Keep a person on everything after that. The article on [automation tools](/blog/business-automation-tools-2027) explains how to decide what a machine should send.'),
+      h2('When should you not push?'),
+      p('When the client has a fair complaint about the work. Fix that first, because every reminder makes it worse. And if a good client of many years is going through a hard month, ask what they can pay and when. A written plan with small amounts is worth more than a large promise.'),
+    ],
+    faqs: [
+      {
+        q: 'How do you ask for payment politely?',
+        a: 'Name the invoice, the amount and the due date, then ask whether anything is stopping it. That is polite because it is clear and gives the client an easy way to answer. Long apologies make the message harder to read and easier to leave for later.',
+      },
+      {
+        q: 'Can I ask for payment on WhatsApp?',
+        a: 'Yes, if that is where you normally talk. Attach the invoice and keep the message short. Send anything important, such as an agreed payment plan or a formal notice, by email as well, so there is a record both companies can find.',
+      },
+      {
+        q: 'Should I stop work if a client has not paid?',
+        a: 'Check your agreement first. If it lets you pause, say so in writing with a date, and give the client a chance to pay before it. Stopping without warning can turn a late payment into a dispute about your own delivery.',
+      },
+    ],
+    takeaways: [
+      'Write a week before the due date, not a week after.',
+      'Find the reason before you choose the tone.',
+      'After one unanswered message, call the person who approves.',
+      'Register on Udyam before you supply, if you qualify.',
+      'Agree how payment works while you are still selling.',
+    ],
+    cta: CTA_SALES,
+    sources: [
+      {
+        title: 'Delayed Payments to Micro and Small Enterprises under the MSMED Act, 2006',
+        publisher: 'Development Commissioner (MSME), Government of India',
+        date: 'read December 2026',
+        href: 'https://www.dcmsme.gov.in/publications/LegalFramework.pdf',
+      },
+      {
+        title: 'Press release on the MSMED (Amendment) Act, 2026',
+        publisher: 'Ministry of MSME, Press Information Bureau',
+        date: 'December 2026',
+        href: 'https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352404',
+      },
+      {
+        title: 'MSME 45-Day Payment Rule: A Supplier’s Guide to Recovering Overdue Dues',
+        publisher: 'TaxGuru',
+        date: '2026',
+        href: 'https://taxguru.in/finance/business/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html',
+      },
+      {
+        title: 'From Protection to Payment Architecture: The MSMED (Amendment) Act, 2026',
+        publisher: 'Desai & Diwanji',
+        date: '2026',
+        href: 'https://desaidiwanji.com/insights/articles/from-protection-to-payment-architecture-the-msmed-amendment-act-2026',
+      },
+      {
+        title: 'MSME ODR Portal, and the notice on MSME Samadhaan',
+        publisher: 'Ministry of MSME',
+        date: 'read December 2026',
+        href: 'https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx',
+      },
+    ],
+  },
+
+  {
+    slug: 'how-to-write-an-sop-2027',
+    tag: 'Automation',
+    title: {
+      before: 'How to Write an SOP in 2027: ',
+      em: 'One Page That People Will Use',
+    },
+    plainTitle: 'How to Write an SOP in 2027: One Page That People Will Use',
+    standfirst:
+      'If the same question reaches you every week, the answer is not written down. An SOP is that answer, on one page, in the words of the person who does the job.',
+    description:
+      'How to write an SOP for a small business: a one-page format, a filled example, the test that shows it works, and how to stop it going out of date.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/one-page-sop.png',
+    related: ['why-business-automation-fails-2026', 'ai-policy-for-small-teams-2027'],
+    tldr:
+      'To write an SOP, watch somebody do the job, write down each step in order, and note what to do when something goes wrong. Keep it to one page: when to use it, who does it, the steps, the limits and who to call. Then give it to a person who has never done the job. Wherever they stop to ask a question, the SOP needs another line.',
+    body: [
+      h2('What is an SOP?'),
+      p('SOP stands for standard operating procedure. It is a written way of doing a job, so the result does not depend on who is working that day. A recipe is an SOP. So is the card near a machine that says which switch to turn off first.'),
+      h2('Which job should you write first?'),
+      p('Start with the question you answer most often. For one week, make a mark each time somebody asks you how to do something. The job with the most marks goes first. Do not begin with the most important process in the company, because it will take a month and you will give up.'),
+      p('A good first job happens every week, takes less than an hour, and causes trouble when the usual person is on leave.'),
+      h2('What should an SOP include?'),
+      table(
+        ['Part', 'What to write', 'Keep it to'],
+        ['When', 'What starts this job', 'One line'],
+        ['Who', 'The role that does it, and who covers on leave', 'Two names or roles'],
+        ['Before you start', 'What must be ready: files, keys, access, material', 'A short list'],
+        ['Steps', 'One action in each line, starting with a verb', 'Ten or fewer'],
+        ['If something goes wrong', 'The two or three usual problems and what to do', 'One line each'],
+        ['Limits', 'What this person may decide, and when to ask', 'One or two lines'],
+        ['Done means', 'How anybody can see it is finished', 'One line'],
+        ['Owner and date', 'Who keeps it correct, and when it was last checked', 'One line']
+      ),
+      p('Leave out the purpose statement, the definitions and the history, unless a customer or a regulator asks for them. Nobody reads three paragraphs of introduction while a customer is waiting.'),
+      sheet(
+        'one-page-sop',
+        'Blank one-page SOP with spaces for when, who, preparation, steps, problems, limits, what done means, and owner',
+        'A blank one-page SOP made for this article. If the steps do not fit, it is probably two jobs.'
+      ),
+      h2('What does a finished one look like?'),
+      p('This is an imagined example from a company that sells and installs water purifiers. The job is taking a service complaint on the phone.'),
+      table(
+        ['Part', 'Example'],
+        ['When', 'A customer calls or messages about a machine that is not working'],
+        ['Who', 'Front desk. The stores assistant covers on leave'],
+        ['Before you start', 'Service calendar open, customer list open'],
+        ['Steps', '1. Ask for the phone number and find the record. 2. Ask what the machine is doing. 3. Ask since when. 4. Repeat it back. 5. Offer the next two free slots. 6. Book one. 7. Send the time and the technician’s name by message'],
+        ['If something goes wrong', 'No record found: take the address and a photo of the label. Water is leaking: tell them to close the inlet tap, then call the service head'],
+        ['Limits', 'Can book any free slot. Cannot promise a free repair'],
+        ['Done means', 'The visit is in the calendar and the customer has a message'],
+        ['Owner and date', 'Service head, checked every three months']
+      ),
+      p('The most useful lines are the leaking tap and the free repair. They came from things that go wrong. You will not get those from an online template. You get them by asking the person who does the job, “What was the worst call you had this month?”'),
+      h2('How do you write it without losing a week?'),
+      ol(
+        'Watch the job done once. Do not interrupt, just note each action.',
+        'Record it, if that is easier. Ask the person to say aloud what they are doing. Leave out customer details.',
+        'Turn the notes into steps. An AI tool can do the first draft, but it will also fill gaps with steps that sound right. Check every line against what you saw.',
+        'Read it back to the person who does it. They will correct at least one thing.',
+        'Give it to someone new, and watch in silence.'
+      ),
+      p('If you use an AI tool, follow your own [rules on what may be pasted into it](/blog/ai-policy-for-small-teams-2027). Recordings of real calls contain real names and numbers.'),
+      h2('How do you know the SOP works?'),
+      p('Somebody who has never done the job can finish it without asking you. That is the whole test. Every question they ask is a missing line, and every step they skip is probably one you do not need.'),
+      h2('How do you get people to use it?'),
+      p('Put it where the work happens: beside the machine, pinned in the group, or linked in the order form. When someone asks you a question it answers, send the page and not the answer. If the page does not cover it, fix the page while you are both looking at it.'),
+      p('It also matters who writes it. People follow a page that has their own words in it. They work around one that was written about them.'),
+      h2('How do you keep it up to date?'),
+      p('Give every SOP one owner and one date. Check it when something goes wrong, when a tool or price changes, and otherwise every six months. Delete the ones nobody has opened. Ten correct pages are better than sixty that people have learned not to trust.'),
+      h2('When should you not write an SOP?'),
+      p('When the job needs judgement each time, such as handling an upset client or designing something new. Write a short checklist of what must not be missed, and leave the rest to the person. Also wait if the job itself is about to change. Fix the process first, then write it down. If you hope to automate it later, [an agreed process](/blog/why-business-automation-fails-2026) is where that starts too.'),
+    ],
+    faqs: [
+      {
+        q: 'What is the format of an SOP?',
+        a: 'For a small business, one page with eight parts is enough: when it applies, who does it, what to prepare, the steps, common problems, limits, how you know it is done, and the owner with a date. Regulated work may need more, so follow the format your regulator or customer gives you.',
+      },
+      {
+        q: 'Should an SOP be in English?',
+        a: 'It should be in the language the team uses while working. A page in simple Hindi, Kannada or Gujarati that people follow is better than an English one they do not. Photos help in any language, especially for machines and packing.',
+      },
+      {
+        q: 'What is the difference between an SOP and a checklist?',
+        a: 'An SOP explains how to do a job to somebody who may not know it. A checklist reminds somebody who already knows it what must not be missed. Many small jobs need only the checklist once the team is experienced.',
+      },
+    ],
+    takeaways: [
+      'Write the answer you give most often, first.',
+      'Keep it to one page and ten steps.',
+      'Include what goes wrong and what the person may decide.',
+      'Test it on somebody who has never done the job.',
+      'Give it one owner and one date.',
+    ],
+    cta: {
+      heading: 'Written it down, and wondering what to automate?',
+      text: 'The automation programme starts with the process your team really follows, not with a tool.',
+      label: 'See the training programmes',
+      href: '/training',
+    },
+  },
+
+  {
+    slug: 'sales-interview-questions-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Sales Interview Questions in 2027: ',
+      em: 'What to Ask When You Hire',
+    },
+    plainTitle: 'Sales Interview Questions in 2027: What to Ask When You Hire',
+    standfirst:
+      'Good salespeople interview well. So do some people who cannot sell. Ask everyone the same questions, give them something to do, and score it before you discuss it.',
+    description:
+      'Sales interview questions for founders who are hiring: eight questions with what to listen for, a short work test, a score sheet, and reference calls.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/sales-interview-scorecard.png',
+    related: ['how-to-train-a-sales-team-2026', 'sales-incentive-plan-2027'],
+    tldr:
+      'Ask every candidate the same questions, in the same order, and score each answer before you talk to the other interviewers. Ask about things they have done, such as a deal they lost, not what they would do. Add a short task: let them sell you something they know, then give one piece of feedback and watch what changes. Before all this, write down what the person will sell, to whom, and with what support.',
+    body: [
+      h2('What should you settle before the interview?'),
+      p('The job. Many sales hires fail because nobody defined it, and the new person was expected to work it out. Write one page before you write an advertisement.'),
+      ul(
+        'What will they sell, and to whom?',
+        'Will enquiries come to them, or must they find their own?',
+        'How long does a sale usually take?',
+        'What will they have on the first day: price list, product sheet, samples, a list of accounts?',
+        'What should be true after 30, 60 and 90 days?'
+      ),
+      p('If the founder has made every sale so far, write down how those sales happened. A new person cannot repeat something that exists only in your head.'),
+      h2('Why ask everyone the same questions?'),
+      p('Because it lets you compare people and not moods. Research supports this. A large review of hiring methods found that [structured interviews had the highest average validity](https://www.cambridge.org/core/product/A20984B138319E3D432E643978BF026D/core-reader) of the methods it compared, meaning they were the most closely related to how people later performed. Interviews without a structure did worse. The same authors point out that results vary between jobs, so treat it as a better guide and not a certainty.'),
+      h2('Which questions should you ask?'),
+      table(
+        ['Ask', 'Listen for', 'Be careful if'],
+        ['Tell me about a deal you lost. What happened?', 'A clear reason, and something they changed', 'It was always the price or the company'],
+        ['Walk me through your last sale, from first contact to payment', 'Steps, dates and other people involved', 'It jumps from “I met them” to “they signed”'],
+        ['Who was the customer, and what were they worried about?', 'The buyer’s words', 'Only product features'],
+        ['How did you plan last week?', 'A routine they can describe', '“I am very hard working”'],
+        ['What did you sell, against what target, over what period?', 'A number with its context, including the bad months', 'Only the best month'],
+        ['Tell me about a customer who paid late', 'They stayed involved after the sale', '“That was accounts”'],
+        ['When did you tell a customer not to buy?', 'An honest example', 'They have never thought of it'],
+        ['What do you want to know about us?', 'Questions on customers, product and support', 'Only salary and leave']
+      ),
+      p('After each answer, ask “What happened next?” and then “What did you do yourself?” Those two follow-ups will tell you more than another ten questions.'),
+      h2('How do you test someone who interviews well?'),
+      p('Ask them to do a small part of the job. Twenty minutes is enough. Tell them about it in advance so that nerves are not what you are testing.'),
+      ol(
+        'Ask them to sell you something they already know well, perhaps from their last job. You play a customer who is interested but busy.',
+        'Count the questions they ask before they start to explain.',
+        'Give one piece of feedback. For example: “You told me the price before I asked. Try it again and find out first what I use today.”',
+        'Let them try once more, and watch what changes.'
+      ),
+      p('The second try matters most. You will be coaching this person for years. Someone who listens and adjusts in five minutes is a safer choice than a polished person who repeats the same pitch.'),
+      p('Do not ask candidates to do real work for free, such as calling your actual leads or writing your sales plan. If the task takes longer than an hour, pay for it.'),
+      sheet(
+        'sales-interview-scorecard',
+        'Sales interview scorecard with seven things to score from zero to two for three candidates',
+        'A blank score sheet made for this article. Each interviewer fills in their own before anybody speaks.'
+      ),
+      h2('How do you score the answers?'),
+      p('Use 0, 1 and 2. Zero means no answer or a vague one. One means a general answer. Two means a real example with details. Score straight after each interview, before you talk to the others, because the first opinion spoken in the room has a way of becoming everyone’s.'),
+      h2('What should you ask a reference?'),
+      p('Ask the candidate for a former manager and, if possible, a former customer, with their permission. Do not contact their present employer without asking. Keep to three questions:'),
+      ul(
+        'What did they do without being told?',
+        'What kind of support did they need?',
+        'In which kind of sales job would you hire them again?'
+      ),
+      p('The last one is easy to answer honestly, because it does not ask anyone to criticise.'),
+      h2('Should you hire from your own industry?'),
+      p('Only if the knowledge takes years to learn. Industry people bring contacts, and also habits and sometimes promises to old customers. Somebody from outside who asks good questions can learn most products in weeks, if you have [a way to teach them](/blog/how-to-train-sales-team-on-products-2027). Look for the kind of selling and not the kind of product: long or short sales, new customers or existing ones, one buyer or five.'),
+      h2('When should you not hire a salesperson yet?'),
+      p('When you have not sold it yourself. A salesperson can repeat and improve a sale. They can rarely discover for you who the customer is. If ten people have not bought from you directly, spend another month selling. You will also interview better afterwards, because you will know what a good answer sounds like.'),
+    ],
+    faqs: [
+      {
+        q: 'What are the most useful questions in a sales interview?',
+        a: 'Ask about a deal they lost, their last sale from start to payment, and how they planned last week. Each asks for something that happened, so it is hard to answer with a slogan. Follow every answer with “What did you do yourself?”',
+      },
+      {
+        q: 'How many interview rounds does a sales hire need?',
+        a: 'Two are usually enough for a small company: one for the questions, and one for the work test and meeting the team. More rounds lose good candidates, who often have other offers. Decide within a few days of the last one.',
+      },
+      {
+        q: 'What if I have no experience of sales myself?',
+        a: 'Then rely more on the work test. You know what it is like to be a customer, so play one. Ask yourself whether you felt understood, whether you were rushed, and whether you would take a second call from this person.',
+      },
+    ],
+    takeaways: [
+      'Define the job on one page before you advertise.',
+      'Same questions, same order, for everybody.',
+      'Ask what they did, not what they would do.',
+      'Give feedback in the work test and watch the second try.',
+      'Score before you discuss.',
+    ],
+    cta: CTA_SALES,
+    sources: [
+      {
+        title:
+          'Revisiting the design of selection systems in light of new findings regarding the validity of widely used predictors',
+        publisher: 'Sackett, Zhang, Berry and Lievens, Industrial and Organizational Psychology',
+        date: '2023',
+        href: 'https://www.cambridge.org/core/product/A20984B138319E3D432E643978BF026D/core-reader',
+      },
+    ],
+  },
+
+  {
+    slug: 'sales-kpis-for-small-teams-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Sales KPIs for a Small Team in 2027: ',
+      em: 'Six Numbers and What Each One Tells You',
+    },
+    plainTitle:
+      'Sales KPIs for a Small Team in 2027: Six Numbers and What Each One Tells You',
+    standfirst:
+      'A sales report with twenty numbers is usually read by nobody. Six are enough for a small team, as long as each one leads to a decision.',
+    description:
+      'Six sales KPIs for a small team, with how to count each one, a worked example, what to do when a number moves, and which popular numbers you can ignore.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/weekly-sales-numbers.png',
+    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027'],
+    tldr:
+      'A small sales team can run on six numbers: new enquiries, time to first reply, real conversations, quotations sent, orders won, and money collected. Count them the same way every week and look at the steps between them. The step where most people drop out is where to work first. Do not track a number unless you know what you would do differently when it changes.',
+    body: [
+      h2('What is a sales KPI?'),
+      p('A key performance indicator is a number you watch because it helps you decide something. That second part is often forgotten. “Calls made” is a number. It becomes useful only when you know what you will do if it falls.'),
+      h2('Which six numbers should a small team track?'),
+      table(
+        ['Number', 'How to count it', 'What it tells you'],
+        ['New enquiries', 'People who asked about buying this week. Not likes, not visitors', 'Whether enough people know you'],
+        ['Time to first reply', 'From the enquiry to a reply by a person. Use the middle value, not the average', 'Whether you are losing people before you begin'],
+        ['Real conversations', 'The buyer told you their problem', 'Whether enquiries are the right kind'],
+        ['Quotations sent', 'Written, with a price and a date', 'Whether conversations lead somewhere'],
+        ['Orders won', 'Order confirmed, or advance received', 'Whether your offer fits'],
+        ['Money collected', 'In the bank this week', 'Whether the sales were real']
+      ),
+      p('Write the definitions down and keep them. If one person counts a phone call as a conversation and another counts only meetings, you are comparing two different things. The same rule applies to [pipeline stages](/blog/sales-pipeline-stages-2027): define them by what the buyer did.'),
+      h2('How do you read the numbers?'),
+      p('Look at the gaps between them. Here is an imagined month for a company that sells office furniture.'),
+      table(
+        ['Step', 'Count', 'Share of the step before'],
+        ['Enquiries', '60', ''],
+        ['Conversations', '30', '1 in 2'],
+        ['Quotations', '15', '1 in 2'],
+        ['Orders', '5', '1 in 3']
+      ),
+      p('The owner wants two more orders a month. At the present rate, one order needs twelve enquiries, so two more would need about 24 extra enquiries. That is an advertising budget. The other way is to win seven of the 15 quotations and not five. That may need nothing more than a phone call two days after each quotation.'),
+      p('Neither answer is always right. But without the table, most teams choose more enquiries every time, because it is the only answer that does not involve looking at their own work.'),
+      sheet(
+        'weekly-sales-numbers',
+        'Weekly sales numbers sheet with six rows, four weeks and a column for the decision taken',
+        'A blank weekly sheet made for this article. The last column matters most. If it stays empty for a month, stop tracking that number.'
+      ),
+      h2('What do you do when a number moves?'),
+      table(
+        ['If this happens', 'Look here first'],
+        ['Enquiries fall', 'Did an advertisement stop, a season end, or a form break? Send a test enquiry yourself'],
+        ['First reply gets slower', 'Who covers evenings, Sundays and leave?'],
+        ['Many enquiries, few conversations', 'Are the wrong people asking? Read ten of them'],
+        ['Many conversations, few quotations', 'Is the quotation hard to prepare, or is nobody asking for the next step?'],
+        ['Many quotations, few orders', 'Call five people who did not buy and ask why'],
+        ['Orders up, money flat', 'Look at credit terms and [how you follow up payments](/blog/how-to-ask-a-client-for-payment-2027)']
+      ),
+      p('Do not react to one week. In a small team, a festival or one large order can move everything. Wait until you see the same direction for three or four weeks, unless something has clearly broken.'),
+      h2('Which numbers can you ignore?'),
+      ul(
+        'Calls per day, for people who already sell well. It rewards short calls. It can help a beginner build a habit in the first month.',
+        'Total value of the pipeline. It grows when nobody closes old deals.',
+        'Average deal size, if you have ten deals. One large order makes it meaningless.',
+        'A single win rate for the whole company, if new customers and old ones are mixed. Separate them.'
+      ),
+      h2('Should you set a target for each number?'),
+      p('Set a target for the result, and watch the others. When a number becomes a target, people find a way to reach it. Ask for twenty quotations a week and you will get twenty quotations, some of them to people who never asked. If you link pay to any of these, read about [incentive plans](/blog/sales-incentive-plan-2027) first.'),
+      h2('How do you use them in a weekly meeting?'),
+      p('Keep it to twenty minutes. Put the sheet on the screen, and ask which gap is the worst this week and what one thing you will try. Do not read the numbers aloud person by person. If someone is struggling, talk to them alone.'),
+      h2('Who should not start with KPIs?'),
+      p('A founder with fewer than about five open deals. You do not need a sheet, you need to call those five people. Start counting when you can no longer hold every deal in your head, or when a second person begins to sell.'),
+    ],
+    faqs: [
+      {
+        q: 'What is the most important sales KPI?',
+        a: 'For most small businesses it is money collected, because it is the only one that proves the sale was real. It tells you late, though. Watch time to first reply and quotations as well, since those are things you can improve this week.',
+      },
+      {
+        q: 'Do we need software to track sales KPIs?',
+        a: 'No. Six numbers a week fit in a shared spreadsheet. Move to a CRM when more than two or three people sell, or when follow-ups are being missed. The definitions you agreed on paper will make that change easier.',
+      },
+      {
+        q: 'What is a good conversion rate?',
+        a: 'It depends on your price, your product and where enquiries come from, so other people’s figures are a poor guide. Compare yourself with your own last three months. If you must compare people, make sure they receive the same kind of enquiry.',
+      },
+    ],
+    takeaways: [
+      'Six numbers are enough for a small team.',
+      'Write down how each one is counted.',
+      'Work on the step where most people drop out.',
+      'Act on a trend, not on one week.',
+      'Drop any number that never changes a decision.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'how-to-handle-sales-objections-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Handle Sales Objections in 2027: ',
+      em: 'Find the Worry Behind the No',
+    },
+    plainTitle:
+      'How to Handle Sales Objections in 2027: Find the Worry Behind the No',
+    standfirst:
+      'A clever reply can win the argument and lose the sale. Most objections are a worry the buyer has not said aloud, so the useful skill is asking and not answering.',
+    description:
+      'How to handle sales objections: a four-step method, what “too expensive” and “let me think” can mean, sample questions to ask, and when to accept the no.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/objection-sheet.png',
+    related: ['how-to-train-a-sales-team-2026', 'brand-positioning-2027'],
+    tldr:
+      'To handle a sales objection, do four things in order: stop and let the buyer finish, ask one question to find the real worry, answer only that worry with proof, and check whether it is settled. “Too expensive” can mean five different things, so a discount is often the answer to a question nobody asked. If the worry is real and you cannot fix it, say so.',
+    body: [
+      h2('What is an objection, really?'),
+      p('It is a risk the buyer sees and you do not. They may have been let down by somebody like you before. They may have to explain this purchase to a partner. They may have no money until March. The words you hear, usually about price or time, are the polite version.'),
+      p('An objection is also a good sign. People who are not interested rarely argue. They say “send me the details” and disappear.'),
+      h2('What are the four steps?'),
+      ol(
+        'Stop. Let them finish, then wait for two more seconds. The second sentence is often the true one.',
+        'Ask. One short question, with real curiosity: “What makes you say that?”',
+        'Answer. Only the worry they named, with something they can check.',
+        'Check. “Does that settle it, or is there something else?” Then be quiet again.'
+      ),
+      p('Most people skip the second step. They hear “expensive” and start defending the price, and the buyer learns that their real worry was not heard.'),
+      h2('What does “it is too expensive” mean?'),
+      p('At least five things. Each needs a different answer, and only one of them is a lower price.'),
+      table(
+        ['What they mean', 'How to find out', 'What may help'],
+        ['More than I expected', '“What did you have in mind?”', 'Explain what is included, and what others leave out'],
+        ['Another quotation is lower', '“May I see what theirs includes?”', 'Compare line by line, honestly'],
+        ['I am not sure it will work', '“If the price were the same, would you go ahead?”', 'Proof: a trial, a visit, a customer to call'],
+        ['I cannot pay it at once', '“Is it the total, or the timing?”', 'Payment in stages'],
+        ['I do not have it', '“Is there a budget for this at all?”', 'A smaller job, or a later date']
+      ),
+      p('Ask before you discount. A quick discount tells the buyer that the first price was not serious, and they will remember it at the next order.'),
+      h2('What about “let me think about it”?'),
+      p('Agree with them, then ask what they will be thinking about. “Of course. So that I send you the right thing, what is the part you are least sure of?” If they can name it, talk about it now. If they cannot, they may be trying to say no politely, so make it easy for them.'),
+      note(
+        'Words you can use',
+        '“It is fine if this is not for you. If it is a no, tell me and I will stop calling. If it is a maybe, tell me what would make it a yes.”'
+      ),
+      p('Then fix a day for the next call while you are still talking. “I will call you” is how warm deals go cold.'),
+      h2('What do you say to “we already have someone”?'),
+      p('Do not criticise the other supplier. The buyer chose them, so you would be criticising the buyer. Ask: “What do they do well? And if you could change one thing, what would it be?” If the answer is “nothing”, thank them and ask if you may call in six months. Loyal customers are the kind you want one day.'),
+      h2('How do you answer with proof?'),
+      p('Offer something the buyer can check without trusting you. A visit to a site you finished three years ago is strong proof. So is a phone number of a customer who has agreed to be called, a small paid trial, or a clear sentence in the contract. “Trust me” is not proof, and neither is “we are the market leader”.'),
+      p('If you do not know an answer, say so and give a time: “I will find out and message you by four.” Then do it by three.'),
+      h2('How does a team get better at this?'),
+      p('Collect objections before you practise answers. For two weeks, ask everybody to write down the exact words customers use. You will probably find that a small number of them come up again and again. Take the most common one and practise only that, in pairs, for fifteen minutes.'),
+      sheet(
+        'objection-sheet',
+        'Objection sheet with columns for the customer’s exact words, the worry behind them, the question to ask and the proof to offer',
+        'A blank objection sheet made for this article. Fill in the first column with real words, not what you think customers say.'
+      ),
+      p('Watch for an objection that never goes away. If every second buyer asks about delivery, that is not a sales problem. Fix the delivery, or put the answer on the first page of the quotation.'),
+      h2('When should you accept the no?'),
+      p('When the worry is true. If the product does not fit, or the buyer cannot afford it, pushing will get you an unhappy customer or a late payment. Say, “I think you are right, this is not the one for you,” and suggest what might suit them. People remember that for a long time.'),
+      p('Accept it too when you have asked twice and the answer is the same. Asking a third time is no longer curiosity. It is pressure.'),
+    ],
+    faqs: [
+      {
+        q: 'What are the most common sales objections?',
+        a: 'Price, timing, trust, needing to ask someone else, and already having a supplier. They sound the same in most industries, but the worry behind them is different each time. Write down your own customers’ words for two weeks before you use anyone’s list.',
+      },
+      {
+        q: 'Should I bring up an objection before the customer does?',
+        a: 'Yes, if nearly everyone raises it. “People usually ask why we take longer than others. Here is the reason.” It shows you are not hiding it. Do not do this with a rare worry, or you will give the buyer a new one.',
+      },
+      {
+        q: 'How do I handle objections on WhatsApp?',
+        a: 'Use the message to arrange a call. Tone is lost in text, and a typed explanation of price can look like an argument. Try: “Good question, and it depends on two things. Can I call you for five minutes at four?”',
+      },
+    ],
+    takeaways: [
+      'An objection is a worry said politely.',
+      'Ask one question before you answer anything.',
+      '“Expensive” has at least five meanings.',
+      'Offer proof the buyer can check without trusting you.',
+      'If the worry is true, accept the no.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'sales-incentive-plan-2027',
+    tag: 'Sales',
+    title: {
+      before: 'Sales Incentive Plan in 2027: ',
+      em: 'How to Design One That Does Not Backfire',
+    },
+    plainTitle:
+      'Sales Incentive Plan in 2027: How to Design One That Does Not Backfire',
+    standfirst:
+      'People will do what the plan pays for, including the parts you did not mean. Before you announce it, sit down and try to cheat it yourself.',
+    description:
+      'How to design a sales incentive plan for a small team: what to pay for, a worked example on discounts, a one-page format, and how to test it for loopholes.',
+    ...PUBLISHED,
+    readTime: '6 min read',
+    image: '/journal/incentive-plan-test.png',
+    related: ['sales-kpis-for-small-teams-2027', 'sales-interview-questions-2027'],
+    tldr:
+      'A good sales incentive plan fits on one page, pays for one or two results the salesperson can control, and pays soon after the money arrives. Base it on margin or collected payment, not only on order value, or people will discount to win. Keep the fixed salary enough to live on. Before launch, work out three past months under the new rules and look for ways to cheat it.',
+    body: [
+      h2('What is a sales incentive plan for?'),
+      p('To make one or two results clearly worth more effort. It cannot repair a weak product, a missing process or a poor manager. If your team does not know what to do on Monday morning, paying them more to do it will not help.'),
+      h2('What should you pay for?'),
+      p('Pay for the result closest to what the business needs, provided the salesperson can influence it. Each choice has a side effect, so choose the one you can live with.'),
+      table(
+        ['You pay on', 'It encourages', 'The side effect'],
+        ['Order value', 'Bigger orders', 'Discounts, and promises that delivery cannot keep'],
+        ['Gross margin', 'Holding the price', 'You must show the team the margin'],
+        ['Payment collected', 'Careful choice of customer, and follow-up', 'The reward comes later, so it feels weaker'],
+        ['New customers', 'Hunting for new business', 'Existing customers feel forgotten'],
+        ['Number of calls or visits', 'Activity', 'Activity for its own sake']
+      ),
+      p('For many small companies, a share of the margin, paid when the customer pays, is a sensible place to start. It puts the salesperson and the owner on the same side of a discount.'),
+      h2('Why does paying on order value cause discounts?'),
+      p('Because the discount costs the company far more than it costs the salesperson. Here is an imagined order of ₹10 lakh, where the goods cost ₹8 lakh.'),
+      table(
+        ['', 'Full price', 'After a 10% discount'],
+        ['Order value', '₹10,00,000', '₹9,00,000'],
+        ['Cost of goods', '₹8,00,000', '₹8,00,000'],
+        ['Margin', '₹2,00,000', '₹1,00,000'],
+        ['Incentive at 2% of order value', '₹20,000', '₹18,000'],
+        ['Incentive at 10% of margin', '₹20,000', '₹10,000']
+      ),
+      p('The discount halves the company’s margin. Under the first plan, the salesperson loses only a tenth of the incentive, so giving the discount is a reasonable decision for them. Under the second plan, both lose half. No lecture about discounts will work as well as that last line.'),
+      h2('How large should the variable part be?'),
+      p('Large enough to notice and small enough to live without. If rent depends on this month’s order, people will push a customer who is not ready, and you will meet that customer again as a complaint. The longer your sale takes, and the more people it involves, the larger the fixed part should be.'),
+      p('Work out the total cost before you announce it. What do you pay if everyone reaches the target? What if one person doubles it? If the second answer frightens you, change the plan now. Do not put a limit on it after somebody has succeeded.'),
+      h2('What should the plan say?'),
+      p('One page, in the language your team speaks. A new person should be able to work out their own incentive with a calculator.'),
+      ul(
+        'What is paid, on what result, and at what rate.',
+        'When it is earned, and on which date it is paid.',
+        'What happens if the customer cancels, returns goods or does not pay.',
+        'How it is shared when two people worked on the sale.',
+        'What happens to pending incentives when someone leaves.',
+        'How long the plan will run, and how much notice you will give before a change.'
+      ),
+      p('Pay, deductions and dues on leaving are also matters of employment law. Ask your accountant or labour consultant to read the page before you publish it.'),
+      h2('How do you test it before launch?'),
+      p('Try to break it. Take the last three months of real sales and work out what each person would have earned. Then ask the questions below, together with a salesperson you trust.'),
+      sheet(
+        'incentive-plan-test',
+        'Incentive plan test with seven questions about loopholes, cost, clarity and fairness, and spaces to write the answer and the change',
+        'A blank test sheet made for this article. Fill it in with somebody who will be paid under the plan.'
+      ),
+      h2('Should you reward the team or the individual?'),
+      p('It depends on how the sale is made. If one person finds, sells and closes alone, reward that person. If a quotation needs a designer, a site visit and a coordinator, an individual prize will make people hide information from one another. In that case use a team pool, or a small individual part on top of a shared one.'),
+      p('Do not forget those who support the sale. The person who sends the quotation at nine in the evening notices who got the bonus.'),
+      h2('What can you use besides money?'),
+      p('Better territory, training, a say in the product, a proper thank you in front of others. These work alongside fair pay, never as a replacement for it. A trophy given to someone who has waited two months for an incentive will be remembered for the wrong reason.'),
+      h2('How often should you change the plan?'),
+      p('Once a year at most, with notice. Every change tells people that the rules may move once they begin to win. If you made a mistake that hurts the company, admit it, pay what was earned under the old rules, and explain the new ones.'),
+      h2('Who should not start an incentive plan?'),
+      p('A company that cannot yet count its sales the same way every month. You will spend the time arguing about the figures. First agree [the six numbers](/blog/sales-kpis-for-small-teams-2027) and when a sale counts as a sale. Then attach money to one of them.'),
+    ],
+    faqs: [
+      {
+        q: 'What is a good commission percentage for sales?',
+        a: 'There is no single figure, because margins differ so much. Work backwards. Decide what you can afford to pay if the target is met, divide it by the expected margin, and check that the result is large enough for the salesperson to care about.',
+      },
+      {
+        q: 'Should incentives be paid monthly or quarterly?',
+        a: 'Pay as close to the result as you can. Monthly suits short sales. For sales that take several months, pay part when the order is confirmed and part when the customer pays. Whatever you choose, never pay late.',
+      },
+      {
+        q: 'What is the difference between an incentive and a commission?',
+        a: 'A commission is usually a fixed share of each sale. An incentive is wider: it can be a bonus for reaching a target, a reward for new customers or a shared team pool. Many companies use both words for the same thing, so define yours in the plan.',
+      },
+    ],
+    takeaways: [
+      'Pay for one or two results a person can control.',
+      'Link it to margin or collected money, and discounts will fall.',
+      'Keep the plan to one page anyone can calculate.',
+      'Try to cheat it before your team does.',
+      'Pay on time, and do not change the rules when somebody wins.',
+    ],
+    cta: CTA_SALES,
+  },
+
+  {
+    slug: 'how-to-manage-distributors-2027',
+    tag: 'Sales',
+    title: {
+      before: 'How to Manage Distributors in 2027: ',
+      em: 'Start With Whether They Earn Enough',
+    },
+    plainTitle:
+      'How to Manage Distributors in 2027: Start With Whether They Earn Enough',
+    standfirst:
+      'Manufacturers often ask why a distributor has gone quiet. The better question is what that distributor earned from you last month, after paying for the van, the stock and the credit.',
+    description:
+      'How to manage distributors as a small manufacturer: work out what they earn, choose new ones carefully, review them monthly, and avoid channel conflict.',
+    ...PUBLISHED,
+    readTime: '7 min read',
+    image: '/journal/distributor-review.png',
+    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027'],
+    tldr:
+      'Managing distributors well starts with their return, not your target. Work out what a distributor earns on the money they put into your stock and credit. If it is poor, no scheme will keep them interested. Choose new ones by visiting the shops they serve, write down territory and terms, and review the same few facts every month: what reached shops, what is stuck, and who is waiting for an answer.',
+    body: [
+      h2('What does a distributor want from you?'),
+      p('A fair return with little trouble. A distributor buys your stock, keeps it, delivers it, gives credit to shops and waits for the money. Your brand is one of several competing for that same money and the same van. They will push the one that sells easily, pays reasonably and does not create problems.'),
+      h2('How do you work out what a distributor earns?'),
+      p('Look at the return on the money they have tied up, not only at the margin. This is an imagined distributor for a small snack company.'),
+      table(
+        ['Item', 'Amount'],
+        ['Money in your stock', '₹6,00,000'],
+        ['Credit given to shops', '₹4,00,000'],
+        ['Total money tied up', '₹10,00,000'],
+        ['Monthly sales', '₹8,00,000'],
+        ['Margin at 6%', '₹48,000'],
+        ['Share of van, staff, godown and damage', '₹28,000'],
+        ['Left each month', '₹20,000'],
+        ['Return in a year', '₹2,40,000, or 24%']
+      ),
+      p('Now see what happens if you push extra stock of ₹4 lakh at the end of the quarter and it does not sell. Sales stay the same, the money tied up rises to ₹14 lakh, and the return falls to about 17%. Your report shows a record month. Their notebook shows a reason to call another company.'),
+      p('Do this sum with your distributor and not about them. You may be wrong on their costs, and asking shows that you care about the answer. It also changes the conversation from “give me more margin” to “how do we make the money turn faster?”'),
+      h2('How do you choose a new distributor?'),
+      p('Visit the shops before you visit the distributor. Ask ten shopkeepers in the area who delivers on time, who takes back damaged goods, and whose salesperson they like. The same names will come up.'),
+      table(
+        ['Check', 'How to see it'],
+        ['Reach', 'Ride on the delivery route for a day'],
+        ['Attention', 'How many brands do they carry, and where would you stand among them?'],
+        ['Money', 'Can they hold your stock and give credit without delaying your payment?'],
+        ['People', 'Who will sell your product, by name?'],
+        ['Conflict', 'Do they already carry something very close to yours?'],
+        ['Records', 'Can they tell you what was sold to which shop?']
+      ),
+      p('The largest distributor in town is not always the right one. A small brand can get lost in a big list. A mid-sized distributor who needs a product like yours may give you far more attention.'),
+      h2('What should you agree in writing?'),
+      ul(
+        'The area, and whether anyone else can sell there, including you.',
+        'Prices, margin, schemes, and who pays for a scheme.',
+        'Credit days, and what happens when payment is late.',
+        'Expired, damaged and slow stock: who takes it back, and by when.',
+        'What sales information they will share, and how you will use it.',
+        'Targets for the first six months, and how either side can leave.'
+      ),
+      p('Restrictions on territory, resale price or competing brands can raise legal questions. Have a lawyer check the agreement before you use it in several places.'),
+      h2('What should you review every month?'),
+      p('What the shops bought, more than what the distributor bought. If you only watch your own dispatches, you will find out about a problem when the godown is full. Sit together for thirty minutes with one page.'),
+      sheet(
+        'distributor-review',
+        'Monthly distributor review sheet covering shop sales, stock, slow items, payments, open complaints and the actions for both sides',
+        'A blank monthly review made for this article. Notice that both sides have a column for what they will do.'
+      ),
+      p('Begin with what you owe them: the pending claim, the replacement, the scheme money. If you settle those first, the rest of the meeting goes better. A distributor who has been waiting three months for a claim is not listening to your new launch.'),
+      h2('How do you handle conflict between channels?'),
+      p('Decide the rules before you sell online or directly to big buyers. A distributor who finds your product cheaper on a website will stop trusting your price list. You have a few honest choices: a different pack for each channel, the same price everywhere, or a payment to the distributor for direct sales in their area. Choose one and tell them before they find out.'),
+      h2('How can you help them sell more?'),
+      ol(
+        'Go to the market with their salesperson one day a month. Carry the bag and listen.',
+        'Teach their team one thing about one product. The [one-page product sheet](/blog/how-to-train-sales-team-on-products-2027) works here too.',
+        'Take back what does not sell, quickly, and ask why it did not.',
+        'Give them one person to call, who answers.',
+        'Send orders in the quantity that moves in two weeks, even if it makes your month look smaller.'
+      ),
+      h2('When should you change a distributor?'),
+      p('When you have done your part and the shops still do not get served. Before you decide, check whether claims were paid, whether the return was fair, and whether anyone told them clearly what was wrong. Give a written period to improve. If you do part, settle every rupee you owe. The next distributor will ask the last one about you.'),
+      h2('Who does not need distributors?'),
+      p('A business that sells a few large orders to a few buyers, or a product that has to be explained at length each time. Appointing distributors too early also hides your customer from you. Sell to the first shops or buyers yourself, until you know why they reorder. Then hand over something that already works.'),
+    ],
+    faqs: [
+      {
+        q: 'What is a good margin for a distributor in India?',
+        a: 'It varies widely by category, order size and credit terms, so ask three distributors in your own category. More useful than the percentage is the yearly return on the money they tie up. A small margin that turns quickly can beat a large one that sits in a godown.',
+      },
+      {
+        q: 'What is the difference between primary and secondary sales?',
+        a: 'Primary sales are what you sell to the distributor. Secondary sales are what the distributor sells to shops. If primary is higher than secondary for several months, stock is piling up, and your next orders will fall.',
+      },
+      {
+        q: 'Do I need distributor management software?',
+        a: 'Not at first. With a few distributors, a shared sheet and a monthly meeting will do. Consider software when you cannot tell what shops are buying, or when claims get lost. Choose something the distributor’s staff will really fill in, because the information comes from them.',
+      },
+    ],
+    takeaways: [
+      'Work out the distributor’s yearly return before you set a target.',
+      'Ask the shops before you appoint anybody.',
+      'Watch what shops buy, not only what you dispatch.',
+      'Settle claims first, then talk about growth.',
+      'Decide the rules on direct and online sales in advance.',
+    ],
+    cta: CTA_SALES,
   },
 ];

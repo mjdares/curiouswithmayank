@@ -673,7 +673,7 @@ const posts2026: Post[] = [
       note: 'added a process sheet with a before and after example.',
     },
     image: '/journal/process-sheet.png',
-    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026'],
+    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026', 'how-to-write-an-sop-2027'],
     tldr:
       'Business automation usually fails for organisational reasons rather than technical ones: an undocumented process gets automated as-is, no single owner is named, and success is never defined as a number. The fix is to automate one high-frequency, low-judgement task first, write the process down before building, name one owner, and measure hours returned rather than tasks executed.',
     body: [
@@ -971,7 +971,7 @@ const posts2026: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '7 min read',
-    related: ['sales-pipeline-stages-2027', 'how-to-train-sales-team-on-products-2027'],
+    related: ['sales-pipeline-stages-2027', 'how-to-train-sales-team-on-products-2027', 'how-to-handle-sales-objections-2027'],
     tldr:
       'Sales training in 2026 works when it starts with product understanding and buyer context rather than closing technique. Teams miss targets because they cannot explain the product in the customer’s language, cannot separate a good lead from a bad one, and have no agreed definition of each pipeline stage. Fix those three and technique matters far less than expected.',
     body: [
