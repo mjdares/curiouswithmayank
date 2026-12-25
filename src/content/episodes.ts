@@ -244,8 +244,6 @@ export const episodes: Episode[] = [
     uploadDate: '2026-09-25T08:39:44-07:00',
     notice:
       'This page summarises a conversation. It is general information, not medical advice, and it cannot tell you whether your child has any condition. If you are worried about your child’s development, please see a paediatrician or a qualified professional.',
-    disclosure:
-      'CBT2 is a client of Distk.in, the company Mayank Jain founded.',
     moments: [
       { at: 30, text: 'What has changed in awareness since 2000' },
       { at: 210, text: 'Finding the problem is only the first step' },
