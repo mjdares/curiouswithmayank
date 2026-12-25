@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: 'The Journal - Notes on Brand, Sales & Automation',
     description:
       'Long form notes on brand positioning, sales training and business automation, written from fourteen years of doing the work.',
-    url: 'https://curiouswithmayank.com/blog',
+    url: 'https://curiouswithmayank.com/blog/',
     siteName: 'Curious with Mayank',
     type: 'website',
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     images: ['https://curiouswithmayank.com/og-image.jpg'],
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/blog',
+    canonical: 'https://curiouswithmayank.com/blog/',
   },
 };
 
@@ -45,20 +45,21 @@ const listSchema = {
   '@context': 'https://schema.org',
   '@type': 'Blog',
   name: 'The Journal, Curious with Mayank',
-  url: 'https://curiouswithmayank.com/blog',
+  url: 'https://curiouswithmayank.com/blog/',
   description:
     'Notes on brand positioning, sales training and business automation.',
   author: {
     '@type': 'Person',
+    '@id': 'https://curiouswithmayank.com/about/#mayank',
     name: 'Mayank Jain',
-    url: 'https://curiouswithmayank.com',
+    url: 'https://curiouswithmayank.com/about/',
   },
   blogPost: posts.map((p) => ({
     '@type': 'BlogPosting',
     headline: p.plainTitle,
     description: p.description,
     datePublished: p.isoDate,
-    url: `https://curiouswithmayank.com/blog/${p.slug}`,
+    url: `https://curiouswithmayank.com/blog/${p.slug}/`,
   })),
 };
 

@@ -77,12 +77,13 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://curiouswithmayank.com/about/#mayank",
   name: "Mayank Jain",
   alternateName: "Curious with Mayank",
-  url: "https://curiouswithmayank.com",
+  url: "https://curiouswithmayank.com/about/",
   image: "https://curiouswithmayank.com/mayank.jpg",
   description: "Speaker, Podcaster & Brand Strategist helping SMEs and startups with branding, automation, and business growth.",
-  jobTitle: "Brand Strategist & Speaker",
+  jobTitle: "Founder, Distk.in",
   knowsAbout: [
     "Brand Strategy",
     "Business Automation",
@@ -93,7 +94,9 @@ const jsonLd = {
   ],
   sameAs: [
     "https://www.linkedin.com/in/mj0/",
-    "https://www.instagram.com/curiouswithmayank/"
+    "https://www.instagram.com/curiouswithmayank/",
+    "https://youtube.com/@curiouswithmayank",
+    "https://distk.in"
   ],
   worksFor: {
     "@type": "Organization",

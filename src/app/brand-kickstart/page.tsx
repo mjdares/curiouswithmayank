@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Brand Kickstart - Launch Your Business in 7 Days for ₹80,000',
     description: 'Landing page, brand identity, social content, ad account setup and 100 SEO optimised blogs, live in about a week.',
-    url: 'https://curiouswithmayank.com/brand-kickstart',
+    url: 'https://curiouswithmayank.com/brand-kickstart/',
     siteName: 'Curious with Mayank',
     type: 'website',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     images: ['https://curiouswithmayank.com/og-brandkickstart.jpg'],
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/brand-kickstart',
+    canonical: 'https://curiouswithmayank.com/brand-kickstart/',
   },
 };
 

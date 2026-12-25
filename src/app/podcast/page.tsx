@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Curious with Mayank Podcast - Conversations with Entrepreneurs',
     description: 'Join Mayank Jain on Curious with Mayank podcast for conversations about brand building, consumer psychology, marketing strategy with entrepreneurs and industry leaders.',
-    url: 'https://curiouswithmayank.com/podcast',
+    url: 'https://curiouswithmayank.com/podcast/',
     siteName: 'Curious with Mayank',
     locale: 'en_US',
     type: 'website',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     creator: '@curiouswithmayank',
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/podcast',
+    canonical: 'https://curiouswithmayank.com/podcast/',
   },
   robots: {
     index: true,

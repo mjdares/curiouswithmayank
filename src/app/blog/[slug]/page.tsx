@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import SiteFooter from '@/components/SiteFooter';
@@ -20,7 +21,7 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return {};
 
-  const url = `${SITE}/blog/${post.slug}`;
+  const url = `${SITE}/blog/${post.slug}/`;
   return {
     title: `${post.plainTitle} | Curious with Mayank`,
     description: post.description,
@@ -33,12 +34,13 @@ export async function generateMetadata({
       siteName: 'Curious with Mayank',
       type: 'article',
       publishedTime: post.isoDate,
+      modifiedTime: post.updated?.isoDate ?? post.isoDate,
       authors: ['Mayank Jain'],
       images: [
         {
-          url: `${SITE}/og-image.jpg`,
-          width: 1200,
-          height: 630,
+          url: `${SITE}${post.image ?? '/og-image.jpg'}`,
+          width: post.image ? 1600 : 1200,
+          height: post.image ? 1000 : 630,
           alt: post.plainTitle,
         },
       ],
@@ -47,9 +49,28 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: post.plainTitle,
       description: post.description,
-      images: [`${SITE}/og-image.jpg`],
+      images: [`${SITE}${post.image ?? '/og-image.jpg'}`],
     },
   };
+}
+
+/** Turns [label](url) into a link. Everything else is left as plain text. */
+function inline(text: string): ReactNode {
+  const parts = text.split(/(\[[^\]]+\]\([^)\s]+\))/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (!m) return part;
+    return m[2].startsWith('/') ? (
+      <Link key={i} href={m[2]}>
+        {m[1]}
+      </Link>
+    ) : (
+      <a key={i} href={m[2]} target="_blank" rel="noopener noreferrer">
+        {m[1]}
+      </a>
+    );
+  });
 }
 
 function renderBlock(block: Block, i: number) {
@@ -59,12 +80,12 @@ function renderBlock(block: Block, i: number) {
     case 'h3':
       return <h3 key={i}>{block.text}</h3>;
     case 'p':
-      return <p key={i}>{block.text}</p>;
+      return <p key={i}>{inline(block.text)}</p>;
     case 'ul':
       return (
         <ul key={i}>
           {block.items.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>{inline(item)}</li>
           ))}
         </ul>
       );
@@ -72,7 +93,7 @@ function renderBlock(block: Block, i: number) {
       return (
         <ol key={i}>
           {block.items.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>{inline(item)}</li>
           ))}
         </ol>
       );
@@ -85,7 +106,7 @@ function renderBlock(block: Block, i: number) {
           <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-accent">
             {block.label}
           </p>
-          <p className="mt-4">{block.text}</p>
+          <p className="mt-4">{inline(block.text)}</p>
         </aside>
       );
     case 'quote':
@@ -96,6 +117,23 @@ function renderBlock(block: Block, i: number) {
         >
           &ldquo;{block.text}&rdquo;
         </blockquote>
+      );
+    case 'figure':
+      return (
+        <figure key={i} className="my-12">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={block.src}
+            alt={block.alt}
+            width={block.width}
+            height={block.height}
+            loading="lazy"
+            className="h-auto w-full border border-hair"
+          />
+          <figcaption className="mt-4 text-[0.8125rem] font-light leading-relaxed text-muted">
+            {block.caption}
+          </figcaption>
+        </figure>
       );
     case 'table':
       return (
@@ -112,7 +150,7 @@ function renderBlock(block: Block, i: number) {
               {block.rows.map((row) => (
                 <tr key={row.join('|')}>
                   {row.map((cell) => (
-                    <td key={cell}>{cell}</td>
+                    <td key={cell}>{inline(cell)}</td>
                   ))}
                 </tr>
               ))}
@@ -132,10 +170,19 @@ export default async function BlogPost({
   const post = getPost(slug);
   if (!post) notFound();
 
-  const url = `${SITE}/blog/${post.slug}`;
-  const more = posts.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const url = `${SITE}/blog/${post.slug}/`;
+  const others = posts.filter((p) => p.slug !== post.slug);
+  const more = (
+    post.related
+      ? others.filter((p) => post.related!.includes(p.slug))
+      : [
+          ...others.filter((p) => p.tag === post.tag),
+          ...others.filter((p) => p.tag !== post.tag),
+        ]
+  ).slice(0, 2);
+  const image = `${SITE}${post.image ?? '/og-image.jpg'}`;
 
-  // Article + FAQPage + Breadcrumb, generated from the same data as the page
+  // Article + Breadcrumb, generated from the same data as the page
   // so the structured data cannot drift from the visible content.
   const schema = [
     {
@@ -144,14 +191,14 @@ export default async function BlogPost({
       headline: post.plainTitle,
       description: post.description,
       datePublished: post.isoDate,
-      dateModified: post.isoDate,
+      dateModified: post.updated?.isoDate ?? post.isoDate,
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-      image: `${SITE}/og-image.jpg`,
+      image: [image],
       author: {
         '@type': 'Person',
+        '@id': `${SITE}/about/#mayank`,
         name: 'Mayank Jain',
-        url: SITE,
-        jobTitle: 'Brand Strategist & Speaker',
+        url: `${SITE}/about/`,
       },
       publisher: {
         '@type': 'Organization',
@@ -161,19 +208,10 @@ export default async function BlogPost({
     },
     {
       '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: post.faqs.map((f) => ({
-        '@type': 'Question',
-        name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
-      })),
-    },
-    {
-      '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
-        { '@type': 'ListItem', position: 2, name: 'Journal', item: `${SITE}/blog` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: 'Journal', item: `${SITE}/blog/` },
         { '@type': 'ListItem', position: 3, name: post.plainTitle, item: url },
       ],
     },
@@ -224,14 +262,25 @@ export default async function BlogPost({
               </p>
 
               <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-hair pt-6">
-                {/* Editorial byline rather than a personal one: these pieces
-                    are explanation, not first-hand testimony. */}
-                <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-paper">
-                  Curious with Mayank
-                </span>
+                <Link
+                  href="/about"
+                  rel="author"
+                  className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-paper transition-colors hover:text-accent"
+                >
+                  By Mayank Jain
+                </Link>
                 <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
-                  {post.date}
+                  Published{' '}
+                  <time dateTime={post.isoDate}>{post.date}</time>
                 </span>
+                {post.updated && (
+                  <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
+                    Updated{' '}
+                    <time dateTime={post.updated.isoDate}>
+                      {post.updated.date}
+                    </time>
+                  </span>
+                )}
                 <span className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
                   {post.readTime}
                 </span>
@@ -262,10 +311,33 @@ export default async function BlogPost({
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+
+              {post.sources && (
+                <>
+                  <h2>Sources</h2>
+                  <ul>
+                    {post.sources.map((src) => (
+                      <li key={src.href}>
+                        <a
+                          href={src.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {src.title}
+                        </a>
+                        , {src.publisher}, {src.date}
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+
+              {post.updated && <p>What changed: {post.updated.note}</p>}
             </div>
           </div>
 
           {/* FAQ */}
+          {post.faqs.length > 0 && (
           <section className="border-y border-hair bg-ink-raise py-20 sm:py-24">
             <div className="shell">
               <div className="flex items-baseline gap-6">
@@ -283,6 +355,7 @@ export default async function BlogPost({
               </div>
             </div>
           </section>
+          )}
 
           {/* CTA */}
           <section className="py-20 sm:py-24">

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Training Programs for Entrepreneurs - Brand Strategy & Business Automation',
     description: 'Professional training sessions on brand strategy, business automation, and growth strategies for entrepreneurs and their teams.',
-    url: 'https://curiouswithmayank.com/training',
+    url: 'https://curiouswithmayank.com/training/',
     siteName: 'Curious with Mayank',
     type: 'website',
     images: [
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     images: ['https://curiouswithmayank.com/og-training.jpg'],
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/training',
+    canonical: 'https://curiouswithmayank.com/training/',
   },
 };
 
@@ -50,6 +51,7 @@ const topics = [
     title: 'AI Integration in Business',
     description:
       'Where AI genuinely earns its place in a business, and where it is an expensive way to do something simple.',
+    href: '/training/ai-training-for-teams',
     items: ['AI readiness assessment', 'Implementation roadmaps', 'Ethical AI considerations'],
   },
   {
@@ -71,6 +73,7 @@ const topics = [
     title: 'Sales & Marketing',
     description:
       'The unglamorous mechanics of moving someone from interested to paid, taught from having done it.',
+    href: '/training/sales-training',
     items: ['Sales process optimisation', 'Marketing strategy for SMEs', 'Customer psychology training', 'Growth focused methodologies'],
   },
   {
@@ -165,6 +168,11 @@ export default function TrainingPage() {
                       </li>
                     ))}
                   </ul>
+                  {'href' in topic && topic.href && (
+                    <Link href={topic.href} className="link-chev mt-7 inline-flex">
+                      See this programme
+                    </Link>
+                  )}
                 </article>
               ))}
             </div>

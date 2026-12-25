@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Mayank Jain - Business Consultation & Speaking Inquiries',
     description: 'Get in touch with Mayank Jain for business consultation, training sessions, speaking engagements, and podcast collaborations. Expert in branding and automation.',
-    url: 'https://curiouswithmayank.com/contact',
+    url: 'https://curiouswithmayank.com/contact/',
     siteName: 'Curious with Mayank',
     locale: 'en_US',
     type: 'website',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     creator: '@curiouswithmayank',
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/contact',
+    canonical: 'https://curiouswithmayank.com/contact/',
   },
   robots: {
     index: true,

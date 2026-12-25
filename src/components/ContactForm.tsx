@@ -11,6 +11,7 @@ const emptyForm = {
   email: '',
   company: '',
   message: '',
+  foundVia: '',
   // Training specific
   eventDate: '',
   audience: '',
@@ -174,7 +175,7 @@ export default function ContactForm({ type }: ContactFormProps) {
 
               <div>
                 <label htmlFor="audience" className="field-label">
-                  Expected audience size
+                  How many people?
                 </label>
                 <select
                   id="audience"
@@ -184,9 +185,12 @@ export default function ContactForm({ type }: ContactFormProps) {
                   className="field"
                 >
                   <option value="">Select audience size</option>
-                  <option value="upto-500">Upto 500</option>
-                  <option value="500-1000">500-1000</option>
-                  <option value="1000+">1000+</option>
+                  <option value="5-20">5 to 20</option>
+                  <option value="21-50">21 to 50</option>
+                  <option value="51-200">51 to 200</option>
+                  <option value="201-500">201 to 500</option>
+                  <option value="500-1000">500 to 1,000</option>
+                  <option value="1000+">More than 1,000</option>
                 </select>
               </div>
             </div>
@@ -207,6 +211,9 @@ export default function ContactForm({ type }: ContactFormProps) {
                 <option value="sales">Sales</option>
                 <option value="ai-integration">AI Integration in Business</option>
                 <option value="business-automation">Business Process Automation</option>
+                <option value="digital-transformation">Digital Transformation</option>
+                <option value="startup-growth">Startup Growth Strategies</option>
+                <option value="speaking">A talk at an event</option>
               </select>
             </div>
 
@@ -304,6 +311,21 @@ export default function ContactForm({ type }: ContactFormProps) {
                   ? 'Where you started, what you have built, and the part of it most people get wrong.'
                   : 'What are you working on, and where are you stuck?'
             }
+            className="field"
+          />
+        </div>
+
+        <div>
+          <label htmlFor="foundVia" className="field-label">
+            How did you find me? (optional)
+          </label>
+          <input
+            type="text"
+            id="foundVia"
+            name="foundVia"
+            value={formData.foundVia}
+            onChange={handleChange}
+            placeholder="A post, an episode, a search, a person"
             className="field"
           />
         </div>

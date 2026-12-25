@@ -5,7 +5,9 @@ const columns = [
   {
     title: 'Work',
     links: [
+      { label: 'About', href: '/about' },
       { label: 'Training', href: '/training' },
+      { label: 'Speaking', href: '/speaking' },
       { label: 'Brand Kickstart', href: '/brand-kickstart' },
       { label: 'Podcast', href: '/podcast' },
       { label: 'Journal', href: '/blog' },

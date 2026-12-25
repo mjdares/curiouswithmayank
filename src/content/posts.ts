@@ -1,14 +1,15 @@
 /**
  * Blog content.
  *
- * Structure and rules follow the Distk SEO/AEO/GEO master template:
- *   - 60% What/Why/How headings
- *   - every H2/H3 opens with a direct 40 to 80 word answer
- *   - "2026" used 15 to 20 times naturally per post
- *   - standalone paragraphs, no "as mentioned above"
- *   - bullets and tables for answer-engine extraction
- *   - no pricing in the body, frameworks only
- *   - a single CTA at the end, after the takeaways
+ * New posts follow the Curious with Mayank master template (2027 edition) and
+ * live in posts-2027.ts. The posts in this file predate it. In short:
+ *   - one page per real question, checked against the existing list first
+ *   - the short answer stands on its own; sections open with a direct answer
+ *   - the year goes in the title, H1 and slug, and beside dated facts only
+ *   - every outside fact is listed in `sources`
+ *   - no pricing in the body, one next step at the end
+ *
+ * Text in p, ul, ol, callout and table cells supports [label](url) links.
  *
  * Voice rule: these are written as explanation, not as testimony. No invented
  * first-hand anecdotes, no fabricated statistics, and no quotations attributed
@@ -18,6 +19,8 @@
  * metadata, the schema and the read-next block all follow from it.
  */
 
+import { posts2027 } from './posts-2027';
+
 export type Block =
   | { t: 'h2'; text: string }
   | { t: 'h3'; text: string }
@@ -26,7 +29,23 @@ export type Block =
   | { t: 'ol'; items: string[] }
   | { t: 'callout'; label: string; text: string }
   | { t: 'quote'; text: string }
-  | { t: 'table'; head: string[]; rows: string[][] };
+  | { t: 'table'; head: string[]; rows: string[][] }
+  | {
+      t: 'figure';
+      src: string;
+      alt: string;
+      caption: string;
+      width: number;
+      height: number;
+    };
+
+export interface Source {
+  title: string;
+  publisher: string;
+  /** Publication date where the source gives one, otherwise the date read. */
+  date: string;
+  href: string;
+}
 
 export interface Post {
   slug: string;
@@ -39,7 +58,15 @@ export interface Post {
   description: string;
   date: string;
   isoDate: string;
+  /** Set only after a substantial revision. Shown on the page and in schema. */
+  updated?: { date: string; isoDate: string; note: string };
   readTime: string;
+  /** Article image, at least 1200px wide. Falls back to the site card. */
+  image?: string;
+  /** Slugs for the read-next block. */
+  related?: string[];
+  /** Every outside fact in the post should be traceable to one of these. */
+  sources?: Source[];
   tldr: string;
   body: Block[];
   faqs: { q: string; a: string }[];
@@ -47,7 +74,7 @@ export interface Post {
   cta: { heading: string; text: string; label: string; href: string };
 }
 
-export const posts: Post[] = [
+const posts2026: Post[] = [
   {
     slug: 'dpdp-act-for-smes-using-ai-tools-2026',
     tag: 'Compliance',
@@ -65,6 +92,26 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '9 min read',
+    updated: {
+      date: '25 December 2026',
+      isoDate: '2026-12-25',
+      note: 'added official sources, the penalty and response-time figures from the government summary, a sample data list and a sample notice.',
+    },
+    related: ['ai-policy-for-small-teams-2027', 'ai-tools-for-small-business-2027'],
+    sources: [
+      {
+        title: 'DPDP Rules, 2025 notified (backgrounder)',
+        publisher: 'Press Information Bureau, Government of India',
+        date: 'November 2025',
+        href: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655',
+      },
+      {
+        title: 'How your data is used to improve model performance',
+        publisher: 'OpenAI Help Center',
+        date: 'read December 2026',
+        href: 'https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance',
+      },
+    ],
     tldr:
       'India’s DPDP Act applies to businesses of every size. There is no blanket exemption by turnover or headcount, so most SMEs holding customer contact details are Data Fiduciaries in 2026. The DPDP Rules were notified in November 2025 with an eighteen-month transition, which places full enforcement and the Data Protection Board’s penalty powers around mid-May 2027. The practical work for an SME using AI tools in 2026 is knowing what personal data goes into which tool, obtaining consent in clear language, and putting terms in writing with vendors.',
     body: [
@@ -85,7 +132,7 @@ export const posts: Post[] = [
       { t: 'h2', text: 'What Are the DPDP Deadlines That Matter in 2026?' },
       {
         t: 'p',
-        text: 'The DPDP Rules were notified in November 2025 and carry an eighteen-month transition, which places full enforcement and the Data Protection Board’s ability to impose penalties around mid-May 2027. Through 2026 the regime is in its softer phase, with the Consent Manager framework reported as due to become operational during the year. The practical reading for 2026 is that this is preparation time, not spare time.',
+        text: 'The DPDP Rules were notified on 14 November 2025 with [an eighteen-month period for phased compliance](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655), which places full enforcement and the Data Protection Board’s ability to impose penalties around mid-May 2027. Through 2026 the regime is in its softer phase, with the Consent Manager framework reported as due to become operational during the year. The practical reading for 2026 is that this is preparation time, not spare time.',
       },
       {
         t: 'table',
@@ -101,6 +148,23 @@ export const posts: Post[] = [
         t: 'p',
         text: 'Treat these as reported timings rather than settled fact. Government implementation dates have moved before and the sensible planning assumption for 2026 is to be ready earlier than required rather than to time the work to a deadline that may shift.',
       },
+      { t: 'h2', text: 'What Are the Penalties and Response Times?' },
+      {
+        t: 'p',
+        text: 'The government’s summary of the law sets out upper limits, not fixed fines. The largest is for failing to keep reasonable security safeguards, which is a reminder that basic access control matters more than paperwork.',
+      },
+      {
+        t: 'table',
+        head: ['Subject', 'What the government summary says'],
+        rows: [
+          ['Failure to keep reasonable security safeguards', 'Penalty of up to ₹250 crore'],
+          ['Not notifying the Board or affected people of a breach', 'Penalty of up to ₹200 crore'],
+          ['Breaking the obligations relating to children', 'Penalties of up to ₹200 crore'],
+          ['Any other violation by a Data Fiduciary', 'Penalty of up to ₹50 crore'],
+          ['A request to access, correct, update or erase data', 'Respond within a maximum of ninety days'],
+          ['A personal data breach', 'Tell affected people without delay, in plain language'],
+        ],
+      },
       { t: 'h2', text: 'What Changes When You Put Customer Data Into an AI Tool?' },
       {
         t: 'p',
@@ -110,7 +174,7 @@ export const posts: Post[] = [
         t: 'ul',
         items: [
           'Names, phone numbers, email addresses and order histories are personal data, whatever tool they are pasted into.',
-          'Consumer-tier AI accounts frequently have different data handling terms from business or enterprise tiers.',
+          'Consumer-tier AI accounts can have different terms from business tiers. OpenAI, for example, [may use content from individual plans for training](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance) unless you opt out, and by default does not for its business plans.',
           'Free trials and personal accounts used for work are a common and invisible source of exposure in 2026.',
           'Screenshots of customer records shared into chat tools count too.',
           'A vendor promising not to train on your data is meaningful only if it is written into the terms you accepted.',
@@ -145,6 +209,26 @@ export const posts: Post[] = [
       {
         t: 'p',
         text: 'Individuals can ask what data you hold and ask for it to be corrected or erased. Deciding in 2026 who receives that request, where it is logged and how it gets answered is far easier than improvising it under pressure with a complaint already filed.',
+      },
+      { t: 'h2', text: 'What Do a Data List and a Notice Look Like?' },
+      {
+        t: 'p',
+        text: 'A data list is one row for each place personal data sits. A notice says what you collect, the specific purpose and how to withdraw. Both examples here are imagined, for a small dealer with a website form, and are a starting point for your lawyer rather than finished wording.',
+      },
+      {
+        t: 'table',
+        head: ['Where it sits', 'What is in it', 'Why we have it', 'Who can open it', 'Delete when'],
+        rows: [
+          ['Website form inbox', 'Name, phone, requirement', 'To reply to the enquiry', 'Sales, owner', 'Enquiry closed and no longer needed'],
+          ['Billing software', 'Name, address, GSTIN', 'To issue invoices', 'Accounts', 'Tax record period ends'],
+          ['Sales WhatsApp phone', 'Name, chat, photos of site', 'To discuss the order', 'One salesperson', 'Order complete, moved to CRM'],
+          ['AI assistant', 'Nothing personal, by rule', 'Drafting only', 'Everyone', 'Not applicable'],
+        ],
+      },
+      {
+        t: 'callout',
+        label: 'Sample notice for a form, imagined',
+        text: 'We will use your name and phone number only to answer this enquiry and prepare a quotation. We will not use them for marketing unless you agree separately. To see, correct or remove your details, or to withdraw your consent, write to [email address]. If you are not satisfied with our answer, you can complain to the Data Protection Board of India.',
       },
       { t: 'h2', text: 'Can You Still Use AI in an Indian Business in 2026?' },
       {
@@ -343,6 +427,31 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '9 min read',
+    updated: {
+      date: '25 December 2026',
+      isoDate: '2026-12-25',
+      note: 'linked the Google guidance this piece describes and added what Google published on 1 December 2026.',
+    },
+    sources: [
+      {
+        title: 'Optimizing for generative AI features',
+        publisher: 'Google Search Central',
+        date: 'read December 2026',
+        href: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide',
+      },
+      {
+        title: 'How to be heard within the AI search conversation',
+        publisher: 'Google Search Central Blog',
+        date: '1 December 2026',
+        href: 'https://developers.google.com/search/blog/2026/12/the-ai-search-conversation',
+      },
+      {
+        title: 'Spam policies for Google web search',
+        publisher: 'Google Search Central',
+        date: 'read December 2026',
+        href: 'https://developers.google.com/search/docs/essentials/spam-policies',
+      },
+    ],
     tldr:
       'Getting recommended by AI answer engines in 2026 depends on being findable, quotable and corroborated rather than on any special file. Google confirmed in June 2026 that llms.txt is not used for Search or its generative features and does not affect rankings. What helps is content structured as direct answers to specific questions, consistent business details across the places an engine can check, and third-party mentions that corroborate what your own site claims.',
     body: [
@@ -358,7 +467,7 @@ export const posts: Post[] = [
       { t: 'h2', text: 'What Has Google Actually Confirmed in 2026?' },
       {
         t: 'p',
-        text: 'Google updated its AI optimisation guidance in June 2026 to state that llms.txt files are not needed for Search including its generative AI features, and that maintaining one does not positively or negatively affect visibility or rankings. The clarification sits under its mythbusting section, and Google noted it was added to address recurring community questions.',
+        text: 'Google updated its [AI optimisation guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) in June 2026 to state that llms.txt files are not needed for Search including its generative AI features, and that maintaining one does not positively or negatively affect visibility or rankings. The clarification sits under its mythbusting section, and Google noted it was added to address recurring community questions.',
       },
       {
         t: 'p',
@@ -368,6 +477,23 @@ export const posts: Post[] = [
         t: 'callout',
         label: 'Why this matters more than it looks',
         text: 'A large amount of currently-ranking AEO advice in 2026 still recommends llms.txt as a priority action. Following it wastes effort on a file Google has explicitly said it does not read. Worse, it displaces the work that does matter. Check the date and the source on any AI-search advice before acting on it, including this page.',
+      },
+      { t: 'h2', text: 'What Did Google Add in December 2026?' },
+      {
+        t: 'p',
+        text: 'On 1 December 2026 Google published [a post on being heard in AI search](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation). It repeats that ordinary search guidance still applies and puts the weight on content that shows real expertise or experience. Three points are useful to a small business.',
+      },
+      {
+        t: 'ul',
+        items: [
+          'The average AI Mode search is triple the length of a traditional query, so a page that answers the follow-up questions has more to offer than a page built around one short phrase.',
+          'One in five AI Mode searches use voice, images or documents. Clear photographs of your real product, with honest captions, are worth adding.',
+          'Search Console now reports clicks and impressions from AI Overviews and AI Mode, so you can see which pages are used instead of guessing.',
+        ],
+      },
+      {
+        t: 'p',
+        text: 'Google’s guide also warns against making a separate page for every way somebody might phrase a question. Done mainly to influence rankings or AI answers, that falls under its [scaled content abuse policy](https://developers.google.com/search/docs/essentials/spam-policies). One good page for each real question is the safer plan.',
       },
       { t: 'h2', text: 'What Actually Influences AI Recommendations in 2026?' },
       {
@@ -489,6 +615,7 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '8 min read',
+    related: ['business-automation-tools-2027', 'automation-vs-ai-agent-which-do-you-need-2026'],
     tldr:
       'Business automation in 2026 usually fails for organisational reasons rather than technical ones: an undocumented process gets automated as-is, no single owner is named, and success is never defined as a number. The fix is to automate one high-frequency, low-judgement task first, write the process down before building, name one owner, and measure hours returned rather than tasks executed.',
     body: [
@@ -633,6 +760,7 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '7 min read',
+    related: ['brand-positioning-2027', 'how-to-find-product-market-fit-2026'],
     tldr:
       'Brand in 2026 is the sentence a customer uses to describe a business when nobody from it is in the room. Visual identity makes that sentence memorable but cannot create it. Founders go wrong by buying identity before deciding positioning, by making claims every competitor could also make, and by changing the message before the market has heard it often enough to remember.',
     body: [
@@ -758,6 +886,7 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '7 min read',
+    related: ['sales-pipeline-stages-2027', 'how-to-train-sales-team-on-products-2027'],
     tldr:
       'Sales training in 2026 works when it starts with product understanding and buyer context rather than closing technique. Teams miss targets because they cannot explain the product in the customer’s language, cannot separate a good lead from a bad one, and have no agreed definition of each pipeline stage. Fix those three and technique matters far less than expected.',
     body: [
@@ -793,7 +922,7 @@ export const posts: Post[] = [
       { t: 'h2', text: 'How Do You Build a Pipeline the Team Agrees On?' },
       {
         t: 'p',
-        text: 'Define each stage by something the buyer has done, not by how the salesperson feels. "Interested" is not a stage. "Has shared a budget range" is. When stages are defined by observable buyer actions, the forecast becomes something that can be reasoned about, and coaching conversations stop being arguments about optimism.',
+        text: 'Define each stage by something the buyer has done, not by how the salesperson feels. "Interested" is not a stage. "Has shared a budget range" is. When stages are defined by observable buyer actions, the forecast becomes something that can be reasoned about, and coaching conversations stop being arguments about optimism. A separate piece sets out [six pipeline stages and the evidence for each](/blog/sales-pipeline-stages-2027).',
       },
       {
         t: 'table',
@@ -864,8 +993,8 @@ export const posts: Post[] = [
     cta: {
       heading: 'Run this with your team',
       text: 'The sales and marketing programme covers this sequence against your actual product and pipeline rather than a generic case study. Sessions run in the room or remote, for a team of five or a room of a thousand.',
-      label: 'See the training programmes',
-      href: '/training',
+      label: 'See the sales training',
+      href: '/training/sales-training',
     },
   },
 
@@ -885,6 +1014,7 @@ export const posts: Post[] = [
     date: 'August 2026',
     isoDate: '2026-08-06',
     readTime: '8 min read',
+    related: ['ai-tools-for-small-business-2027', 'ai-policy-for-small-teams-2027'],
     tldr:
       'AI integration in 2026 works where input is unstructured and output is quickly checkable, such as reading varied documents, summarising calls, and drafting replies a person edits. It fails where being wrong is expensive and hard to detect. Assess readiness by data quality and process clarity rather than enthusiasm, run one narrow pilot with a defined number, and keep a genuine human approval step wherever money or compliance is involved.',
     body: [
@@ -999,7 +1129,7 @@ export const posts: Post[] = [
       heading: 'Working out where AI actually fits',
       text: 'The AI integration programme works through readiness, use case selection and pilot design against your own processes rather than a generic roadmap. Sessions run in the room or remote.',
       label: 'See the training programmes',
-      href: '/training',
+      href: '/training/ai-training-for-teams',
     },
   },
 
@@ -2137,5 +2267,8 @@ export const posts: Post[] = [
     },
   },
 ];
+
+/** Newest first. */
+export const posts: Post[] = [...posts2027, ...posts2026];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

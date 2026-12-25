@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Thank You - Request Received',
     description: 'Thank you for your interest in Brand Kickstart. Your brief has been received.',
-    url: 'https://curiouswithmayank.com/thank-you',
+    url: 'https://curiouswithmayank.com/thank-you/',
     siteName: 'Curious with Mayank',
     locale: 'en_US',
     type: 'website',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     creator: '@curiouswithmayank',
   },
   alternates: {
-    canonical: 'https://curiouswithmayank.com/thank-you',
+    canonical: 'https://curiouswithmayank.com/thank-you/',
   },
   robots: {
     index: false,
