@@ -414,7 +414,7 @@ export const posts2027: Post[] = [
     image: '/journal/ai-tool-trial-sheet.png',
     related: [
       'ai-policy-for-small-teams-2027',
-      'how-to-integrate-ai-into-a-small-business-2026', 'how-to-hire-an-ai-consultant-2027'],
+      'how-to-integrate-ai-into-a-small-business-2026', 'how-to-hire-an-ai-consultant-2027', 'chatgpt-for-excel-2027'],
     tldr:
       'Most small businesses need one general AI assistant on a business plan, plus the AI features already inside software they pay for. Add a specialist tool only when a specific weekly job is still slow. Before paying, pick one task, time it, check what the vendor does with your data, run the tool for two weeks, and count the corrections. Keep it if the task is faster and the output is as good. Otherwise cancel.',
     body: [
@@ -768,7 +768,7 @@ export const posts2027: Post[] = [
     image: '/journal/automation-tool-questions.png',
     related: [
       'why-business-automation-fails-2026',
-      'automation-vs-ai-agent-which-do-you-need-2026', 'whatsapp-business-automation-2027'],
+      'automation-vs-ai-agent-which-do-you-need-2026', 'whatsapp-business-automation-2027', 'kaizen-examples-2027'],
     tldr:
       'There are four kinds of business automation tool: features inside software you already use, connectors that pass data between apps, workflow tools for approvals and forms, and custom code. Try them in that order, because each step adds something you must maintain. Before paying, ask how the tool tells you it has failed, who can fix it, whose account it runs on, and how you would leave. A tool that fails silently costs more than doing the work by hand.',
     body: [
@@ -883,7 +883,7 @@ export const posts2027: Post[] = [
     image: '/journal/speaker-brief.png',
     related: [
       'trainer-coach-or-consultant-2027',
-      'how-to-prepare-for-a-podcast-interview-2026', 'virtual-keynote-speaker-2027'],
+      'how-to-prepare-for-a-podcast-interview-2026', 'virtual-keynote-speaker-2027', 'how-to-start-a-speech-2027'],
     tldr:
       'A keynote speaker gives the talk that sets the central idea of an event. The job is to give everyone in the room one shared thought to carry into the rest of the day. To get a good one, brief the speaker on who is in the room, what the audience already believes, what you want them to do afterwards, and what they are tired of hearing. Send it at least three weeks before, and have one call.',
     body: [
@@ -1002,8 +1002,7 @@ export const posts2027: Post[] = [
     image: '/journal/podcast-episode-plan.png',
     related: [
       'podcast-guesting-for-founders-2026',
-      'how-to-prepare-for-a-podcast-interview-2026',
-    ],
+      'how-to-prepare-for-a-podcast-interview-2026', 'podcast-script-2027'],
     tldr:
       'Start a business podcast if you want regular, honest conversations with people your customers respect. Do not start one for quick leads. Pick one kind of guest and one question you always want answered. Record six episodes before you judge it. Good sound matters more than a studio. Publish the video, then a written page with timestamps, so people who prefer reading or searching can use it too.',
     body: [
@@ -1337,7 +1336,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/payment-follow-up-ladder.png',
-    related: ['sales-pipeline-stages-2027', 'how-to-write-an-sop-2027'],
+    related: ['sales-pipeline-stages-2027', 'how-to-write-an-sop-2027', 'working-capital-cycle-2027'],
     tldr:
       'Ask for payment before it is due, not after. Send a short message that names the invoice, the amount and the date, and ask one question: is anything stopping this? If the date passes, call the person who approves payments. Move up in small, agreed steps. In India, a registered micro or small supplier also has a legal limit of 45 days and a right to interest.',
     body: [
@@ -1474,7 +1473,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/one-page-sop.png',
-    related: ['why-business-automation-fails-2026', 'ai-policy-for-small-teams-2027', 'how-to-handle-angry-customers-2027'],
+    related: ['why-business-automation-fails-2026', 'ai-policy-for-small-teams-2027', 'how-to-handle-angry-customers-2027', 'root-cause-analysis-example-2027'],
     tldr:
       'To write an SOP, watch somebody do the job, write down each step in order, and note what to do when something goes wrong. Keep it to one page: when to use it, who does it, the steps, the limits and who to call. Then give it to a person who has never done the job. Wherever they stop to ask a question, the SOP needs another line.',
     body: [
@@ -1686,7 +1685,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/weekly-sales-numbers.png',
-    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027', 'lead-qualification-2027', 'sales-forecasting-methods-2027'],
+    related: ['sales-pipeline-stages-2027', 'sales-incentive-plan-2027', 'lead-qualification-2027', 'sales-forecasting-methods-2027', 'excel-dashboard-for-sales-2027'],
     tldr:
       'A small sales team can run on six numbers: new enquiries, time to first reply, real conversations, quotations sent, orders won, and money collected. Count them the same way every week and look at the steps between them. The step where most people drop out is where to work first. Do not track a number unless you know what you would do differently when it changes.',
     body: [
@@ -1973,7 +1972,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/distributor-review.png',
-    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027', 'key-account-management-2027', 'exhibition-stall-ideas-2027'],
+    related: ['how-to-train-sales-team-on-products-2027', 'how-to-ask-a-client-for-payment-2027', 'key-account-management-2027', 'exhibition-stall-ideas-2027', 'product-catalogue-design-2027'],
     tldr:
       'Managing distributors well starts with their return, not your target. Work out what a distributor earns on the money they put into your stock and credit. If it is poor, no scheme will keep them interested. Choose new ones by visiting the shops they serve, write down territory and terms, and review the same few facts every month: what reached shops, what is stuck, and who is waiting for an answer.',
     body: [
@@ -2183,7 +2182,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/margin-worksheet.png',
-    related: ['sales-incentive-plan-2027', 'how-to-write-a-quotation-2027', 'how-to-price-a-product-2027'],
+    related: ['sales-incentive-plan-2027', 'how-to-write-a-quotation-2027', 'how-to-price-a-product-2027', 'break-even-point-formula-2027'],
     tldr:
       'Profit margin is profit divided by the selling price, times 100. If something costs you ₹400 and sells for ₹500, the profit is ₹100 and the margin is 20%. Markup is the same ₹100 divided by the cost, which is 25%. Confusing the two makes you charge too little. With a 20% margin, a 10% discount means you must sell twice as much to earn the same profit.',
     body: [
@@ -2605,7 +2604,7 @@ export const posts2027: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/key-account-plan.png',
-    related: ['how-to-manage-distributors-2027', 'sales-kpis-for-small-teams-2027'],
+    related: ['how-to-manage-distributors-2027', 'sales-kpis-for-small-teams-2027', 'customer-retention-strategies-2027'],
     tldr:
       'Key account management means giving planned attention to the few customers your business depends on. Choose three to five, not only by sales but by margin, payment and future. Write one page for each: what they are trying to do, who matters, what could go wrong and what you will do this quarter. Know at least three people there. Meet twice a year about their business, not about your order book.',
     body: [

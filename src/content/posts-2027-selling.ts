@@ -125,7 +125,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/onboarding-checklist.png',
-    related: ['sales-interview-questions-2027', 'how-to-write-an-sop-2027'],
+    related: ['sales-interview-questions-2027', 'how-to-write-an-sop-2027', 'exit-interview-questions-2027'],
     tldr:
       'A useful employee onboarding checklist covers five moments: before they arrive, day one, the first week, day 30 and day 90. Before day one, prepare the desk, the logins, the papers and one named helper. In the first week, let them finish one small real task. At day 30, ask what confuses them. At day 90, decide together whether it is working. Most of it costs time and care, and very little money.',
     body: [
