@@ -206,7 +206,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/email-checklist.png',
-    related: ['minutes-of-meeting-format-2027', 'how-to-ask-a-client-for-payment-2027'],
+    related: ['minutes-of-meeting-format-2027', 'how-to-ask-a-client-for-payment-2027', 'memo-format-2027'],
     tldr:
       'Good email etiquette means making it easy for the other person. Write a subject that says what you need and by when. Put the request in the first two lines, and the background below it. Ask for one thing in each email. Copy only people who have to know. Never write in anger: save it, and read it again the next morning. If it needs more than three replies, or could hurt somebody, use the phone.',
     body: [
@@ -578,7 +578,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/chatbot-limits-sheet.png',
-    related: ['whatsapp-business-automation-2027', 'ai-hallucination-examples-2027'],
+    related: ['whatsapp-business-automation-2027', 'ai-hallucination-examples-2027', 'customer-service-skills-2027'],
     tldr:
       'Use AI for customer service behind the scenes first: finding answers, summarising long complaints and drafting replies that a person sends. Let a chatbot talk to customers only about simple facts such as opening hours, order status and how to book, taken from your own approved text. Always offer a person within one step. You are responsible for what it says. In 2024, a Canadian tribunal made an airline pay after its website chatbot gave a passenger wrong information.',
     body: [
@@ -962,7 +962,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/abc-sheet.png',
-    related: ['reorder-level-formula-2027', 'dead-stock-2027'],
+    related: ['reorder-level-formula-2027', 'dead-stock-2027', 'economic-order-quantity-formula-2027'],
     tldr:
       'ABC analysis of inventory sorts your items by how much money passes through them in a year. Multiply yearly use by unit cost for each item, sort from high to low, and add up the shares. Items that make up roughly the first 80 percent are A, the next 15 percent are B, and the last 5 percent are C. Give A items close attention, and make C items easy. Mark separately any cheap part that would stop your work.',
     body: [

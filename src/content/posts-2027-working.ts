@@ -1652,7 +1652,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/excel-prompt-card.png',
-    related: ['excel-dashboard-for-sales-2027', 'ai-policy-for-small-teams-2027'],
+    related: ['excel-dashboard-for-sales-2027', 'ai-policy-for-small-teams-2027', 'conditional-formatting-excel-2027'],
     tldr:
       'ChatGPT is most useful for Excel when you ask it to write or explain a formula, and then test the formula yourself. Tell it your columns, one or two made-up rows, the result you expect and your Excel version. Ask for one formula and an explanation. Then try it on five rows for which you already know the answer. Do not ask it to add up numbers in its head, and do not paste customer names, salaries or bank details into it.',
     body: [
@@ -1836,7 +1836,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/referral-sheet.png',
-    related: ['customer-retention-strategies-2027', 'lead-qualification-2027'],
+    related: ['customer-retention-strategies-2027', 'lead-qualification-2027', 'thank-you-message-to-customer-2027'],
     tldr:
       'To ask for referrals, choose a moment when the customer has just said something good, and ask for one particular kind of person: “Who else do you know that runs a clinic and still does this on paper?” Offer a short message they can forward, so that it costs them no effort. Contact the person within two days, mention who sent you, and tell your customer what happened. Say thank you whether or not it became an order.',
     body: [

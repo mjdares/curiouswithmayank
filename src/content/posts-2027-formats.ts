@@ -23,7 +23,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/cost-sheet-blank.png',
-    related: ['how-to-price-a-product-2027', 'how-to-calculate-profit-margin-2027'],
+    related: ['how-to-price-a-product-2027', 'how-to-calculate-profit-margin-2027', 'marginal-costing-2027'],
     tldr:
       'A cost sheet lists all costs of a product or order, step by step. Direct material, labour and direct expenses give the prime cost. Add factory overheads for the works cost, office overheads for the cost of production, and selling and delivery for the cost of sales. Add profit, and you have the selling price. Divide each line by the number of pieces. The hardest part is sharing the overheads fairly, so choose one clear basis, such as machine hours.',
     body: [
@@ -113,7 +113,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/purchase-order-blank.png',
-    related: ['vendor-evaluation-form-2027', 'reorder-level-formula-2027'],
+    related: ['vendor-evaluation-form-2027', 'reorder-level-formula-2027', 'stock-register-format-2027'],
     tldr:
       'A purchase order says in writing what you are buying, how much, at what price, by when and on what terms. Twelve fields are enough: number, date, your details, supplier, item with specification, quantity, unit price, tax, delivery date and place, payment terms, what happens with faults, and who approved it. Send it before the work begins and ask for a confirmation. When the bill arrives, compare it with the order and the delivery before you pay.',
     body: [
@@ -185,7 +185,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/turnover-sheet.png',
-    related: ['abc-analysis-of-inventory-2027', 'dead-stock-2027'],
+    related: ['abc-analysis-of-inventory-2027', 'dead-stock-2027', 'stock-register-format-2027'],
     tldr:
       'The inventory turnover ratio shows how many times a year you sell and replace your stock. Divide the cost of goods sold by the average inventory. With ₹60 lakh and ₹10 lakh, the ratio is 6, so goods stay for about 61 days. Use cost in both figures and not the selling price. Then work it out for each product group, because one average hides the slow goods. A very high figure is not always good. You may be running out.',
     body: [
@@ -329,7 +329,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/unit-economics-sheet.png',
-    related: ['break-even-point-formula-2027', 'customer-retention-strategies-2027'],
+    related: ['break-even-point-formula-2027', 'customer-retention-strategies-2027', 'payback-period-formula-2027'],
     tldr:
       'Unit economics asks whether you earn money on one order or one customer before rent and salaries. Take the price and subtract every cost that comes with the order: goods, packing, delivery, payment fee and returns. The rest is the contribution. Then compare it with what it costs to win a customer. If a customer costs ₹500 and brings ₹340 for each order, you need a second order. Repair this sum before you spend more on advertising.',
     body: [
@@ -479,7 +479,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/poka-yoke-sheet.png',
-    related: ['quality-control-checklist-2027', 'root-cause-analysis-example-2027'],
+    related: ['quality-control-checklist-2027', 'root-cause-analysis-example-2027', 'total-productive-maintenance-2027'],
     tldr:
       'Poka yoke means arranging work so that a mistake cannot happen, or is noticed at once. Good poka yoke examples are simple: a part that fits only one way, a tray with exactly eight screws, a form that cannot be sent without a phone number. Prefer a solution that prevents the mistake to one that warns, and a warning to a sign. Watch where a mistake happens, ask what made it easy, and try something made of cardboard before you buy anything.',
     body: [
@@ -801,7 +801,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/appraisal-form.png',
-    related: ['how-to-coach-a-salesperson-2027', 'employee-retention-strategies-2027'],
+    related: ['how-to-coach-a-salesperson-2027', 'employee-retention-strategies-2027', '360-degree-feedback-2027'],
     tldr:
       'A useful performance appraisal form fits on one page: what was agreed, what was achieved, two things that went well, one thing to change, what the person needs from you, what they want next, and what you both agree on. Write examples and not adjectives. Both sides fill it in before the talk. Nothing in it should be new, because you have said it on the day it happened. Talk about pay on a different day, or people will hear nothing else.',
     body: [
@@ -955,7 +955,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/gantt-blank.png',
-    related: ['okr-examples-2027', 'meeting-agenda-format-2027'],
+    related: ['okr-examples-2027', 'meeting-agenda-format-2027', 'stakeholder-mapping-2027'],
     tldr:
       'A Gantt chart shows tasks as bars along a calendar, so that you can see what happens when and what has to wait for what. Write down the tasks, how long each takes and what has to be finished before it. Then draw the bars. The longest chain of tasks that depend on each other is the critical path. If one of them is a day late, so is the whole project. Watch those tasks, and update the chart once a week.',
     body: [
@@ -1118,7 +1118,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/sla-sheet.png',
-    related: ['key-account-management-2027', 'how-to-handle-angry-customers-2027'],
+    related: ['key-account-management-2027', 'how-to-handle-angry-customers-2027', 'telephone-etiquette-2027'],
     tldr:
       'A service level agreement states how fast and how well a service will be delivered, how this is measured, and what happens if it is not. For a small company, two pages are enough: what is covered, hours, three priorities with response and repair times, what the customer has to do, exceptions, a monthly report and a remedy. Promise only what you have already achieved in the last three months. Keep response time and repair time apart. Most arguments come from mixing them.',
     body: [
@@ -1195,7 +1195,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/closing-card.png',
-    related: ['how-to-handle-sales-objections-2027', 'sales-pipeline-stages-2027'],
+    related: ['how-to-handle-sales-objections-2027', 'sales-pipeline-stages-2027', 'consultative-selling-2027'],
     tldr:
       'The sales closing techniques that last are simple: sum up what the buyer said, ask what is still missing, offer a next step, and then be quiet. If the conversation before it was good, closing is a short question and not a trick. If it was not, no sentence will save it. Leave out false deadlines, guilt and “only today” prices. They win an order and lose a customer. And after a no, ask one question and leave the door open.',
     body: [
@@ -1352,7 +1352,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/shop-walk-sheet.png',
-    related: ['packaging-design-ideas-2027', 'cross-selling-and-upselling-2027'],
+    related: ['packaging-design-ideas-2027', 'cross-selling-and-upselling-2027', 'brand-audit-2027'],
     tldr:
       'Visual merchandising means arranging a shop so that people understand it, find things and discover something. For a small shop, five places matter: the window, the first steps inside, eye level, the way to the till, and the signs. Show one idea in the window and not everything. Put things together that are used together. Write prices large. Change one table at a time, count sales for two weeks before and after, and keep what works.',
     body: [
@@ -1426,7 +1426,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/testimonial-request-card.png',
-    related: ['how-to-write-a-case-study-2027', 'how-to-ask-for-referrals-2027'],
+    related: ['how-to-write-a-case-study-2027', 'how-to-ask-for-referrals-2027', 'linkedin-headline-examples-2027'],
     tldr:
       'A believable testimonial names a problem, says what changed and sounds like a person. “We waited three weeks for spare parts. Now they come in two days” is better than ten adjectives. You get such sentences by asking good questions, such as “What nearly stopped you from choosing us?” Ask soon after a success, offer to write down what was said, and let the person approve the exact text. Never invent, embellish or buy one. That is wrong, and in many places it is illegal.',
     body: [
@@ -1501,7 +1501,7 @@ export const posts2027Formats: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/presentation-planner.png',
-    related: ['how-to-start-a-speech-2027', 'sales-presentation-2027'],
+    related: ['how-to-start-a-speech-2027', 'sales-presentation-2027', 'farewell-speech-for-colleague-2027'],
     tldr:
       'To give a good presentation, decide first what people should know or do at the end, and write it as one sentence. Build three points around it, on paper, before you open any program. Use one idea for each slide, with large type and few words. Say the rest. Practise aloud three times, with a clock. Begin with something that concerns the listeners, stop before the time is up, and leave the last slide with your message on the wall during questions.',
     body: [
