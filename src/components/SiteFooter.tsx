@@ -83,7 +83,7 @@ export default function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-hair pt-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
-            &copy; 2026 Mayank Jain
+            &copy; 2027 Mayank Jain
           </p>
           <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-dim">
             Built in India <span className="text-hair-strong">/</span> Powered by{' '}
