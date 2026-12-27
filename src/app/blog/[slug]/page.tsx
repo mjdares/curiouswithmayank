@@ -85,16 +85,16 @@ function renderBlock(block: Block, i: number) {
     case 'ul':
       return (
         <ul key={i}>
-          {block.items.map((item) => (
-            <li key={item}>{inline(item)}</li>
+          {block.items.map((item, k) => (
+            <li key={k}>{inline(item)}</li>
           ))}
         </ul>
       );
     case 'ol':
       return (
         <ol key={i}>
-          {block.items.map((item) => (
-            <li key={item}>{inline(item)}</li>
+          {block.items.map((item, k) => (
+            <li key={k}>{inline(item)}</li>
           ))}
         </ol>
       );
@@ -142,16 +142,16 @@ function renderBlock(block: Block, i: number) {
           <table className="article-table">
             <thead>
               <tr>
-                {block.head.map((h) => (
-                  <th key={h}>{h}</th>
+                {block.head.map((h, k) => (
+                  <th key={k}>{h}</th>
                 ))}
               </tr>
             </thead>
             <tbody>
-              {block.rows.map((row) => (
-                <tr key={row.join('|')}>
-                  {row.map((cell) => (
-                    <td key={cell}>{inline(cell)}</td>
+              {block.rows.map((row, r) => (
+                <tr key={r}>
+                  {row.map((cell, k) => (
+                    <td key={k}>{inline(cell)}</td>
                   ))}
                 </tr>
               ))}
