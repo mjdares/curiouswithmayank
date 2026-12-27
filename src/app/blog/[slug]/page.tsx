@@ -5,6 +5,7 @@ import type { Metadata } from 'next';
 import SiteFooter from '@/components/SiteFooter';
 import SiteNav from '@/components/SiteNav';
 import { type Block, getPost, posts } from '@/content/posts';
+import { readNext } from '@/content/sections';
 
 const SITE = 'https://curiouswithmayank.com';
 
@@ -171,15 +172,7 @@ export default async function BlogPost({
   if (!post) notFound();
 
   const url = `${SITE}/blog/${post.slug}/`;
-  const others = posts.filter((p) => p.slug !== post.slug);
-  const more = (
-    post.related
-      ? others.filter((p) => post.related!.includes(p.slug))
-      : [
-          ...others.filter((p) => p.tag === post.tag),
-          ...others.filter((p) => p.tag !== post.tag),
-        ]
-  ).slice(0, 2);
+  const more = readNext(post);
   const image = `${SITE}${post.image ?? '/og-image.jpg'}`;
 
   // Article + Breadcrumb, generated from the same data as the page

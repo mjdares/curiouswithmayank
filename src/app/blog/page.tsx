@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import SiteFooter from '@/components/SiteFooter';
 import SiteNav from '@/components/SiteNav';
 import { posts } from '@/content/posts';
+import { sections } from '@/content/sections';
 
 export const metadata: Metadata = {
   title: 'The Journal - Notes on Brand, Sales & Automation | Curious with Mayank',
@@ -100,55 +101,60 @@ export default function BlogIndex() {
           </div>
         </section>
 
-        {/* POSTS */}
-        <section className="py-24 sm:py-32">
+        {/* TOPICS */}
+        <section className="pt-16 sm:pt-20">
           <div className="shell">
-            <div className="flex items-baseline gap-6">
-              <p className="t-eyebrow shrink-0">All writing</p>
-              <hr className="rule w-full" />
-            </div>
-
-            <div className="mt-4">
-              {posts.map((post, i) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="row group grid gap-5 sm:grid-cols-[9rem_1fr_auto] sm:gap-10"
-                  data-reveal
-                  style={delay(i * 70)}
-                >
-                  <div className="sm:pt-2">
-                    <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-accent">
-                      {post.tag}
-                    </p>
-                    <p className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-dim">
-                      {post.date}
-                    </p>
-                  </div>
-
-                  <div>
-                    <h2 className="row-title t-h3 text-paper">
-                      {post.plainTitle}
-                    </h2>
-                    <p className="t-body measure mt-3">{post.standfirst}</p>
-                  </div>
-
-                  <div className="flex items-center gap-4 sm:items-start sm:pt-2">
-                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted">
-                      {post.readTime}
-                    </span>
-                    <span
-                      className="text-lg text-dim transition-all duration-300 group-hover:translate-x-1 group-hover:text-accent"
-                      aria-hidden
+            <nav aria-label="Topics" className="border border-hair bg-ink-raise p-8 sm:p-10">
+              <p className="t-eyebrow">Choose a topic</p>
+              <ul className="mt-6 grid gap-x-12 sm:grid-cols-2">
+                {sections.map((s) => (
+                  <li key={s.id} className="border-t border-hair">
+                    <a
+                      href={`#${s.id}`}
+                      className="flex items-baseline justify-between gap-4 py-3.5 text-paper transition-colors hover:text-accent"
                     >
-                      ›
-                    </span>
-                  </div>
-                </Link>
-              ))}
-            </div>
+                      <span>{s.title}</span>
+                      <span className="font-mono text-[0.7rem] text-muted">
+                        {s.posts.length}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </section>
+
+        {/* POSTS */}
+        <div className="pb-24 sm:pb-32">
+          {sections.map((s) => (
+            <section key={s.id} id={s.id} className="scroll-mt-24 pt-20 sm:pt-28">
+              <div className="shell">
+                <h2 className="t-h2 text-paper">{s.title}</h2>
+                <p className="t-body mt-4">{s.text}</p>
+                <div className="mt-10">
+                  {s.posts.map((post) => (
+                    <Link
+                      key={post.slug}
+                      href={`/blog/${post.slug}`}
+                      className="row row-compact group grid gap-3 sm:grid-cols-[1fr_auto] sm:gap-10"
+                    >
+                      <div>
+                        <h3 className="row-title t-h3 text-paper">
+                          {post.plainTitle}
+                        </h3>
+                        <p className="t-body measure mt-2">{post.standfirst}</p>
+                      </div>
+                      <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted sm:pt-2">
+                        {post.readTime}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
 
         {/* CTA */}
         <section className="border-t border-hair py-24 sm:py-28">
