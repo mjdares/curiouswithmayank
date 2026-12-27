@@ -146,7 +146,7 @@ export const posts2027Global: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/90-day-sales-plan.png',
-    related: ['b2b-sales-training-topics-2027', 'how-to-compare-sales-training-companies-2027'],
+    related: ['b2b-sales-training-topics-2027', 'how-to-compare-sales-training-companies-2027', 'training-needs-analysis-2027'],
     tldr:
       'A sales training program for a small team can be simple: spend the first two weeks listening to real calls, then teach one skill a month for three months. Each week, hold one hour of group practice and fifteen minutes of coaching for each person. Measure whether the skill is being used before you look at sales figures. A manager can run it without outside help, if the time is protected in the calendar.',
     body: [

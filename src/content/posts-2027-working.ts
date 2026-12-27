@@ -226,7 +226,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/break-even-sheet.png',
-    related: ['how-to-price-a-product-2027', 'working-capital-cycle-2027'],
+    related: ['how-to-price-a-product-2027', 'working-capital-cycle-2027', 'unit-economics-2027'],
     tldr:
       'The break even point formula is: fixed costs ÷ (price per unit − variable cost per unit). It tells you how many units you must sell to cover all your costs. With fixed costs of ₹90,000 a month, a price of ₹120 and a variable cost of ₹75, you need 2,000 units. For the answer in rupees, divide fixed costs by the contribution margin: ₹90,000 ÷ 37.5 percent is ₹2,40,000. Then turn it into units per working day.',
     body: [
@@ -894,7 +894,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/exit-interview-sheet.png',
-    related: ['employee-onboarding-checklist-2027', 'sales-interview-questions-2027'],
+    related: ['employee-onboarding-checklist-2027', 'sales-interview-questions-2027', 'performance-appraisal-form-2027'],
     tldr:
       'Good exit interview questions ask about moments and not about opinions. Start with “When did you first think about leaving?” and “What happened that week?” Let somebody other than the direct manager ask, explain what will be passed on, and keep it to about 30 minutes. Do not argue or try to change their mind. One interview is a story. The same reason from three people is a job for you, with a name and a date beside it.',
     body: [
@@ -1169,7 +1169,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/dead-stock-sheet.png',
-    related: ['reorder-level-formula-2027', 'how-to-price-a-product-2027'],
+    related: ['reorder-level-formula-2027', 'how-to-price-a-product-2027', 'inventory-turnover-ratio-2027'],
     tldr:
       'Dead stock is stock that has not sold for a long time and is unlikely to sell at its normal price. To find it, list every item by the date of its last sale, and look at anything older than about six months, or two seasons for seasonal goods. Clear it in steps: tell old customers, bundle it, reduce the price, return it, sell it in one lot, donate or recycle it. The money you paid is gone. Decide by what you can get today.',
     body: [
@@ -1272,7 +1272,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/vendor-form.png',
-    related: ['reorder-level-formula-2027', 'how-to-write-an-sop-2027'],
+    related: ['reorder-level-formula-2027', 'how-to-write-an-sop-2027', 'purchase-order-format-2027'],
     tldr:
       'A simple vendor evaluation form scores each supplier from 1 to 5 on six things: quality, delivery on time, total cost, answers when something goes wrong, paperwork, and risk. Give each a weight that adds up to 100, use facts from the last six months, and compare. Use a separate short form for new suppliers, with a trial order. Look at your most important suppliers twice a year, and share the result with them.',
     body: [
@@ -1460,7 +1460,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/kaizen-card.png',
-    related: ['root-cause-analysis-example-2027', 'business-automation-tools-2027'],
+    related: ['root-cause-analysis-example-2027', 'business-automation-tools-2027', '5s-in-workplace-2027'],
     tldr:
       'Kaizen is a Japanese word for improvement. In a company it means many small changes, made all the time by the people who do the work. Examples are moving tools closer, marking a place for each item, removing a signature nobody needs, or saving a standard reply. Start with one team and one change a week. Try it for a few days, measure one thing, keep it or undo it. Answer every suggestion within two days, or they will stop.',
     body: [
@@ -1749,7 +1749,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/retention-sheet.png',
-    related: ['net-promoter-score-calculation-2027', 'key-account-management-2027'],
+    related: ['net-promoter-score-calculation-2027', 'key-account-management-2027', 'whatsapp-marketing-message-2027'],
     tldr:
       'The most useful customer retention strategies for a small company are simple habits: know who bought last year and has not bought this year, call when an order is late, fix the first weeks after a sale, solve complaints quickly, and tell customers about problems before they find them. Measure how many of last year’s customers bought again. Start by calling ten who have gone quiet, and ask what changed. Loyalty cards and discounts come much later.',
     body: [

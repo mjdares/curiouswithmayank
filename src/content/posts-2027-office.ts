@@ -392,7 +392,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/stay-interview-sheet.png',
-    related: ['exit-interview-questions-2027', 'employee-onboarding-checklist-2027'],
+    related: ['exit-interview-questions-2027', 'employee-onboarding-checklist-2027', 'employee-engagement-activities-2027'],
     tldr:
       'The employee retention strategies that work for a small company are fair pay, a decent manager, predictable hours, work that leads somewhere, and problems that get solved. Start by counting who left in the last two years, and when. Then have a 20-minute talk with each person you would hate to lose: what keeps you here, and what could make you leave? Change one thing they mention within a month. Parties and slogans do not make up for a bad manager.',
     body: [
@@ -866,7 +866,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/cash-forecast-sheet.png',
-    related: ['working-capital-cycle-2027', 'how-to-ask-a-client-for-payment-2027'],
+    related: ['working-capital-cycle-2027', 'how-to-ask-a-client-for-payment-2027', 'petty-cash-book-format-2027'],
     tldr:
       'A cash flow forecast shows, week by week, how much money will be in the bank. Start with today’s balance, add what will really arrive that week, subtract what has to be paid, and carry the result over to the next week. Do it for 13 weeks. Enter customers’ payments when they usually pay and not when they should. Look for the lowest week. Then move something: collect earlier, pay later by agreement, or delay a purchase. Update it every Monday.',
     body: [
@@ -1063,7 +1063,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/pack-brief.png',
-    related: ['unique-selling-proposition-2027', 'product-catalogue-design-2027'],
+    related: ['unique-selling-proposition-2027', 'product-catalogue-design-2027', 'visual-merchandising-2027'],
     tldr:
       'Good packaging design ideas solve a problem for the buyer: find it, understand it, trust it, open it, store it, use it again. Put three things on the front: what it is, why this one, and how much is inside. Test a paper version on a real shelf from two metres away before you print. Check the legal labelling rules for your product first, because they take up space. Spend on easy opening before you spend on foil.',
     body: [
@@ -1369,7 +1369,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/okr-sheet.png',
-    related: ['sales-kpis-for-small-teams-2027', 'daily-standup-meeting-2027'],
+    related: ['sales-kpis-for-small-teams-2027', 'daily-standup-meeting-2027', 'gantt-chart-example-2027'],
     tldr:
       'An OKR is one objective, written in plain words, with two to four key results that show with numbers whether you got there. For example: “Customers in the west zone trust our dates.” Key results: deliveries on the promised day from 70 to 90 percent, and calls asking “Where is it?” from 40 a week to 10. Choose one or two for the whole company for a quarter, look at them each week, and keep them away from salaries.',
     body: [
@@ -1558,7 +1558,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/quality-checklist.png',
-    related: ['root-cause-analysis-example-2027', 'how-to-write-an-sop-2027'],
+    related: ['root-cause-analysis-example-2027', 'how-to-write-an-sop-2027', 'poka-yoke-examples-2027'],
     tldr:
       'A useful quality control checklist has seven to ten points, taken from the mistakes that really reached your customers. Each point says what to look at, how to measure it, what is acceptable and what to do if it is not. Check at the place where the mistake is made and not only at the end. Ask people to write a value instead of a tick. Remove points that have found nothing for six months, and add one when a customer finds something new.',
     body: [
@@ -1864,7 +1864,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/welcome-speech-card.png',
-    related: ['how-to-start-a-speech-2027', 'how-to-overcome-stage-fear-2027'],
+    related: ['how-to-start-a-speech-2027', 'how-to-overcome-stage-fear-2027', 'how-to-give-a-presentation-2027'],
     tldr:
       'A welcome speech for an event should last about two minutes and do five things: greet people, say why today matters to them, thank one or two people by name, tell them what they need to know about the day, and hand over to the next speaker. Name guests of honour once, correctly and in the right order. Do not tell the history of the organisation. Write it on one card, practise the names aloud, and finish with the next speaker’s name.',
     body: [

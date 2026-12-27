@@ -432,7 +432,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '7 min read',
     image: '/journal/price-worksheet.png',
-    related: ['how-to-calculate-profit-margin-2027', 'how-to-write-a-quotation-2027'],
+    related: ['how-to-calculate-profit-margin-2027', 'how-to-write-a-quotation-2027', 'cost-sheet-format-2027'],
     tldr:
       'To price a product, use three numbers. Your full cost sets the floor. What the customer would otherwise pay or lose sets the ceiling. The prices of similar products show where people expect you to be. Cost plus pricing only gives you the floor: add up every cost, then add a markup. Use it to be sure that you do not lose money, and then ask what the product is worth to the buyer before you decide.',
     body: [

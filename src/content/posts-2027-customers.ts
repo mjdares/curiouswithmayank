@@ -121,7 +121,7 @@ export const posts2027Customers: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/delegation-sheet.png',
-    related: ['how-to-write-an-sop-2027', 'how-to-coach-a-salesperson-2027'],
+    related: ['how-to-write-an-sop-2027', 'how-to-coach-a-salesperson-2027', 'skill-matrix-2027'],
     tldr:
       'Good delegation of work means handing over a result and the right to decide. Start with a task that comes back every week and that someone else could do 80 percent as well. Say what a good result looks like, what they may decide alone, by when, and when you will both look at it. Then stay out of it. If it comes back to you with a question, ask, “What would you do?” Keep people, money and direction for yourself.',
     body: [
@@ -211,7 +211,7 @@ export const posts2027Customers: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/journey-sheet.png',
-    related: ['customer-persona-2027', 'customer-retention-strategies-2027'],
+    related: ['customer-persona-2027', 'customer-retention-strategies-2027', 'lead-time-vs-cycle-time-2027'],
     tldr:
       'A customer journey map shows, step by step, what a customer does, waits for and worries about, from the first thought to buying again. For a small company, six to eight steps on one sheet are enough. Make it by going through it yourself as a customer, with a watch, and by asking five real ones. Mark the longest wait and the greatest doubt. Repair one of them this month. A map that does not change anything is a drawing.',
     body: [
@@ -305,7 +305,7 @@ export const posts2027Customers: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/competitor-sheet.png',
-    related: ['market-research-for-small-business-2027', 'unique-selling-proposition-2027'],
+    related: ['market-research-for-small-business-2027', 'unique-selling-proposition-2027', 'swot-analysis-example-2027'],
     tldr:
       'A useful competitor analysis compares you with the three alternatives your customers really consider, and “do nothing” is often one of them. Compare what matters to the buyer: price for the whole job, speed, risk, proof and service afterwards. Find out by buying, reading reviews and asking customers who chose someone else. Never pretend to be somebody you are not. End with one decision: what we will do better, what we will leave to them, and what we will say.',
     body: [
@@ -403,7 +403,7 @@ export const posts2027Customers: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/feedback-sheet.png',
-    related: ['net-promoter-score-calculation-2027', 'how-to-handle-angry-customers-2027'],
+    related: ['net-promoter-score-calculation-2027', 'how-to-handle-angry-customers-2027', 'testimonial-examples-2027'],
     tldr:
       'Good customer feedback questions ask about one particular experience and allow a critical answer. “What nearly stopped you from ordering?” brings more than “Were you satisfied?” Ask no more than three questions at a time, soon after the event, and always include one open question. Read the answers every week, reply to the unhappy ones within two days, and tell customers what you have changed. If you do not have time to react, do not ask.',
     body: [
