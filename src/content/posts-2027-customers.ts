@@ -497,7 +497,7 @@ export const posts2027Customers: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/mvp-sheet.png',
-    related: ['how-to-find-product-market-fit-2026', 'market-research-for-small-business-2027'],
+    related: ['how-to-find-product-market-fit-2026', 'market-research-for-small-business-2027', 'how-to-sell-a-product-2027'],
     tldr:
       'A minimum viable product is the smallest honest offer that shows whether people will really pay for your idea. Begin with your greatest doubt: do they want it, can we deliver it, or will they pay enough? Then choose a test for that doubt, such as doing the work by hand, taking orders in advance or selling one product for two Saturdays. Set the limit and the number that means “stop” beforehand. Be honest with customers that it is a trial.',
     body: [

@@ -705,7 +705,7 @@ export const posts2027Working: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/stage-fear-plan.png',
-    related: ['how-to-start-a-speech-2027', 'how-to-prepare-for-a-podcast-interview-2026'],
+    related: ['how-to-start-a-speech-2027', 'how-to-prepare-for-a-podcast-interview-2026', 'public-speaking-tips-2027'],
     tldr:
       'To overcome stage fear, do not try to remove it. Make it smaller by practising aloud, on your feet, in front of one person and then three. Know your first two sentences by heart. In the last hour, see the room, test the microphone and breathe out slowly. In the first minute, speak to one friendly face. Keep a card with five words in case your mind goes blank. Speaking often, in small rooms, helps more than any trick.',
     body: [

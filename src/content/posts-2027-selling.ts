@@ -220,7 +220,7 @@ export const posts2027Selling: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/brand-story-sheet.png',
-    related: ['brand-positioning-2027', 'unique-selling-proposition-2027'],
+    related: ['brand-positioning-2027', 'unique-selling-proposition-2027', 'storytelling-techniques-2027'],
     tldr:
       'A brand story is a short, true account of why your company exists and what that means for the customer. It has five parts: a person, a problem, a decision, what it cost, and what the customer gets because of it. Keep it to about 100 words. Use real details, such as a place, a year or an object. If you cannot prove a line, take it out. If customers would not repeat it, it is not finished.',
     body: [

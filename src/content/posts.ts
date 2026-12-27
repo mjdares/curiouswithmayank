@@ -27,6 +27,7 @@ import { posts2027Office } from './posts-2027-office';
 import { posts2027Customers } from './posts-2027-customers';
 import { posts2027Formats } from './posts-2027-formats';
 import { posts2027Practice } from './posts-2027-practice';
+import { posts2027Core } from './posts-2027-core';
 
 export type Block =
   | { t: 'h2'; text: string }
@@ -2398,6 +2399,6 @@ const posts2026: Post[] = [
 ];
 
 /** Newest first. */
-export const posts: Post[] = [...posts2027Practice, ...posts2027Formats, ...posts2027Customers, ...posts2027Office, ...posts2027Working, ...posts2027Selling, ...posts2027Global, ...posts2027, ...posts2026];
+export const posts: Post[] = [...posts2027Core, ...posts2027Practice, ...posts2027Formats, ...posts2027Customers, ...posts2027Office, ...posts2027Working, ...posts2027Selling, ...posts2027Global, ...posts2027, ...posts2026];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

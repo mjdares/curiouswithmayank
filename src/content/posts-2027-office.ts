@@ -684,7 +684,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/persona-sheet.png',
-    related: ['market-research-for-small-business-2027', 'brand-positioning-2027'],
+    related: ['market-research-for-small-business-2027', 'brand-positioning-2027', 'customer-segmentation-2027'],
     tldr:
       'A customer persona is a one-page description of a typical buyer, made from real conversations. It is useful when it says what happened before they bought, what worried them, whom they asked, and which words they used. Age and hobbies matter only if they change what you do. Call ten recent customers, ask the same seven questions, and look for patterns. Start with one persona. If it does not change a headline, a price or a product, throw it away.',
     body: [
@@ -781,7 +781,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/standup-board.png',
-    related: ['meeting-agenda-format-2027', 'kaizen-examples-2027'],
+    related: ['meeting-agenda-format-2027', 'kaizen-examples-2027', 'team-leader-responsibilities-2027'],
     tldr:
       'A daily standup meeting is ten minutes, at the same time each day, for people who depend on one another. Go through the work and not the people: what is due today, what is stuck, and who helps? Solve nothing in the circle that needs more than a minute. Two people stay behind for that. It is not a report to the boss. If nobody has asked for help in two weeks, the meeting is either unnecessary or not safe enough for honesty.',
     body: [
@@ -1462,7 +1462,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/brand-rules-sheet.png',
-    related: ['how-to-write-a-brand-story-2027', 'packaging-design-ideas-2027'],
+    related: ['how-to-write-a-brand-story-2027', 'packaging-design-ideas-2027', 'brand-architecture-2027'],
     tldr:
       'Brand guidelines for a small company fit on two pages. Page one is for the eyes: logo, smallest size, two or three colours with exact values, one or two typefaces, and good photographs. Page two is for the words: who you talk to, how you sound, words you use and avoid, and three examples. Write them for the people who really use them: the printer, the sign painter and the new employee. Put the files in the same place.',
     body: [
@@ -1649,7 +1649,7 @@ export const posts2027Office: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/ai-check-card.png',
-    related: ['ai-policy-for-small-teams-2027', 'ai-for-customer-service-2027'],
+    related: ['ai-policy-for-small-teams-2027', 'ai-for-customer-service-2027', 'how-to-write-a-prompt-2027'],
     tldr:
       'An AI hallucination is a statement that sounds right and is false. In 2023, two New York lawyers and their firm were fined 5,000 dollars after filing a brief with court cases that ChatGPT had made up. In 2024, a Canadian airline had to pay a passenger who was misled by its chatbot. At work, look out for invented sources, numbers, names, quotes and rules. Check every fact you would be embarrassed by, at its source, before you send it.',
     body: [

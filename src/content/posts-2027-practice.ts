@@ -22,7 +22,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/machine-check-sheet.png',
-    related: ['oee-calculation-2027', '5s-in-workplace-2027'],
+    related: ['oee-calculation-2027', '5s-in-workplace-2027', 'ai-in-manufacturing-2027'],
     tldr:
       'Total productive maintenance, or TPM, means that everyone helps to keep machines running, and not only the repair team. Operators clean, look, listen and report each day. Fitters do planned work before something breaks. Together they remove the causes of stops. A small factory does not need the full programme. Begin with one important machine, a ten-minute daily check, a list of open faults with dates, and one figure: minutes lost each week.',
     body: [
@@ -817,7 +817,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/phone-note.png',
-    related: ['customer-service-skills-2027', 'how-to-handle-angry-customers-2027'],
+    related: ['customer-service-skills-2027', 'how-to-handle-angry-customers-2027', 'how-to-improve-communication-skills-2027'],
     tldr:
       'Good telephone etiquette is mostly order: answer within a few rings, say the company and your name, listen without interrupting, repeat what you have understood, say what happens next and when, and let the caller hang up first. Ask before you put somebody on hold or transfer them, and tell the colleague what it is about, so that nobody has to explain it twice. If you promise to call back, call back, even if you have nothing new to say.',
     body: [
@@ -1057,7 +1057,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/diagnosis-sheet.png',
-    related: ['lead-qualification-2027', 'sales-presentation-2027'],
+    related: ['lead-qualification-2027', 'sales-presentation-2027', 'spin-selling-2027'],
     tldr:
       'Consultative selling means finding out what the customer really needs before you suggest anything, and being ready to advise against your own product. Ask about the present situation, the problem, what it costs, what a good result looks like and how they will decide. Sum it up, and then recommend one thing with a reason. It is worth the time when the purchase is large, unclear or risky. For a box of screws it is a nuisance. If you never say no, it is only a longer pitch.',
     body: [
@@ -1139,7 +1139,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/feedback-360-sheet.png',
-    related: ['performance-appraisal-form-2027', 'how-to-coach-a-salesperson-2027'],
+    related: ['performance-appraisal-form-2027', 'how-to-coach-a-salesperson-2027', 'leadership-qualities-2027'],
     tldr:
       '360 degree feedback collects views from the people around someone: manager, colleagues, staff and sometimes customers, together with their own view. It helps leaders to see what they cannot see themselves. Use it for learning and never for pay or dismissal. Ask six open questions about behaviour, take at least five people, let a neutral person collect the answers, and talk about them in a calm conversation. Then choose one thing to change, and tell the people who helped.',
     body: [
@@ -1292,7 +1292,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/farewell-card.png',
-    related: ['welcome-speech-for-event-2027', 'how-to-overcome-stage-fear-2027'],
+    related: ['welcome-speech-for-event-2027', 'how-to-overcome-stage-fear-2027', 'impromptu-speech-2027'],
     tldr:
       'A good farewell speech for a colleague lasts about two minutes and contains one small true story that only this person could be in. Greet, tell the story, say what we learned from them or what will be missing, wish them something that fits, and raise a glass. Collect memories from three colleagues beforehand. Leave out jokes about age, looks, money, relationships and the reason for leaving. If the parting is difficult, be brief and fair. Speak to the person and not about them.',
     body: [
@@ -1458,7 +1458,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '6 min read',
     image: '/journal/brand-audit-sheet.png',
-    related: ['brand-guidelines-example-2027', 'brand-positioning-2027'],
+    related: ['brand-guidelines-example-2027', 'brand-positioning-2027', 'brand-equity-2027'],
     tldr:
       'A brand audit compares three things: what you want to stand for, what customers actually see and experience, and what they say about you. A small company can do it in a week. Lay out everything a customer gets from you side by side, go through a purchase yourself, and ask ten customers five questions. Then look for gaps, and fix the three that customers notice most. Often the logo is not among them. It is the email that nobody answers.',
     body: [
@@ -1542,7 +1542,7 @@ export const posts2027Practice: Post[] = [
     ...PUBLISHED,
     readTime: '5 min read',
     image: '/journal/headline-tester.png',
-    related: ['elevator-pitch-examples-2027', 'unique-selling-proposition-2027'],
+    related: ['elevator-pitch-examples-2027', 'unique-selling-proposition-2027', 'tagline-examples-2027'],
     tldr:
       'A good LinkedIn headline says what you do and for whom, in words that this person would type into a search. Put the most important part into the first 40 characters or so, because often only the beginning is shown beside your comments. Then add a result, a place or a speciality. Leave out titles that nobody understands, rows of adjectives and claims that you cannot prove. Write three versions, show them to someone outside your trade, and take the one that they can repeat correctly.',
     body: [
